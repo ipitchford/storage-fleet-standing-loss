@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "case_id": "CISO_20260115",
+  "eta_charge": "9001/10000",
+  "ratio_tolerance": "1001/1000",
+  "stores": 277,
+  "intervals": 48,
+  "physical_state_constraints_checked": 13296,
+  "exact_primal_dual_equalities_checked": 277,
+  "source_hashes_checked": true,
+  "outward_decimal_bracket": {
+    "lower": "67.427971819160",
+    "upper": "67.427972233287"
+  },
+  "objective_gap_float_for_display_only": 4.1412602846629006e-07,
+  "relative_objective_gap_float_for_display_only": 6.141754190337563e-09,
+  "dependencies": "Python standard library; Fraction exact arithmetic; weak duality and convexity"
+}

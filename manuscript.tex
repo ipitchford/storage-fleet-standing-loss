@@ -1,0 +1,397 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,graphicx,microtype,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\setlength{\parskip}{3pt}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\cP}{\mathcal P}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\hypersetup{pdftitle={Storage fleets and standing loss: when a few virtual batteries can replace many},pdfauthor={Anonymous}}
+
+\title{Storage fleets and standing loss:\\ when a few virtual batteries can replace many}
+\author{Anonymous}
+\date{8 December 2026\\[2pt]{\small Version 0.1.0-candidate. DOI \href{https://doi.org/10.5281/zenodo.24981445}{10.5281/zenodo.24981445}.}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Grid planners often replace thousands of batteries by a handful of ``virtual'' batteries so that optimisation stays tractable. We ask when this replacement can be exact, meaning that the small model can realise precisely the same aggregate charging and discharging schedules as the real fleet. Without standing loss (energy retention factor $\gamma=1$ per interval), every initially empty fleet whose stores have equal charge and discharge limits and at most three intervals of duration is exactly equivalent to three stores, over every horizon. With any standing loss ($0<\gamma<1$) this horizon-free bound fails: for every $N$ we construct an empty $N$-store fleet that no fleet of fewer than $N$ stores with the same retention can reproduce exactly, even if the replacement stores have arbitrary asymmetric power limits, capacities and initial charge. The distinguishing horizon grows linearly with $N$, so the worst-case number of exactly equivalent stores grows at least linearly with the planning horizon. Conversely, for initially empty fleets with equal charge and discharge limits we show that at any fixed horizon a number of stores independent of the fleet size suffices; exact computation for retentions $1/3$ and $1/2$ at horizons $T\le6$ (and $T=7$ for $1/2$) shows that $T$ stores suffice. For practical planning we prove that a time-scaled lossless model is a feasible inner model that keeps at least the fraction $\gamma^{T-1}$ of an initially empty leaky fleet's flexibility (a smaller, explicit fraction for charged fleets) and, under common charging directions, of its served energy from any initial charge; we give a rational port-ratio compiler with certified inner and outer models; and we check optimal schedules for 277 Californian batteries on observed demand with exact rational certificates. The application uses no standing loss and no operational outcome is claimed.
+\end{abstract}
+
+\tableofcontents
+
+\section{Introduction}
+
+\emph{This section explains the question in plain terms, lists what is new and what is not claimed, and gives a road map.}
+
+\paragraph{Why aggregate a fleet?} Electricity systems now contain very large numbers of batteries: grid-scale units, home batteries, electric vehicles and thermal stores. Operators and planners who want to schedule them inside a market or unit-commitment model cannot carry one set of variables per device. The usual remedy is aggregation: replace the fleet by a few virtual batteries whose combined behaviour is meant to represent the whole. If the replacement is \emph{exact}, every aggregate charging and discharging schedule that the real fleet can follow is also available to the small model, and nothing else is. Exactness matters because an inexact model either promises flexibility the fleet does not have or hides flexibility it does have.
+
+\paragraph{The question.} How many virtual batteries, of the same physical kind as the originals, are needed for an exact replacement? The answer turns out to depend sharply on standing loss: the small fraction of stored energy that leaks away in each interval, described here by a retention factor $\gamma$ (the stock after one idle interval is $\gamma$ times the stock before it).
+
+\paragraph{What is new.}
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{No standing loss: three stores suffice (Section~\ref{sec:lossless}).} If $\gamma=1$, every initially empty fleet whose stores have equal charge and discharge limits and fill in at most three intervals is exactly equivalent to at most three stores, for every horizon and every fleet size. The proof uses a classical floor-interpolation identity; more generally, a fleet with a common rational ratio of discharge to charge limits needs a number of stores that depends only on the longest normalised duration.
+\item \textbf{Standing loss: no horizon-free bound (Section~\ref{sec:lower}).} For every $0<\gamma<1$ and every $N$, there is an empty $N$-store fleet of short-duration stores that needs at least $N$ same-retention stores to reproduce exactly. This holds even if the replacement stores may have arbitrary unequal power limits, capacities and initial charge. The witnessing horizon grows linearly in $N$, so the result is best read as: \emph{with standing loss, the number of stores needed for exactness grows with the planning horizon.}
+\item \textbf{At a fixed horizon the count stays bounded (Section~\ref{sec:fixed}).} For any fixed horizon $T$ and retention $\gamma$, every initially empty fleet with equal charge and discharge limits and bounded duration is exactly equivalent to a number of same-retention stores that does not depend on the fleet size. Exact computation bounds this number for small horizons; for retentions $1/3$ and $1/2$ it is at most $T$ at every horizon we computed ($T\le6$, and $T=7$ for $1/2$), against a proved lower bound of $\lfloor (T-1)/2\rfloor$.
+\item \textbf{A planning model with an explicit loss budget (Section~\ref{sec:planning}).} A lossless model whose inputs are scaled by $\gamma^{t-1}$ in interval $t$ is always feasible for the leaky fleet and, for an initially empty fleet, keeps at least the fraction $\gamma^{T-1}$ of its flexibility; for charged fleets we give the exact factor of this construction, an absolute error bound, and a served-energy guarantee of $\gamma^{T-1}$ from any initial charge.
+\item \textbf{A compiler and exact certificates (Sections~\ref{sec:compiler} and~\ref{sec:application}).} Awkward decimal efficiencies can make exact models large. We approximate only the port ratio, keep the actual efficiency, and obtain certified inner and outer models. On U.S. Energy Information Administration (EIA) inventory and demand data, two optimal-schedule brackets for a 277-device fleet are verified with rational arithmetic, independently of the optimiser.
+\end{itemize}
+
+\paragraph{What is not claimed.} The theorems concern an idealised model: one connection point with no network limits, constant retention, power and capacity, and (where stated) common charging directions. The lower bound is a worst case; its witnesses use finely separated capacities and long horizons (Table~\ref{tab:horizons}), so it does not say that typical battery fleets resist compression over a day-ahead horizon. It also does not cover replacements whose retention differs between stores or changes over time. The data application uses \emph{no} standing loss: it illustrates the lossless compiler and the certificates, not the leaky theory. No operational, financial or emissions outcome is shown.
+
+\paragraph{Road map.} Section~\ref{sec:model} fixes the model and notation. Section~\ref{sec:lossless} proves the lossless representation. Section~\ref{sec:lower} proves the standing-loss lower bound and quantifies its witness horizons. Section~\ref{sec:fixed} proves the fixed-horizon upper bound and reports exact counts. Section~\ref{sec:planning} gives the planning model and its guarantees. Section~\ref{sec:compiler} gives the compiler, and Section~\ref{sec:application} the data application. Section~\ref{sec:related} places the work in the literature, and Section~\ref{sec:limits} lists limits and open questions.
+
+\section{Model and notation}\label{sec:model}
+
+\emph{This section states the single storage model used throughout.}
+
+Time is divided into $T$ intervals of equal length. Store $i$ has capacity $E_i>0$, initial stock $s_i\in[0,E_i]$, usable discharge limit $p_i\ge0$ and usable charge limit $q_i\ge0$ per interval, and common retention factor $\gamma\in(0,1]$:
+\begin{equation}\label{eq:model}
+x_{i0}=s_i,\qquad x_{it}=\gamma x_{i,t-1}+u_{it},\qquad 0\le x_{it}\le E_i,\qquad -p_i\le u_{it}\le q_i\qquad(t=1,\dots,T).
+\end{equation}
+Positive $u_{it}$ charges the store. Terminal stocks are free unless stated otherwise. The fleet exposes only the aggregate input $U_t=\sum_i u_{it}$. We write $\cP_\gamma(s)\subset\mathbb R^T$ for the set of attainable aggregate input sequences $(U_1,\dots,U_T)$ and call two fleets \emph{exactly equivalent on horizon $T$} if these sets coincide. A store has \emph{symmetric ports} if $p_i=q_i=:\rho_i$; its normalised duration is then $e_i=E_i/\rho_i$, the number of full-rate intervals needed to fill it ignoring loss. Conversion efficiency $\eta$ is separate from $\gamma$: with interval length $\Delta$ hours and bus power ratings $P_i,Q_i$, the usable limits are $p_i=P_i\Delta$ and $q_i=\eta Q_i\Delta$. Table~\ref{tab:notation} collects the notation. Some standard terms: a store's \emph{ports} are its charge and discharge limits; the \emph{Minkowski sum} of sets $A$ and $B$ is $\{a+b:a\in A,b\in B\}$, so a fleet's aggregate set is the Minkowski sum of its stores' sets; the \emph{support function} of a compact convex set $C$ is $h_C(w)=\max_{x\in C}w^\top x$, and two such sets are equal exactly when their support functions agree; a \emph{radial} factor $\beta$ means that the scaled set $\beta C$ is contained in another set; and a \emph{causal} policy or map uses only information available up to the current interval.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}ll@{}}\toprule
+Symbol & Meaning\\\midrule
+$\gamma$ & retention factor per interval ($\gamma=1$: no standing loss)\\
+$\eta$ & charging conversion efficiency\\
+$\Gamma\ge1$ & compiler tolerance on the discharge/charge ratio (Section~\ref{sec:compiler})\\
+$E_i,s_i,p_i,q_i,\rho_i$ & capacity, initial stock, discharge limit, charge limit, symmetric limit\\
+$e_i=E_i/\rho_i$ & normalised duration (intervals)\\
+$\cP_\gamma(s)$ & attainable aggregate input sequences from initial stocks $s$\\
+$X_T(e)$ & normalised state trajectories of one empty unit-port store (Section~\ref{sec:fixed})\\
+$D_\gamma$ & $\operatorname{diag}(1,\gamma,\dots,\gamma^{T-1})$\\
+$b_j$ & knots of the distinguishing experiment (Section~\ref{sec:lower})\\\bottomrule
+\end{tabular}
+\caption{Notation.}\label{tab:notation}
+\end{table}
+
+\section{Zero standing loss: a population-independent exact basis}\label{sec:lossless}
+
+\emph{This section proves that without standing loss a bounded number of stores is exactly equivalent to any fleet in a duration-bounded class, for every horizon.}
+
+\begin{theorem}[Lossless finite basis]\label{thm:lossless}
+Let $\gamma=1$ and suppose every store has $p_i=n\rho_i$, $q_i=m\rho_i$ for fixed positive integers $n,m$ and some $\rho_i>0$. Let $K=\max_i\lceil E_i/\rho_i\rceil$. Then the fleet is exactly equivalent, on every horizon, to a fleet of at most $K(K+3)/2$ stores with the same ratio $n:m$; if all initial stocks are zero, at most $K$ stores suffice. In particular every initially empty symmetric-port fleet with $E_i/\rho_i\le3$ is exactly equivalent to at most three stores, for every horizon. Both directions are given by maps that use only the current state.
+\end{theorem}
+
+\begin{proof}
+\emph{One store.} Fix a store with parameters $(E,s,n\rho,m\rho)$ and, for $v\in[0,1)$, put $a(v)=\lfloor E/\rho+v\rfloor$, $b(v)=\lfloor s/\rho+v\rfloor$ and $Z_t(v)=\lfloor x_t/\rho+v\rfloor$. The functions $a,b$ have at most two breakpoints in $[0,1)$, so $[0,1)$ splits into at most three intervals $I$ of length $w_I>0$ on which $a=a_I$ and $b=b_I$ are constant. Give component $I$ capacity $a_I\rho w_I$, initial stock $b_I\rho w_I$, discharge limit $n\rho w_I$ and charge limit $m\rho w_I$, and state $y_I(t)=\rho\int_I Z_t(v)\,dv$. Monotonicity of the floor gives $0\le Z_t\le a_I$ and $Z_0=b_I$ on $I$; integrality of $n,m$ gives $-n\le Z_t-Z_{t-1}\le m$, because $x_{t-1}/\rho+v-n\le x_t/\rho+v\le x_{t-1}/\rho+v+m$ and the floor commutes with integer shifts. Integrating proves that each component is feasible, and $\int_0^1\lfloor z+v\rfloor\,dv=z$ for $z\ge0$ shows that the components add up to $x_t$. Conversely, adding any feasible component trajectories gives a feasible trajectory of the original store: capacities and initial stocks add to $E$ and $s$, and the component limits add to at most $n\rho$ and $m\rho$.
+
+\emph{Grouping.} Components with the same integer pair $(a,b)$, $0\le b\le a\le K$, $a\ge1$, have proportional parameters, so their sum is a single store with parameters $(aW,bW,nW,mW)$, where $W$ is the total weight; a grouped state is lifted back by giving each component its weight share. There are $\sum_{a=1}^K(a+1)=K(K+3)/2$ pairs, and only $b=0$ occurs when all stores start empty. Components with $a=0$ are identically zero. Both the decomposition and the lift use only the current state. For symmetric empty stores with $E_i/\rho_i\le3$ the only types are $a\in\{1,2,3\}$.
+\end{proof}
+
+\begin{remark}[What the maps preserve]\label{rem:causal}
+Because both maps act on the current state, a controller for either fleet can be run on the other by keeping an internal copy of its own state, so the two fleets admit the same causal aggregate policies under the same information. The maps are not inverse to each other on arbitrary states. Individual cyclic conditions $x_i(T)=s_i$ correspond to $z_j(T)=z_j(0)$ for the grouped stores. With a common conversion efficiency $\eta<1$ and a common charging or discharging direction in each interval, both maps preserve signs, so bus energy is preserved as well.
+\end{remark}
+
+\section{Standing loss: the count must grow with the horizon}\label{sec:lower}
+
+\emph{This section proves that with any standing loss no horizon-free bound of the kind in Theorem~\ref{thm:lossless} exists, and quantifies how long the distinguishing experiment must be.}
+
+\begin{theorem}[Standing-loss lower bound]\label{thm:lower}
+Fix $0<\gamma<1$ and an integer $N\ge1$. There is a horizon $T_N(\gamma)$, equal to $2N+1$ if $\gamma\le2/3$ and to $2+L(2N+1)$ with the odd integer $L$ defined in Section~\ref{sec:ramp} otherwise, and an initially empty fleet of $N$ symmetric-port stores with $0<E_i/\rho_i<3$, with the following property. Every fleet of stores with the same retention $\gamma$ that is exactly equivalent to it on horizon $T_N(\gamma)$ has at least $N$ stores. Here each replacement store may have any constant capacity $E_j>0$, any constant limits $p_j,q_j\ge0$ (possibly unequal or zero) and any initial stock in $[0,E_j]$, and has one scalar state obeying \eqref{eq:model} with free terminal state.
+\end{theorem}
+
+The proof uses only the aggregate feasible set. Its idea is to run a fixed sign pattern of greedy charging and discharging, read off the total stock at regularly spaced times, and measure a discrete curvature of that stock as a function of a ``ramp'' variable. The target fleet has $N$ separated curvature spikes; every same-retention store, whatever its parameters, can produce curvature at no more than two adjacent positions.
+
+\subsection{A probe that sees only the aggregate}
+
+Fix signs $\sigma_1,\dots,\sigma_T\in\{-1,+1\}$ and take the lexicographic maximiser of $(\sigma_1U_1,\dots,\sigma_TU_T)$ over the aggregate set; it exists by compactness and depends only on the set. Every feasible prefix of a store extends to the full horizon with zero input, because $\gamma x\in[0,E]$ whenever $x\in[0,E]$ and $0\in[-p,q]$. Hence the first coordinate's aggregate maximum is the sum of the individual maxima, which forces every store to its individual extreme; each resulting state is unique, and induction over the prefix applies the same argument at every step. So the probe drives each store, target or replacement, through the deterministic maps
+\begin{equation}\label{eq:extreme}
+C(x)=\min(E,\gamma x+q)\quad(\sigma_t=+1),\qquad D(x)=\max(0,\gamma x-p)\quad(\sigma_t=-1).
+\end{equation}
+From the common aggregate probe flow compute $S^0_0=0$, $S^0_t=\gamma S^0_{t-1}+U_t$. For the empty target, $S^0_t$ is its total stock. A replacement with initial total stock $S_0$ has total stock $S^0_t+\gamma^tS_0$.
+
+\subsection{A bounded-duration ramp}\label{sec:ramp}
+
+We now choose a prefix, a repeated word and sample times such that every empty symmetric-port store with limit $\rho$ and capacity $E$ has sampled stock
+\begin{equation}\label{eq:ramp}
+X_j(E,\rho)=\rho\min(E/\rho,\;b_j),\qquad j\ge0,
+\end{equation}
+for a strictly increasing sequence of knots $b_j$ with limit $B\le3$.
+
+\emph{Case $0<\gamma\le2/3$.} Charge in every interval and sample after each one: $b_j=(1-\gamma^j)/(1-\gamma)$ and $B=1/(1-\gamma)\le3$. A capacity below $B$, once reached, is kept because it lies below the charging equilibrium; larger capacities are never reached. This gives \eqref{eq:ramp}, with $L=1$ and no prefix.
+
+\emph{Case $2/3<\gamma<1$.} Choose $k=1$ if $\gamma<3/4$; otherwise let $k\ge1$ be the largest integer with $\gamma^{2k+1}\ge1/3$ (it exists since $\gamma^3\ge27/64>1/3$). Put $L=2k+1$, $r=\gamma^L$,
+\[
+H=\frac{1+r}{(1+\gamma)(1-r)},\qquad B=1+\gamma H,\qquad b_0=1+\gamma,\qquad b_j=B-(B-b_0)r^j.
+\]
+Use the prefix $(+,+)$ and then repeat the word $w=(-,+)^{k-1},-,+,+$ of length $L$, sampling after the prefix and after each complete word. We first check
+\begin{equation}\label{eq:ineq}
+r>\frac{\gamma}{2+\gamma},\qquad H>1,\qquad b_0<B<3,\qquad B<\frac1{1-\gamma}.
+\end{equation}
+If $\gamma<3/4$ then $r=\gamma^3$ and $\gamma^2(2+\gamma)>32/27>1$; also $H<\frac{1+27/64}{(5/3)(1-27/64)}=\frac{273}{185}$, so $B<1+\frac34\cdot\frac{273}{185}<3$. If $\gamma\ge3/4$, maximality of $k$ gives $1/3\le r<1/(3\gamma^2)$; the first inequality gives $r>\gamma/(2+\gamma)$, and monotonicity of $B$ in $r$ gives $B<1+\frac{\gamma(3\gamma^2+1)}{(1+\gamma)(3\gamma^2-1)}$, which is less than $3$ because $3\gamma^3+6\gamma^2-3\gamma-2$ equals $25/64$ at $\gamma=3/4$ and increases on $[3/4,1)$. In both cases $r>\gamma/(2+\gamma)$ is equivalent to $H>1$, which gives $B>b_0$. Finally $B<1/(1-\gamma)$ because the cross-multiplied difference is $2\gamma(\gamma-r)>0$.
+
+Normalise $\rho=1$ and write $e=E$. If $e\le b_0=1+\gamma$, two consecutive charging steps fill the store from any state, so every sample equals $e$. If $e>b_0$, the prefix ends at $b_0$. Suppose a sample $y$ satisfies $b_0\le y\le\min(e,B)$. During the alternating part of the word the peak-to-peak map $y\mapsto\gamma^2y+(1-\gamma)$ has fixed point $1/(1+\gamma)<b_0$, so successive peaks decrease and never reach capacity. The lowest state occurs just before the final two charges and, at $y=b_0$, equals $\bigl((2+\gamma)\gamma^{2k}-1\bigr)/(1+\gamma)>0$ by~\eqref{eq:ineq}; it increases with $y$, so the lower bound $0$ never binds. Since $B<1/(1-\gamma)$, the last two charges increase the state, and a capacity reached at the penultimate step is kept at the last. Therefore one word maps $y\mapsto\min(e,ry+c)$ with $c=(1-r)B$, and induction gives $y_j=\min(e,b_j)$, which is~\eqref{eq:ramp}.
+
+\subsection{Curvature of the sampled stock}
+
+For any sequence $A_j$ define, for the strictly increasing knots $b_j$,
+\begin{equation}\label{eq:curv}
+\delta_j(A)=\frac{A_j-A_{j-1}}{b_j-b_{j-1}},\qquad \kappa_j(A)=\delta_j(A)-\delta_{j+1}(A)\qquad(j\ge1).
+\end{equation}
+An empty symmetric store with $\rho=1$ and $e=b_\ell$ has $\delta_j(A)=1$ for $j\le\ell$ and $0$ afterwards, so its curvature is a single unit at index $\ell$. The target fleet has $\rho_i=1$ and $E_i=b_{2i}$, $i=1,\dots,N$; its sampled stock $A_j=\sum_i\min(b_{2i},b_j)$ has curvature $1$ at $j=2,4,\dots,2N$ and $0$ at the odd indices between them. All target capacities are below $B\le3$.
+
+\subsection{Every same-retention store has curvature at two adjacent indices at most}
+
+Write $\clip(v;\ell,h)=\min(h,\max(\ell,v))$. One step of~\eqref{eq:extreme} is $x\mapsto\clip(\gamma x+d;0,E)$ with $d=q$ or $d=-p$, including zero limits. Because
+\[
+\clip\bigl(\gamma\clip(v;\ell,h)+d;0,E\bigr)=\clip\bigl(\gamma v+d;\clip(\gamma\ell+d;0,E),\clip(\gamma h+d;0,E)\bigr),
+\]
+a whole word of length $L$ maps $x\mapsto f(x)=\clip(rx+c;\ell,h)$ with the \emph{same} slope $r=\gamma^L$ for every replacement store; only $c,\ell,h$ depend on the store. Let $y_j$ be the replacement store's state after the prefix and $j$ words. Then $y_1\in[\ell,h]$ whatever the initial stock, and with $a=c/(1-r)$,
+\[
+y_j=\clip\bigl(a+(y_1-a)r^{j-1};\ell,h\bigr)\qquad(j\ge1):
+\]
+if $a\in[\ell,h]$ the interval is invariant; if $a<\ell$ the orbit decreases affinely until it reaches $\ell$ and then stays there; if $a>h$ it increases until $h$ and stays. Since $r^j=(B-b_j)/(B-b_0)$ is affine in $b_j$, the sequence $(y_j)_{j\ge1}$ is an affine function of $b_j$ up to at most one switch to a constant. Hence only the knot interval containing the switch can carry an intermediate slope, and $\kappa_j$ restricted to $j\ge2$ (which involves only $y_1,y_2,\dots$) is nonzero at no more than two adjacent indices. No sign condition is needed.
+
+\subsection{Proof of Theorem~\ref{thm:lower}}
+
+Suppose a same-retention fleet is exactly equivalent to the target on the horizon $T_N(\gamma)$, which contains the prefix and $2N+1$ words. The lexicographic probe depends only on the aggregate set, so both fleets produce the same flow and the same $S^0$. At the sample times $t_j=\tau+jL$ ($\tau$ the prefix length), the replacement's total stock is the target's $A_j$ plus $\gamma^{t_j}S_0=\gamma^\tau S_0\,(B-b_j)/(B-b_0)$, which is affine in $b_j$ and has zero curvature. So the replacement stores' sampled stocks, summed, have curvature $1$ at $2,4,\dots,2N$, computed from samples $1,\dots,2N+1$ only. Each replacement store has nonzero curvature at no more than two adjacent indices, hence at no more than one of the even indices $2,4,\dots,2N$; a sum cannot be nonzero where every summand is zero. Therefore at least $N$ replacement stores are needed. \qed
+
+\begin{corollary}[Linear growth with the horizon]\label{cor:horizon}
+For the class of initially empty symmetric-port fleets with $E_i/\rho_i<3$ and retention $\gamma<1$, the worst-case number of same-retention stores needed for exact equivalence on horizon $T$ is at least $\lfloor (T-1)/2\rfloor$ if $\gamma\le2/3$ and at least $\max\{0,\lfloor (T-2-L)/(2L)\rfloor\}$ otherwise. At $\gamma=1$ it is at most $3$ for every $T$ (Theorem~\ref{thm:lossless}).
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:lower} with the largest $N$ for which $T_N(\gamma)\le T$; equivalence on horizon $T$ implies equivalence on the shorter horizon, because every prefix set is the projection of the longer set (zero continuation is always feasible).
+\end{proof}
+
+\paragraph{How long is the distinguishing experiment?} Near $\gamma=1$ the word length $L$ is of order $(1-\gamma)^{-1}\ln3$, and adjacent knots differ by $(B-b_0)(1-r)r^j$, so the witness needs long horizons and finely separated capacities. Table~\ref{tab:horizons} gives exact values. At a retention of $0.999$ per interval the first nontrivial witness ($N=2$) needs $5{,}487$ intervals, and the proved lower bound at a $48$-interval horizon is zero. The theorem is therefore a statement about exactness over long horizons; it is not a noise-robust identification result and not a lower bound on approximation error. Section~\ref{sec:planning} shows that, at a fixed horizon, the approximation error of a simple planning model is bounded and vanishes as $\gamma\to1$.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+$\gamma$ per interval & $L$ & $T_2(\gamma)$ & $T_5(\gamma)$ & bound at $T=48$ & at $T=168$ & at $T=8760$\\\midrule
+$1/2$ & 1 & 5 & 11 & 23 & 83 & 4379\\
+$4/5$ & 3 & 17 & 35 & 7 & 27 & 1459\\
+$9/10$ & 9 & 47 & 101 & 2 & 8 & 486\\
+$0.99$ & 109 & 547 & 1201 & 0 & 0 & 39\\
+$0.999$ & 1097 & 5487 & 12069 & 0 & 0 & 3\\
+$0.9999$ & 10985 & 54927 & 120837 & 0 & 0 & 0\\\bottomrule
+\end{tabular}
+\caption{Witness horizons $T_N(\gamma)$ of Theorem~\ref{thm:lower} and the lower bound of Corollary~\ref{cor:horizon} at three horizons (exact integer arithmetic).}\label{tab:horizons}
+\end{table}
+
+\section{At a fixed horizon the count is bounded}\label{sec:fixed}
+
+\emph{This section shows that the growth in Section~\ref{sec:lower} is a horizon effect: at any fixed horizon, initially empty symmetric-port fleets with common retention and bounded duration need a number of stores independent of the fleet size, and we bound that number for small horizons.}
+
+For one empty store with symmetric limit $1$ and capacity $e$, define its set of state trajectories
+\[
+X_T(e)=\{x\in\mathbb R^T:\ 0\le x_t\le e,\ -1\le x_t-\gamma x_{t-1}\le 1\ (t=1,\dots,T),\ x_0=0\}.
+\]
+A store $(E,\rho)$ has state set $\rho X_T(E/\rho)$. Because every store shares $\gamma$, the aggregate input is the image of the aggregate state under the invertible map $(\mathcal Lx)_t=x_t-\gamma x_{t-1}$, so the aggregate input set of an empty symmetric fleet is $\mathcal L\bigl(\sum_i\rho_iX_T(e_i)\bigr)$, a Minkowski sum. Let $S_T=\sum_{k=0}^{T-1}\gamma^k$. Every trajectory in $X_T(e)$ satisfies $x_t\le S_T$, so $X_T(e)=X_T(S_T)$ for $e\ge S_T$.
+
+The constraint matrix of $X_T(e)$ does not depend on $e$, and the right-hand side is affine in $e$. Call a set $\mathcal B$ of $T$ linearly independent constraints a \emph{basis}; its basic solution $x_{\mathcal B}(e)$ is affine in $e$ and is feasible exactly on an interval $I_{\mathcal B}$ (possibly empty). Let $\mathcal C_T(\gamma)$ be the finite set of endpoints of the intervals $I_{\mathcal B}$ lying in $(0,S_T)$, over all bases.
+
+\begin{lemma}\label{lem:linear}
+Let $c<c'$ be consecutive points of $\mathcal C_T(\gamma)\cup\{0,S_T\}$. For $e=\theta c+(1-\theta)c'$ with $\theta\in[0,1]$, $X_T(e)=\theta X_T(c)+(1-\theta)X_T(c')$.
+\end{lemma}
+
+\begin{proof}
+For every cost vector $w$, the linear programme $\max\{w^\top x: x\in X_T(e)\}$ is feasible ($0\in X_T(e)$) and bounded, and its constraint matrix has rank $T$; so for each $e$ in the open interval $(c,c')$ it has an optimal basis $\mathcal B$ that is primal feasible at $e$ and dual feasible for $w$. Dual feasibility does not involve $e$. Since no endpoint of $I_{\mathcal B}$ lies in $(c,c')$, the basis is primal feasible on all of $[c,c']$, and by weak duality $h_e(w):=\max_{X_T(e)}w^\top x=w^\top x_{\mathcal B}(e)$ there. So the support function $h_e(w)$ is affine in $e$ on $[c,c']$ for every $w$, which is the stated Minkowski identity for compact convex sets.
+\end{proof}
+
+\begin{theorem}[Fixed-horizon finite basis]\label{thm:fixed}
+Fix $T$, $0<\gamma\le1$ and $K>0$. Let $c_1<\dots<c_m$ be the points of $\mathcal C_T(\gamma)$ below $K'=\min(K,S_T)$, and $c_{m+1}=K'$. Every initially empty symmetric-port fleet with retention $\gamma$ and $E_i/\rho_i\le K$, of any size, is exactly equivalent on horizon $T$ to a fleet of at most $m+1$ empty symmetric-port stores with the same retention, whose normalised durations lie in $\{c_1,\dots,c_{m+1}\}$.
+\end{theorem}
+
+\begin{proof}
+Replace $e_i>S_T$ by $S_T$ without changing $X_T(e_i)$. By Lemma~\ref{lem:linear}, each $\rho_iX_T(e_i)$ equals $\rho_i\theta_iX_T(c_k)+\rho_i(1-\theta_i)X_T(c_{k+1})$ for the interval containing $e_i$ (with $X_T(0)=\{0\}$). Summing and collecting terms gives $\sum_kW_kX_T(c_k)$ with $W_k\ge0$, and $W_kX_T(c_k)$ is the state set of one empty store with capacity $W_kc_k$ and limits $W_k$. Applying $\mathcal L$ gives equality of the aggregate input sets.
+\end{proof}
+
+Theorem~\ref{thm:fixed} gives equality of aggregate feasible sets on the stated horizon (and so on every shorter horizon); unlike Theorem~\ref{thm:lossless} it supplies no state-by-state causal map. Since there are finitely many bases, $m$ is finite and independent of the fleet; for $K\ge3$, Theorem~\ref{thm:lower} shows that it must grow with $T$ when $\gamma<1$. (For $K\le1$ the limits never bind, $X_T(e)=e[0,1]^T$, and one store suffices.) At $\gamma=1$ the computed candidate set below $3$ is $\{1,2\}$ for $T=3,\dots,6$, consistent with Theorem~\ref{thm:lossless}.
+
+\paragraph{Exact computation.} We enumerated all bases of $X_T(e)$ with rational arithmetic and recorded $\mathcal C_T(\gamma)$ below $K'=\min(3,S_T)$. Table~\ref{tab:fixed} summarises the resulting bounds $m+1$; Figure~\ref{fig:main} (left) plots them.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lccccccl@{}}\toprule
+$\gamma$ & $T=2$ & 3 & 4 & 5 & 6 & 7 & candidate points other than the knots $b_j$\\\midrule
+$1$ (no loss) & 2 & 3 & 3 & 3 & 3 & -- & integers $1,2$ only (Theorem~\ref{thm:lossless})\\
+$1/3$ & 2 & 3 & 4 & 5 & 6 & -- & none\\
+$1/2$ & 2 & 3 & 4 & 5 & 6 & 7 & none\\
+$3/5$ & 2 & 3 & 5 & 6 & 7 & -- & $5/3=1/\gamma$\\
+$2/3$ & 2 & 4 & 5 & 7 & 10 & -- & $3/2=1/\gamma$, $139/81$, $33/19$, $521/243$\\
+$4/5$ & 2 & 4 & 5 & 8 & 11 & 13 & $5/4=1/\gamma$, $105/64$, \dots\ (8 at $T=7$)\\
+$9/10$ & 2 & 4 & 5 & 8 & 8 & -- & $10/9=1/\gamma$, $910/729$, $190/81$, $24751/10000$\\
+\midrule
+lower bound, $\gamma\le2/3$ & 0 & 1 & 1 & 2 & 2 & 3 & (Corollary~\ref{cor:horizon})\\\bottomrule
+\end{tabular}
+\caption{Upper bounds $m+1$ from Theorem~\ref{thm:fixed} on the number of same-retention stores that suffice for every empty symmetric-port fleet with $E_i/\rho_i\le3$ at horizon $T$ (exact enumeration). The knots are $b_j=(1-\gamma^j)/(1-\gamma)$.}\label{tab:fixed}
+\end{table}
+
+For $\gamma\in\{1/3,1/2\}$ every computed candidate point is a knot $b_j$, $j<T$, so $T$ stores with normalised durations $b_1,\dots,b_T$ suffice at horizon $T$. We have not proved this for all $T$:
+
+\begin{conjecture}
+For $0<\gamma\le1/2$ and every $T$, the candidate set $\mathcal C_T(\gamma)$ is $\{b_1,\dots,b_{T-1}\}$; hence at most $T$ stores suffice at horizon $T$, and the worst-case count lies between $\lfloor(T-1)/2\rfloor$ and $T$.
+\end{conjecture}
+
+For larger $\gamma$ further breakpoints appear, starting with $1/\gamma$ (the capacity that one full-rate discharge empties in one step). The candidate set is an upper bound on the true set of breakpoints, so the table entries are upper bounds.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\textwidth]{figure1.pdf}
+\caption{Left: worst-case number of same-retention stores needed for an exact replacement of empty symmetric fleets with $E/\rho\le3$. Without standing loss three suffice at every horizon; with retention $1/2$ the proved lower bound and the computed upper bound both grow with the horizon $T$; retention $4/5$ shows the computed upper bound. Right: fraction $\gamma^{T-1}$ of flexibility kept by the lossless planning model of Section~\ref{sec:planning}.}\label{fig:main}
+\end{figure}
+
+\section{A lossless planning model with an explicit loss budget}\label{sec:planning}
+
+\emph{This section gives the practical alternative: a lossless model, scaled in time, that is always feasible for the leaky fleet and loses a quantified share of its flexibility.}
+
+Let $D_\gamma=\operatorname{diag}(1,\gamma,\dots,\gamma^{T-1})$. In the planning model the stores are lossless, keep their capacities and limits, and start at $\gamma s_i$; its aggregate input set is $\cP_1(\gamma s)$. A schedule of the planning model is sent to the real fleet after multiplying the input of interval $t$ by $\gamma^{t-1}$.
+
+\begin{theorem}[Radial containment]\label{thm:radial}
+Let $0<\gamma<1$ and allow arbitrary $s_i\in[0,E_i]$ and $p_i,q_i\ge0$. With
+\[
+\alpha=\min_i\alpha_i,\qquad \alpha_i=\gamma^{T-1}\frac{E_i-\gamma s_i}{E_i-\gamma^Ts_i},
+\]
+we have $\alpha\,\cP_\gamma(s)\subseteq D_\gamma\cP_1(\gamma s)\subseteq\cP_\gamma(s)$, with explicit maps in both directions that use only the current state, the interval index and the declared horizon. For empty starts $\alpha=\gamma^{T-1}$. For each capacity and initial stock, $\alpha_i$ is the largest factor that depends only on $E_i,s_i,\gamma,T$ and makes the left inclusion hold for every admissible pair of limits; for particular limits a larger factor may hold.
+\end{theorem}
+
+\begin{proof}
+\emph{Right inclusion.} Given a planning trajectory $z$ with $z_{i0}=\gamma s_i$ and increments $v_{it}$, set $x_{i0}=s_i$ and $x_{it}=\gamma^{t-1}z_{it}$. Then $u_{i1}=z_{i1}-\gamma s_i=v_{i1}$ and $u_{it}=\gamma^{t-1}v_{it}$ for $t\ge2$; states stay in $[0,E_i]$ and inputs within the limits because $\gamma^{t-1}\le1$.
+
+\emph{Left inclusion.} Given a leaky trajectory $x$, set $z_{it}=\alpha\gamma^{1-t}x_{it}+(1-\alpha)\gamma s_i$ for $t=0,\dots,T$. Then $z_{i0}=\gamma s_i$ and $z_{it}-z_{i,t-1}=\alpha\gamma^{1-t}u_{it}$, which respects the limits because $\alpha\gamma^{1-t}\le\alpha\gamma^{1-T}\le1$. Nonnegativity is clear, and $z_{it}\le\alpha\gamma^{1-T}E_i+(1-\alpha)\gamma s_i\le E_i$ is equivalent to $\alpha\le\alpha_i$. The exposed input is $D_\gamma v=\alpha u$.
+
+\emph{Sharpness over limits.} Take one store whose charge limit satisfies $q\ge E-\gamma^Ts$ and the leaky input that is zero until interval $T$ and then charges $E-\gamma^Ts$. A planning input exposing the same zero prefix keeps stock $\gamma s$ until interval $T$, so its exposed final charge is at most $\gamma^{T-1}(E-\gamma s)$; a factor $\beta$ therefore needs $\beta(E-\gamma^Ts)\le\gamma^{T-1}(E-\gamma s)$, i.e.\ $\beta\le\alpha_i$.
+\end{proof}
+
+At $T=1$ the factor is $1$; at $\gamma=1$ the two models coincide (do not substitute a full store into the formula at $\gamma=1$, where it reads $0/0$). The factor decreases with the initial fill fraction, and for a full store it equals $\gamma^{T-1}(1-\gamma)/(1-\gamma^T)\to1/T$ as $\gamma\to1$: the all-schedules radial factor is conservative near full charge, because it compares two small charging headrooms. The next two results avoid this.
+
+\begin{proposition}[Absolute error]\label{prop:absolute}
+For every leaky aggregate input $U\in\cP_\gamma(s)$ there is $W\in D_\gamma\cP_1(\gamma s)$, obtained causally, with
+\[
+\|U-W\|_1\le\varepsilon_T:=(1-\gamma)(T-1)\sum_iE_i+\bar R\sum_{t=1}^T(1-\gamma^{t-1}),
+\]
+where $\bar R=\max\bigl\{\sum_i\min(p_i,E_i),\sum_i\min(q_i,E_i)\bigr\}$.
+\end{proposition}
+
+\begin{proof}
+Set $y_{i0}=\gamma s_i$, $y_{it}=\min\{E_i,y_{i,t-1}+u_{it}\}$ and $v_{it}=y_{it}-y_{i,t-1}$. At $t=1$, $y_{i1}=x_{i1}$; inductively $y_{i,t-1}+u_{it}\ge x_{i,t-1}+u_{it}\ge x_{it}\ge0$, so $y_{it}\ge x_{it}$ and no lower clipping occurs. Thus $v_{it}=u_{it}$ when $u_{it}\le0$ and $0\le v_{it}\le u_{it}$ otherwise, and $y$ is lossless-feasible. With curtailment $r_{it}=u_{it}-v_{it}\ge0$ and $d_{it}=y_{it}-x_{it}\ge0$ we have $r_{i1}=d_{i1}=0$ and $d_{it}-d_{i,t-1}=(1-\gamma)x_{i,t-1}-r_{it}$, so $\sum_tr_{it}=(1-\gamma)\sum_{t<T}x_{it}-d_{iT}\le(1-\gamma)(T-1)E_i$. Each lossless increment is bounded by its limit and its capacity, so $|V_t|\le\bar R$ for $V_t=\sum_iv_{it}$. With $W_t=\gamma^{t-1}V_t$, $|U_t-W_t|\le\sum_ir_{it}+(1-\gamma^{t-1})|V_t|$; summing gives the bound.
+\end{proof}
+
+The bound is uniform over initial stocks and tends to zero as $\gamma\to1$ at fixed $T$; so an objective that is $M$-Lipschitz in the $\ell_1$ norm loses at most $M\varepsilon_T$. So the horizon-uniform exact model order jumps at $\gamma=1$, while the fixed-horizon approximation error is continuous in $\gamma$. The bound does not preserve hard aggregate constraints: with $\gamma=1/2$, $T=3$, a store with $E=s=1$, $p=q=1$ following inputs $(1/2,0,1/2)$ and a store with $E=s=4$, $p=q=1$ following $(0,0,-1/2)$ have aggregate input $0$ in interval $3$, but the mapped inner input there is $-1/8$, violating a no-export constraint.
+
+\begin{theorem}[Served energy]\label{thm:service}
+Suppose exogenous surplus and deficit paths are given and, in every interval, all devices either charge from a common nonnegative surplus or discharge to serve a common nonnegative deficit, with idling and curtailment of charging allowed and no internal transfers. For any initial stocks, every causal policy of the leaky fleet can be simulated causally by a policy of the planning model whose real-fleet service in each deficit interval $t$ is exactly $\gamma^{t-1}$ times the original service and which never uses more surplus. Let $V_\gamma(s)$ be the best value, over causal policies of the leaky fleet from stocks $s$, of a service criterion, and $V_{\rm inner}(\gamma s)$ the best value over policies that operate the planning model and send its scaled inputs to the fleet. For nonnegative weighted served energy, and for monotone positively homogeneous expected or worst-case service criteria over exogenous scenarios,
+\[
+\gamma^{T-1}V_\gamma(s)\le V_{\rm inner}(\gamma s)\le V_\gamma(s),
+\]
+and the factor $\gamma^{T-1}$ is the best possible for this construction.
+\end{theorem}
+
+\begin{proof}
+Run the original policy internally on its own simulated states and map its inputs by the curtailment map of Proposition~\ref{prop:absolute}, then apply the forward map of Theorem~\ref{thm:radial}. On a deficit interval every $u_{it}\le0$, so $v_{it}=u_{it}$ and the real input is $\gamma^{t-1}u_{it}$; on a surplus interval $0\le\gamma^{t-1}v_{it}\le u_{it}$. No future information is used. For sharpness, take a full store with discharge limit $p>0$, capacity $E\ge p/\gamma^T$, no charging opportunity and a single deficit $p$ in interval $T$: the original serves $p$, and the planning model, starting at $\gamma E\ge p$, exposes at most $\gamma^{T-1}p$.
+\end{proof}
+
+Theorem~\ref{thm:service} does not cover arbitrary costs, mandatory charging, terminal-stock obligations or environments that react to the changed flow. With physical decay rate $a$ per hour and interval $\Delta$, $\gamma=e^{-a\Delta}$ and the empty-start factor is $e^{-a(H-\Delta)}$ for a physical horizon $H=T\Delta$. For example, at $T=48$, retention $0.9999$ gives $\gamma^{47}=0.9953107938$ and retention $0.999$ gives $0.9540649618$; at $0.999$ the factor is $0.97725$ at $T=24$, $0.84613$ at $T=168$ and $0.48706$ at $T=720$. These are arithmetic illustrations, not measured loss rates.
+
+When the planning model's stores share a rational port ratio, Theorem~\ref{thm:lossless} compresses it to a fleet whose size depends on the normalised durations only. The resulting planning model is small and time-dependent, which is consistent with Theorem~\ref{thm:lower}: it is not a time-invariant exact replacement.
+
+\section{A compiler for awkward port ratios}\label{sec:compiler}
+
+\emph{This section shows how to keep the exact lossless reduction useful when measured efficiencies have long decimal expansions.}
+
+Theorem~\ref{thm:lossless} needs a common ratio $n:m$, and $K$ scales with $n$ and $m$. With equal bus power ratings, a $2.7$-hour duration and hourly intervals, efficiency $\eta=0.9$ gives ratio $10:9$, $K=27$ and the type bound $K(K+3)/2=405$, whereas $\eta=0.9001$ gives $10000:9001$, $K=27000$ and the bound $364{,}540{,}500$. We therefore keep the actual $\eta$ in the conversion between bus energy and stored energy, and approximate only the usable port ratio.
+
+\begin{proposition}[Certified inner and outer models]\label{prop:compiler}
+Assume $p_i,q_i>0$ for every store. For a rational centre $R=n/m$ put $\rho_i^-=\min(p_i/n,q_i/m)$ and $\rho_i^+=\max(p_i/n,q_i/m)$, and give store $i$ the limits $(n\rho_i^\mp,m\rho_i^\mp)$ in the inner and outer fleet, keeping $E_i$ and $s_i$. With $r_i=p_i/q_i$ and $\lambda=\min_i\min(r_i/R,R/r_i)$, $\mu=1/\lambda$, for every horizon, $\gamma=1$, and with or without individual cyclic conditions $x_i(T)=s_i$,
+\[
+\lambda\cP\subseteq\cP^-\subseteq\cP\subseteq\cP^+\subseteq\mu\cP .
+\]
+Among pairs on the ray $(n\rho,m\rho)$ these limits are the componentwise largest below and smallest above the original. For a cluster and a tolerance $\Gamma\ge1$, the admissible centres form $[\max_ir_i/\Gamma,\ \Gamma\min_ir_i]$; if this interval contains a rational number (it does whenever it has positive length or rational endpoints), the rational of least denominator in this interval (least numerator on ties) minimises the index bounds $K^-=\max_i\lceil E_i/\rho_i^-\rceil$ and $K^+=\max_i\lceil E_i/\rho_i^+\rceil$ over all admissible centres.
+\end{proposition}
+
+\begin{proof}
+The middle inclusions follow from ordered limits. For the outer ones, map $x_i\mapsto s_i+\lambda(x_i-s_i)$, a convex combination of two states in $[0,E_i]$ that starts (and, if cyclic, ends) at $s_i$ and scales increments by $\lambda\le\min(p_i^-/p_i,q_i^-/q_i)$; similarly $z_i\mapsto s_i+(z_i-s_i)/\mu$. The ray statement is immediate from $\rho\le p_i/n$, $\rho\le q_i/m$ (or the reverse). For the centre, if $n_0/m_0$ has least denominator then every admissible $n/m$ has $m\ge m_0$ and $n\ge\lceil \underline Rm\rceil\ge\lceil \underline Rm_0\rceil=n_0$, where $\underline R$ is the left endpoint; $K^\pm$ are nondecreasing in $n$ and $m$.
+\end{proof}
+
+With a common efficiency below one and a common direction in each interval, the contractions and the maps of Theorem~\ref{thm:lossless} preserve signs, so bus energy is computed with the actual $\eta$. In the $0.9001$ example the centre $10:9$ gives $\lambda=9000/9001$, $\mu=9001/9000$ and $K^\pm=27$. Least-denominator selection is classical (continued fractions); the proposition only uses it to minimise a representation bound. It does not minimise the number of occupied types, and our clustering of ratios is a declared greedy heuristic. Composing with Theorem~\ref{thm:radial}, a leaky planning model compiled this way keeps at least the factor $\lambda\alpha$.
+
+\section{Application to reported U.S. battery ratings}\label{sec:application}
+
+\emph{This section applies the lossless compiler and the exact certificates to public data. It does not use standing loss, and it tests modelling claims, not operations.}
+
+\paragraph{Data and declared assumptions.} The inventory is Form EIA-860 for survey year 2025~\cite{eia860}: all 981 operating battery records with positive reported energy, charging power and discharging power (119{,}654.9 MWh, 40{,}374.2 MW charging and 41{,}127.8 MW discharging, as reported ratings). Demand is EIA-930 hourly data~\cite{eia930} for the California, Texas (ERCOT) and New England balancing authorities over 48 hours from 15 January and 15 April 2026, 00:00 UTC (288 observations, all present and positive). The inventory does not provide starting stocks, usable capacity, efficiency, standing loss or network limits, so these are declared: nameplate capacity is usable; starting fractions are fixed pseudo-random values in $[0.1,0.9]$ derived from each record's identifiers; efficiency is $1$, $0.9$ or $0.9001$; there is no standing loss; each authority is one bus; and every device must return to its own starting stock. With $\eta<1$, devices charge in hours below the window's median demand and discharge otherwise, an offline planning convention.
+
+\paragraph{Model sizes.} Table~\ref{tab:counts} shows the number of stores chosen by the compiler (the smallest of proportional grouping, the canonical types of Theorem~\ref{thm:lossless}, and a reassembly of those types into fewer physical stores) with separate authority pools and heterogeneous starts. The reassembly is accepted for a cluster only if the reassembled stores reduce, under Theorem~\ref{thm:lossless}, to exactly the same canonical types and weights, which makes the reassembled fleet exactly equivalent; this check is performed for every cluster. Reduction weakens at finer time resolution, the exact $0.9001$ model is no smaller than proportional grouping, and the tolerance $\Gamma=1.001$ recovers the $0.9$ counts without changing the efficiency used in the objective.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lrrrrr@{}}\toprule
+Interval & Proportional & \multicolumn{3}{c}{Exact, efficiency $\eta=$} & Inner, $\eta=0.9001$\\ & grouping & $1$ & $0.9$ & $0.9001$ & $\Gamma=1.001$\\\midrule
+60 min & 961 & 269 & 704 & 961 & 704\\
+30 min & 961 & 385 & 837 & 961 & 837\\
+15 min & 961 & 506 & 907 & 961 & 907\\
+5 min & 961 & 716 & 961 & 961 & 961\\\bottomrule
+\end{tabular}
+\caption{Stores in the compiled model, starting from 981 records (exact rational compiler).}\label{tab:counts}
+\end{table}
+
+\paragraph{Exact objective certificates.} For the California fleet (277 records; proportional grouping 266 stores; compiled lossless model 27 stores; with $\eta=9001/10000$ and $\Gamma=1001/1000$, inner model 159 and outer model 185 stores), the load-shaping objective
+\[
+J(Y)=\frac12\sum_{t=1}^{48}\Bigl(\frac{d_t+k_tY_t}{S}\Bigr)^2,\qquad k_t=1/\eta\text{ on charging hours, }1\text{ otherwise},\quad S=15{,}081.7\text{ MW},
+\]
+was optimised numerically on the compiled models, where $d_t$ is demand and $Y_t$ the aggregate change in stored energy. A verifier using only rational arithmetic then proves, for the \emph{original} 277-device model,
+\begin{align*}
+67.427971819160&\le J^*\le67.427972233287&&(\eta=0.9001,\ \Gamma=1.001),\\
+67.003696431465&\le J^*\le67.003702604222&&(\eta=1,\ \text{compiled lossless model}).
+\end{align*}
+The gaps are $4.14\times10^{-7}$ and $6.17\times10^{-6}$ (relative $6.1\times10^{-9}$ and $9.2\times10^{-8}$). The upper witness lists all $13{,}296$ device states, rounded and projected to satisfy every capacity, gated port and cyclic endpoint exactly. The lower witness gives, for each device, with limits enlarged to the outer ratio (unchanged in the lossless case), a support vertex and rational dual potentials $\pi_t$ satisfying
+\[
+c^\top u\ge\sum_{t=1}^T\min\{(c_t-\pi_t)\ell_t,(c_t-\pi_t)h_t\}+\sum_{t=1}^{T-1}\min\{0,(\pi_t-\pi_{t+1})E\}+(\pi_T-\pi_1)s
+\]
+for every feasible cyclic path ($\ell_t\le u_t\le h_t$, $0\le x_t\le E$, $x_0=x_T=s$), with equality at the vertex; the tangent inequality of the convex objective turns the summed support values into the lower bound. The verifier checks the input-file hashes and uses no optimiser, compiler or published oracle. The support vertices were generated with the greedy method of Mukhi, Loho and Abate~\cite{mukhi2026}, whose correctness the verifier does not assume. The objective is a dimensionless load-shaping measure; the gaps are not monetary savings.
+
+\section{Related work}\label{sec:related}
+
+\emph{This section separates what this paper adds from established methods.}
+
+Exact aggregate flexibility of lossless storage can be described by generalised polymatroids, with an efficient greedy support oracle; Mukhi, Loho and Abate develop this exact method~\cite{mukhi2026}. In the arXiv version of that work~\cite{mukhi2025arxiv} (Remark~4) they also observe that generalised-polymatroid edges point along $e_j$ or $e_j-e_k$, so that flexibility sets of leaky or lossy-charging devices are not generalised polymatroids. That is an obstruction for one representation of the feasible set. Mukhi and Abate extend generalised-polymatroid inner approximations to dissipative devices by optimising time-dependent bounds of a lossless base model~\cite{mukhi2025}. Theorem~\ref{thm:lower} concerns a different object, the number of same-retention physical stores in an exact replacement, and neither result implies the other. Our planning model scales inputs diagonally rather than optimising bounds, and we do not claim that either inner model dominates the other. Al Taha, Vincent and Bitar approximate heterogeneous electric-vehicle fleets by a few batteries~\cite{altaha2023}; Zhao and colleagues give geometric inner and outer approximations for thermostatic loads~\cite{zhao2017}; Hao and colleagues introduced generalised battery models with dissipation~\cite{hao2015}; Nandanoori and colleagues identify virtual-battery models from data~\cite{nandanoori2019}; \"Ozt\"urk and colleagues compare approximation algorithms~\cite{ozturk2022}; and Nazir and colleagues construct union-based inner approximations of Minkowski sums~\cite{nazir2018}. Evans, Tindemans and Angeli give optimal served-energy policies for heterogeneous storage~\cite{evans2019} and aggregated flexibility frameworks with recovery guarantees~\cite{evans2022}, and Angeli, Dong and Strbac show that charging-only (or discharging-only) heterogeneous fleets admit exact aggregate models with a number of constraints linear in the horizon and independent of fleet size~\cite{angeli2021}. Elsaadany and Almassalkhi study realisability of aggregate battery models~\cite{elsaadany2026}. The floor-interpolation identity behind Theorem~\ref{thm:lossless} is classical in discrete convex analysis~\cite{murota2001}. The integrating-factor scaling behind Theorem~\ref{thm:radial} is elementary; the contribution there is the explicit maps, the sharp factors and their composition with the finite lossless basis. A search of these sources and of the related literature did not find the same store-count statements; this does not establish priority.
+
+\section{Limits and open questions}\label{sec:limits}
+
+\emph{This section lists what the results do not show and the most consequential open problems.}
+
+\begin{itemize}[leftmargin=*,itemsep=1pt]
+\item \textbf{Exact model order at fixed horizon.} We prove finiteness for every $T$ and compute bounds for $T\le7$; the conjecture that $T$ stores suffice for $\gamma\le1/2$, and the exact growth rate in $T$ for $\gamma$ near one, are open. The lower bound and the computed upper bound differ by about a factor of two at $\gamma\le1/2$.
+\item \textbf{Other replacement classes.} Theorem~\ref{thm:lower} assumes the replacement shares the target's retention and is time-invariant. Replacements with their own retention factors, or with time-varying bounds (as in the planning model and in the dissipative method of~\cite{mukhi2025}), are not covered; the curvature argument relies on the common slope $\gamma^L$.
+\item \textbf{Scope of the model.} One bus, constant parameters, no network, degradation or outages; free terminal stocks in Sections~\ref{sec:lower}--\ref{sec:planning}; common directions where stated.
+\item \textbf{Data.} The application uses declared, not measured, operating parameters and no standing loss. Solver run-time comparisons are not part of this paper.
+\end{itemize}
+
+\section*{Data, code and authorship}
+
+All proofs are in this paper. The accompanying code (MIT licence) reproduces every number: exact rational checks of the lower-bound witness and of the constructions in Sections~\ref{sec:lossless} and~\ref{sec:planning}; the basis enumeration behind Table~\ref{tab:fixed} (the two $T=7$ entries with the runner's \texttt{--full} option); Table~\ref{tab:horizons}; the store counts of Table~\ref{tab:counts} from the inventory; and the verifier of both certificates with their input files. EIA data are U.S. public-domain works~\cite{eiacopyright}. Text and recorded outputs are released under CC0-1.0. The research, computations and drafting were carried out with AI assistance; the checks reported here are AI-assisted and are not peer review.
+
+\begin{thebibliography}{99}\small
+\bibitem{altaha2023} F.~Al~Taha, T.~Vincent and E.~Bitar. A multi-battery model for the aggregate flexibility of heterogeneous electric vehicles. In \emph{2023 American Control Conference (ACC)}, pp.~1243--1250, 2023. \doi{10.23919/ACC55779.2023.10156328}.
+\bibitem{angeli2021} D.~Angeli, Z.~Dong and G.~Strbac. Exact aggregate models for optimal management of heterogeneous fleets of storage devices. \emph{IEEE Transactions on Control of Network Systems} 11(3):1430--1439, 2024. \doi{10.1109/TCNS.2023.3338243}.
+\bibitem{eia860} U.S. Energy Information Administration. Form EIA-860 detailed data, survey year 2025. \url{https://www.eia.gov/electricity/data/eia860/}.
+\bibitem{eia930} U.S. Energy Information Administration. Hourly electric grid monitor, January--June 2026 balance data. \url{https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_BALANCE_2026_Jan_Jun.csv}.
+\bibitem{eiacopyright} U.S. Energy Information Administration. Copyrights and reuse. \url{https://www.eia.gov/about/copyrights_reuse.php}.
+\bibitem{elsaadany2026} M.~Elsaadany and M.~R.~Almassalkhi. Making aggregations reliable: realizability guarantees for battery fleets with heterogeneous power and energy limits. arXiv:2606.01562, 2026.
+\bibitem{evans2019} M.~P.~Evans, S.~H.~Tindemans and D.~Angeli. Minimizing unserved energy using heterogeneous storage units. \emph{IEEE Transactions on Power Systems} 34(5):3647--3656, 2019. \doi{10.1109/TPWRS.2019.2910388}.
+\bibitem{evans2022} M.~P.~Evans, S.~H.~Tindemans and D.~Angeli. Flexibility framework with recovery guarantees for aggregated energy storage devices. \emph{IEEE Transactions on Smart Grid} 13(5):3519--3531, 2022. \doi{10.1109/TSG.2022.3173900}.
+\bibitem{hao2015} H.~Hao, B.~M.~Sanandaji, K.~Poolla and T.~L.~Vincent. Aggregate flexibility of thermostatically controlled loads. \emph{IEEE Transactions on Power Systems} 30(1):189--198, 2015. \doi{10.1109/TPWRS.2014.2328865}.
+\bibitem{mukhi2025} K.~Mukhi and A.~Abate. Aggregate flexibility of thermostatically controlled loads using generalized polymatroids. arXiv:2504.00484, 2025.
+\bibitem{mukhi2026} K.~Mukhi, G.~Loho and A.~Abate. Exact characterization of aggregate flexibility via generalized polymatroids. \emph{IEEE Transactions on Smart Grid} 17(3):2131--2142, 2026. \doi{10.1109/TSG.2026.3659513}.
+\bibitem{mukhi2025arxiv} K.~Mukhi, G.~Loho and A.~Abate. Exact characterization of aggregate flexibility via generalized polymatroids. arXiv:2503.23458, version 2, 2025.
+\bibitem{murota2001} K.~Murota and A.~Shioura. Relationship of M-/L-convex functions with discrete convex functions by Miller and Favati--Tardella. \emph{Discrete Applied Mathematics} 115(1--3):151--176, 2001. \doi{10.1016/S0166-218X(01)00222-0}.
+\bibitem{nandanoori2019} S.~P.~Nandanoori, I.~Chakraborty, T.~Ramachandran and S.~Kundu. Identification and validation of virtual battery model for heterogeneous devices. arXiv:1903.01370, 2019.
+\bibitem{nazir2018} M.~S.~Nazir, I.~A.~Hiskens, A.~Bernstein and E.~Dall'Anese. Inner approximation of Minkowski sums: a union-based approach and applications to aggregated energy resources. In \emph{2018 IEEE Conference on Decision and Control (CDC)}, pp.~5708--5715, 2018. \doi{10.1109/CDC.2018.8618731}.
+\bibitem{ozturk2022} E.~\"Ozt\"urk, K.~Rheinberger, T.~Faulwasser, K.~Worthmann and M.~Prei\ss inger. Aggregation of demand-side flexibilities: a comparative study of approximation algorithms. \emph{Energies} 15(7):2501, 2022. \doi{10.3390/en15072501}.
+\bibitem{zhao2017} L.~Zhao, W.~Zhang, H.~Hao and K.~Kalsi. A geometric approach to aggregate flexibility modeling of thermostatically controlled loads. \emph{IEEE Transactions on Power Systems} 32(6):4721--4731, 2017. \doi{10.1109/TPWRS.2017.2674699}.
+\end{thebibliography}
+\end{document}

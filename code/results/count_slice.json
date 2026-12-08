@@ -1,0 +1,66 @@
+{
+ "table": [
+  {
+   "minutes": 60,
+   "original": 981,
+   "proportional": 961,
+   "Exact eta=1": 269,
+   "Exact eta=0.9": 704,
+   "Exact eta=0.9001": 961,
+   "Inner eta=0.9001, Gamma=1.001": 704
+  },
+  {
+   "minutes": 30,
+   "original": 981,
+   "proportional": 961,
+   "Exact eta=1": 385,
+   "Exact eta=0.9": 837,
+   "Exact eta=0.9001": 961,
+   "Inner eta=0.9001, Gamma=1.001": 837
+  },
+  {
+   "minutes": 15,
+   "original": 981,
+   "proportional": 961,
+   "Exact eta=1": 506,
+   "Exact eta=0.9": 907,
+   "Exact eta=0.9001": 961,
+   "Inner eta=0.9001, Gamma=1.001": 907
+  },
+  {
+   "minutes": 5,
+   "original": 981,
+   "proportional": 961,
+   "Exact eta=1": 716,
+   "Exact eta=0.9": 961,
+   "Exact eta=0.9001": 961,
+   "Inner eta=0.9001, Gamma=1.001": 961
+  }
+ ],
+ "authority_fleets": {
+  "CISO": {
+   "original": 277,
+   "proportional": 266,
+   "compiled_eta1": 27,
+   "compiled_eta0.9": 159,
+   "inner_eta0.9001_G1.001": 159,
+   "outer_eta0.9001_G1.001": 185
+  },
+  "ERCO": {
+   "original": 202,
+   "proportional": 193,
+   "compiled_eta1": 18,
+   "compiled_eta0.9": 80,
+   "inner_eta0.9001_G1.001": 80,
+   "outer_eta0.9001_G1.001": 86
+  },
+  "ISNE": {
+   "original": 153,
+   "proportional": 153,
+   "compiled_eta1": 30,
+   "compiled_eta0.9": 125,
+   "inner_eta0.9001_G1.001": 125,
+   "outer_eta0.9001_G1.001": 133
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "title": "Storage fleets and standing loss: when a few virtual batteries can replace many",
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "description": "<p><strong>Unrefereed research candidate.</strong> Without leakage three model batteries can stand in exactly for a whole fleet; with any leakage, the number needed grows with the planning horizon.</p><p><strong>Context.</strong> Grids now contain very large numbers of batteries: grid-scale units, home batteries, electric vehicles and thermal stores. Market and planning models cannot carry one set of variables per device, so planners replace a fleet by a few virtual batteries. The replacement is exact when the small model can follow every aggregate charging and discharging schedule the real fleet can, and nothing more. The paper asks how many virtual batteries of the same physical kind an exact replacement needs, and finds that the answer turns on standing loss: the share of stored energy that leaks away in each interval, described by a retention factor gamma.</p><p><strong>Results.</strong> (1) No standing loss (gamma = 1): every initially empty fleet of stores with equal charge and discharge limits and at most three intervals of duration is exactly equivalent to at most three stores, for every horizon and every fleet size (Theorem 1). (2) Any standing loss (0 &lt; gamma &lt; 1): for every N there is an empty N-store fleet that no fleet of fewer than N stores with the same retention reproduces exactly, even with arbitrary unequal power limits, capacities and initial charge (Theorem 3). The distinguishing horizon grows linearly in N, so the worst-case number of stores grows with the planning horizon (Corollary 4, Table 2); at retention 0.999 per interval the first nontrivial witness needs 5,487 intervals. (3) Fixed horizon: for initially empty fleets with equal charge and discharge limits and bounded duration, the number of stores needed at a fixed horizon does not depend on the fleet size (Theorem 6). Exact enumeration shows that T stores suffice at horizon T for retentions 1/3 and 1/2 at every horizon computed (T &lt;= 6, and T = 7 for 1/2); that this holds for every T is a conjecture (Conjecture 7), not a result. (4) Planning model: a lossless model with inputs scaled by gamma^(t-1) is always feasible for the leaky fleet and keeps at least the fraction gamma^(T-1) of an initially empty fleet's flexibility (for example 0.97725 over 24 intervals and 0.84613 over 168 at retention 0.999); under common charging directions it keeps that fraction of served energy from any initial charge (Theorems 8 and 10). (5) Compiler and certificates: a rational port-ratio compiler gives certified inner and outer models (Proposition 11); a change of recorded efficiency from 0.9 to 0.9001 moves the type bound from 405 to 364,540,500. For 277 Californian batteries on observed demand, two optimal-schedule brackets are verified in exact rational arithmetic (67.427971819160 to 67.427972233287, and 67.003696431465 to 67.003702604222 lossless).</p><p><strong>Related work.</strong> Mukhi, Loho and Abate describe exact aggregate flexibility by generalised polymatroids; Remark 4 of their arXiv version (2503.23458v2) notes an obstruction for leaky devices that concerns one representation of the feasible set, whereas Theorem 3 concerns the number of same-retention stores, and neither implies the other. Related approaches: Al Taha, Vincent and Bitar (multi-battery models for electric vehicles); Hao et al. and Zhao et al. (virtual battery models for thermostatic loads); Nazir et al. (union-based inner approximations); Evans, Tindemans and Angeli (served-energy policies and recovery guarantees); Angeli, Dong and Strbac (exact aggregate models); Öztürk et al. (comparison of approximation algorithms); Elsaadany and Almassalkhi (realisability). The floor-interpolation identity behind Theorem 1 is classical in discrete convex analysis (Murota and Shioura). No priority claim is made.</p><p><strong>Scope and assurance.</strong> Idealised model: one connection point, no network limits, constant parameters. The lower bound is a worst case that needs long horizons and finely separated capacities; it says nothing about day-ahead models of typical fleets. Replacement stores with their own or time-varying retention are not covered. The fixed-horizon count is computed only for small horizons; the general pattern is a conjecture. The data application uses no standing loss and declared (not measured) operating assumptions; no operational, financial or emissions outcome is claimed. Unrefereed candidate. Assurance: Internal AI-assisted checking only: two five-role AI-assisted review panels of an earlier write-up and a verification review of the revision, two independent AI proof audits (the second on this manuscript, including the fixed-horizon theorem), independent exact rational and integer computations, exact certificate verification, and a clean replay of every computation at release. These are AI-assisted checks, not human peer review. Nobody was contacted.</p><p><strong>Author and licences.</strong> Anonymous. Text, figure, certificates, recorded outputs and documentation: CC0-1.0. Code: MIT (may also be treated as CC0). EIA data extracts: U.S. public domain (source: U.S. Energy Information Administration). Fonts embedded in the PDFs keep their own licences (GUST for Latin Modern, DejaVu; see licences/).</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-08",
+ "doi": "10.5281/zenodo.24981445",
+ "keywords": [
+  "energy storage",
+  "aggregate flexibility",
+  "virtual battery",
+  "standing loss",
+  "exact aggregation",
+  "Minkowski sum",
+  "battery fleets",
+  "planning models",
+  "exact certificates",
+  "EIA-860"
+ ],
+ "notes": "Text, figure, certificates, recorded outputs and documentation CC0-1.0; code MIT; EIA data extracts U.S. public domain (source: U.S. Energy Information Administration); embedded fonts under their own licences (licences/).",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/storage-fleet-standing-loss/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/storage-fleet-standing-loss/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.23919/ACC55779.2023.10156328",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TCNS.2023.3338243",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TPWRS.2019.2910388",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TSG.2022.3173900",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TPWRS.2014.2328865",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TSG.2026.3659513",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1016/S0166-218X(01)00222-0",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/CDC.2018.8618731",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.3390/en15072501",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1109/TPWRS.2017.2674699",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "arXiv:2503.23458",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2504.00484",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:2606.01562",
+   "relation": "references",
+   "scheme": "arxiv"
+  },
+  {
+   "identifier": "arXiv:1903.01370",
+   "relation": "references",
+   "scheme": "arxiv"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+searched replacement pairs: 6054; gamma=1 fleets: 40
+FAILURES: 0
+ALL INDEPENDENT CHECKS PASSED

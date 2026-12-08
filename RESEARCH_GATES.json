@@ -1,0 +1,156 @@
+{
+ "schemaVersion": "1.0",
+ "provenance": "Compiled 8 December 2026 for 0.1.0-candidate from the dated Crossref and arXiv checks of 8 December 2026, the bibliography in manuscript.tex, REVIEW.md and the paper. It records scrutiny performed, not historical priority.",
+ "contributionMap": [
+  {
+   "claim": "Lossless finite basis: at most three stores for initially empty symmetric-port fleets with durations at most three intervals, every horizon",
+   "unit": "statement",
+   "paperLocation": "Theorem 1",
+   "searches": [
+    {
+     "date": "2026-12-08",
+     "corpus": "Crossref bibliographic records",
+     "query": "aggregate flexibility exact; virtual battery heterogeneous; generalised polymatroid flexibility; Minkowski sum inner approximation energy resources; heterogeneous storage fleets exact aggregate model"
+    },
+    {
+     "date": "2026-12-08",
+     "corpus": "arXiv API (title and abstract)",
+     "query": "aggregate flexibility AND (exact OR polymatroid); virtual battery AND heterogeneous; battery fleet AND aggregation AND (dissipat* OR standing loss OR leakage); exact time series aggregation storage"
+    }
+   ],
+   "closestPriorWork": "Murota and Shioura 2001 (floor-interpolation identity in discrete convex analysis); Mukhi, Loho and Abate 2026 (exact flexibility via generalised polymatroids)",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the identity is classical and credited; the store-count statement was not found in the sources checked; no priority claim"
+  },
+  {
+   "claim": "Standing-loss lower bound: N same-retention stores needed for every N; linear growth of the witness horizon",
+   "unit": "proof",
+   "paperLocation": "Theorem 3, Corollary 4",
+   "searches": [
+    {
+     "date": "2026-12-08",
+     "corpus": "Crossref bibliographic records",
+     "query": "aggregate flexibility exact; virtual battery heterogeneous; generalised polymatroid flexibility; Minkowski sum inner approximation energy resources; heterogeneous storage fleets exact aggregate model"
+    },
+    {
+     "date": "2026-12-08",
+     "corpus": "arXiv API (title and abstract)",
+     "query": "aggregate flexibility AND (exact OR polymatroid); virtual battery AND heterogeneous; battery fleet AND aggregation AND (dissipat* OR standing loss OR leakage); exact time series aggregation storage"
+    }
+   ],
+   "closestPriorWork": "Mukhi, Loho and Abate, arXiv:2503.23458v2, Remark 4 (obstruction for one representation of leaky devices)",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "Remark 4 concerns a representation, not the number of stores; neither implies the other; a search of limited scope, not proof of novelty"
+  },
+  {
+   "claim": "Fixed-horizon finite basis independent of fleet size, with computed bounds for small horizons",
+   "unit": "statement",
+   "paperLocation": "Lemma 5, Theorem 6, Table 3",
+   "searches": [
+    {
+     "date": "2026-12-08",
+     "corpus": "Crossref bibliographic records",
+     "query": "aggregate flexibility exact; virtual battery heterogeneous; generalised polymatroid flexibility; Minkowski sum inner approximation energy resources; heterogeneous storage fleets exact aggregate model"
+    },
+    {
+     "date": "2026-12-08",
+     "corpus": "arXiv API (title and abstract)",
+     "query": "aggregate flexibility AND (exact OR polymatroid); virtual battery AND heterogeneous; battery fleet AND aggregation AND (dissipat* OR standing loss OR leakage); exact time series aggregation storage"
+    }
+   ],
+   "closestPriorWork": "none found stating a fleet-size-independent count at fixed horizon",
+   "verdict": "new-in-bounded-search",
+   "verdictNote": "search of limited scope; Conjecture 7 is stated as a conjecture"
+  },
+  {
+   "claim": "Time-scaled lossless planning model with the factor gamma^(T-1), and a rational port-ratio compiler with certified inner and outer models",
+   "unit": "method",
+   "paperLocation": "Theorems 8 and 10, Proposition 11",
+   "searches": [
+    {
+     "date": "2026-12-08",
+     "corpus": "Crossref bibliographic records",
+     "query": "aggregate flexibility exact; virtual battery heterogeneous; generalised polymatroid flexibility; Minkowski sum inner approximation energy resources; heterogeneous storage fleets exact aggregate model"
+    },
+    {
+     "date": "2026-12-08",
+     "corpus": "arXiv API (title and abstract)",
+     "query": "aggregate flexibility AND (exact OR polymatroid); virtual battery AND heterogeneous; battery fleet AND aggregation AND (dissipat* OR standing loss OR leakage); exact time series aggregation storage"
+    }
+   ],
+   "closestPriorWork": "Evans, Tindemans and Angeli 2019 and 2022; Nazir et al. 2018; Al Taha, Vincent and Bitar 2023; Hao et al. 2015; Zhao et al. 2017",
+   "verdict": "partially-known-cited",
+   "verdictNote": "the scaling is elementary and stated as such; the explicit maps, sharp factors and composition with the finite basis are the contribution"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Mukhi, Loho and Abate, Exact characterization of aggregate flexibility via generalized polymatroids, arXiv:2503.23458v2",
+   "usedFor": "Remark 4 on leaky devices; relation to Theorem 3",
+   "readWhat": "arXiv version 2, including Remark 4",
+   "evidenceLocator": "https://arxiv.org/abs/2503.23458v2",
+   "date": "2026-12-08"
+  },
+  {
+   "citation": "U.S. Energy Information Administration, Copyrights and reuse",
+   "usedFor": "licence status of the EIA extracts",
+   "readWhat": "complete page",
+   "evidenceLocator": "https://www.eia.gov/about/copyrights_reuse.php",
+   "date": "2026-12-08"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "T stores suffice at horizon T for every T when gamma <= 1/2",
+   "closingQuestion": "Is Conjecture 7 true?",
+   "triedOrSearched": "two natural decompositions (clipping and tracking) were tested and fail; enumeration to T = 7",
+   "estimatedCost": "research problem",
+   "decision": "OPEN",
+   "cheap": false,
+   "reasonOpen": "stated as a conjecture in Section 5 and Section 10"
+  },
+  {
+   "limitation": "Growth rate of the fixed-horizon count for gamma near 1",
+   "closingQuestion": "How fast does the exact count grow with T?",
+   "triedOrSearched": "computed bounds to T = 7; lower bound floor((T-1)/2) for gamma <= 2/3",
+   "estimatedCost": "research problem",
+   "decision": "OPEN",
+   "cheap": false,
+   "reasonOpen": "bounds differ by about a factor of two"
+  },
+  {
+   "limitation": "Replacements with their own or time-varying retention",
+   "closingQuestion": "Does the lower bound survive other retention factors?",
+   "triedOrSearched": "the curvature argument uses the common slope gamma^L",
+   "estimatedCost": "research problem",
+   "decision": "OPEN",
+   "cheap": false,
+   "reasonOpen": "listed in Section 10"
+  },
+  {
+   "limitation": "Data application without standing loss and with declared assumptions",
+   "closingQuestion": "How do counts change with measured parameters and leakage?",
+   "triedOrSearched": "out of scope; stated in abstract, introduction, Section 8 and limits",
+   "estimatedCost": "weeks (data study)",
+   "decision": "OPEN",
+   "cheap": false,
+   "reasonOpen": "a different, empirical study"
+  }
+ ],
+ "extensionScout": {
+  "by": "internal AI-assisted review (two five-role panels, verification review, two proof audits, lead)",
+  "date": "2026-12-08",
+  "proposals": [
+   "fixed-horizon finite basis",
+   "general T-store sufficiency at fixed horizon",
+   "witness horizons for realistic retentions",
+   "served-energy guarantee from any initial charge"
+  ],
+  "actions": [
+   "Lemma 5 and Theorem 6 proved; Table 3 and Figure 1 computed",
+   "general proof attempted and dropped; stated as Conjecture 7",
+   "Table 2 added in integer arithmetic",
+   "Theorem 10 stated with defined value functions and policy class"
+  ]
+ }
+}

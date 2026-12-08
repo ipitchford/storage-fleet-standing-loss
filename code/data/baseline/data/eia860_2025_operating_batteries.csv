@@ -1,0 +1,982 @@
+plant_code,generator_id,plant_name,state,county,utility_id,utility_name,balancing_authority_code,balancing_authority_name,storage_technology_1,operating_year,energy_mwh,charge_mw,discharge_mw,discharge_duration_h,charge_duration_h,discharge_charge_ratio,equal_rated_ports
+141,AFSB1,Agua Fria,AZ,Maricopa,16572,Salt River Project,SRP,Salt River Project,LIB,2021,100,25,25,4.0,4.0,1,True
+260,BAT2,Dynegy Moss Landing Power Plant Hybrid,CA,Monterey,54802,Dynegy -Moss Landing LLC,CISO,California Independent System Operator,LIB,2021,400,100,100,4.0,4.0,1,True
+260,BAT3,Dynegy Moss Landing Power Plant Hybrid,CA,Monterey,54802,Dynegy -Moss Landing LLC,CISO,California Independent System Operator,LIB,2023,1400,350,350,4.0,4.0,1,True
+389,BESS,El Centro Hybrid,CA,Imperial,9216,Imperial Irrigation District,IID,Imperial Irrigation District,LIB,2016,20,30,30,0.6666666666666666,0.6666666666666666,1,True
+990,BAT1,Harding Street,IN,Marion,9273,AES Indiana,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2016,20,20,20,1.0,1.0,1,True
+1016,11,Butler-Warner Generation Plant,NC,Cumberland,6235,Fayetteville Public Works Commission,CPLE,Duke Energy Progress East,LIB,2019,1/2,3/10,1/2,1.0,1.6666666666666667,5/3,False
+1482,BES1,Bonny Eagle,ME,York,39006,Brookfield White Pine Hydro LLC,ISNE,ISO New England Inc.,LIB,2023,16,8,8,2.0,2.0,1,True
+1507,BESS,William F Wyman Hybrid,ME,Cumberland,31719,FPL Energy Wyman LLC,ISNE,ISO New England Inc.,LIB,2016,109/10,167/10,81/5,0.6728395061728395,0.6526946107784432,162/167,False
+1615,20,Nantucket Hybrid,MA,Nantucket,13206,Nantucket Electric Co,ISNE,ISO New England Inc.,LIB,2019,48,6,6,8.0,8.0,1,True
+1682,BS1,Cleary Flood Hybrid,MA,Bristol,18488,City of Taunton - (MA),ISNE,ISO New England Inc.,LIB,2020,6,3,3,2.0,2.0,1,True
+2324,RGES1,Reid Gardner,NV,Clark,13407,Nevada Power Co,NEVP,Nevada Power Company,LIB,2023,220,220,220,1.0,1.0,1,True
+2830,BECK1,Walter C Beckjord,OH,Clermont,3542,Duke Energy Ohio Inc,PJM,"PJM Interconnection, LLC",LIB,2015,1,2,2,0.5,0.5,1,True
+2830,BECK2,Walter C Beckjord,OH,Clermont,3542,Duke Energy Ohio Inc,PJM,"PJM Interconnection, LLC",LIB,2015,4/5,2,2,0.4,0.4,1,True
+6304,ES1,Kotzebue Hybrid,AK,NORTHWEST ARCTIC,10451,Kotzebue Electric Assn Inc,,,LIB,2015,1,6/5,6/5,0.8333333333333334,0.8333333333333334,1,True
+6377,BAT,Ocracoke Hybrid,NC,Hyde,13683,North Carolina El Member Corp,PJM,"PJM Interconnection, LLC",LIB,2017,1,1/2,1/2,2.0,2.0,1,True
+8063,BESS,DeCordova Steam Electric Station,TX,Hood,55983,Luminant Generation Company LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,263,263,263,1.0,1.0,1,True
+10156,BESS1,Fresno Cogen Partners,CA,Fresno,20323,"Wellhead Services, Inc",CISO,California Independent System Operator,LIB,2023,16,16,16,1.0,1.0,1,True
+10444,LHC1,"Lockhart Solar PV, LLC",CA,San Bernardino,61950,Terra-Gen Operating Co-Solar,CISO,California Independent System Operator,LIB,2025,69,69,69,1.0,1.0,1,True
+10493,BES1,Rumford Falls Hydro Facility,ME,Oxford,50083,Brookfield Power New England,ISNE,ISO New England Inc.,LIB,2023,16,8,8,2.0,2.0,1,True
+50064,18027,University of California Santa Cruz,CA,Santa Cruz,22142,University of California Santa Cruz,CISO,California Independent System Operator,LIB,2022,1,1,1,1.0,1.0,1,True
+50300,BESS1,VESI Pomona,CA,Los Angeles,54736,"VESI Pomona Energy Storage, Inc.",CISO,California Independent System Operator,LIB,2016,20,20,20,1.0,1.0,1,True
+50300,BESS2,VESI Pomona,CA,Los Angeles,54736,"VESI Pomona Energy Storage, Inc.",CISO,California Independent System Operator,LIB,2023,20,20,20,1.0,1.0,1,True
+54134,BES1,Great Lakes Hydro America - ME,ME,Penobscot,7595,Great Lakes Hydro America LLC,ISNE,ISO New England Inc.,LIB,2020,10,4,5,2.0,2.5,5/4,False
+54134,BES2,Great Lakes Hydro America - ME,ME,Penobscot,7595,Great Lakes Hydro America LLC,ISNE,ISO New England Inc.,LIB,2020,10,4,5,2.0,2.5,5/4,False
+54296,BATT,Biola University Hybrid,CA,Los Angeles,1752,Biola University,CISO,California Independent System Operator,LIB,2018,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+54639,BESS1,Berlin Gorham,NH,Coos,7595,Great Lakes Hydro America LLC,ISNE,ISO New England Inc.,LIB,2023,14,14,14,1.0,1.0,1,True
+55370,BGM,"Green Mountain Storage, LLC",PA,Somerset,6862,"Green Mountain Storage, LLC",PJM,"PJM Interconnection, LLC",LIB,2016,52/5,52/5,52/5,1.0,1.0,1,True
+55510,HER,Border Hybrid Energy Center,CA,San Diego,59527,"CalPeak Power, LLC",CISO,California Independent System Operator,LIB,2025,541/10,52,52,1.0403846153846155,1.0403846153846155,1,True
+56472,BA1,Grapeland Hybrid,CA,San Bernardino,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2016,10,10,10,1.0,1.0,1,True
+56475,BA1,Center Hybrid,CA,Los Angeles,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2016,10,10,10,1.0,1.0,1,True
+56961,BATT,Notrees Windpower Hybrid,TX,Ector,65411,Deriva Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2012,68/5,36,36,0.37777777777777777,0.37777777777777777,1,True
+56981,PYRBT,Pyron Wind Farm LLC Hybrid,TX,Fisher,67192,RWE Clean Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2018,99/10,99/10,99/10,1.0,1.0,1,True
+56984,INABT,Inadale Wind Farm LLC Hybrid,TX,Nolan,67192,RWE Clean Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2018,99/10,99/10,99/10,1.0,1.0,1,True
+57045,2,Rolling Thunder Wind Farm Hybrid,SD,Hand,55963,Clearlight Energy Holdings LP,SWPP,Southwest Power Pool,LIB,2018,4/5,3/10,3/10,2.6666666666666665,2.6666666666666665,1,True
+57082,2,Kaheawa Wind Power II LLC,HI,Maui,59155,"Evergreen Wind, LLC",,,LIB,2012,20,10,10,2.0,2.0,1,True
+57206,3,Soldotna,AK,Kenai Peninsula,19558,Homer Electric Assn Inc,,,LIB,2022,93,93/2,93/2,2.0,2.0,1,True
+57242,2,Mililani South Solar Farm,HI,Honolulu,62893,Mililani I Solar LLC,,,LIB,2022,156,39,39,4.0,4.0,1,True
+57325,BFT,FPL Energy Illinois Wind LLC Hybrid,IL,DeKalb,56678,FPL Energy Illinois Wind LLC,PJM,"PJM Interconnection, LLC",LIB,2014,83/10,20,20,0.415,0.415,1,True
+57560,CV19M,Chino Valley Solar,AZ,Yavapai,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2024,76,19,19,4.0,4.0,1,True
+57561,CC17M,Cotton Center Solar Hybrid,AZ,Maricopa,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,51,17,17,3.0,3.0,1,True
+57562,PA17M,Paloma Solar Hybrid,AZ,Maricopa,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,51,17,17,3.0,3.0,1,True
+57563,H116M,Hyder Solar Hybrid,AZ,Yuma,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,48,16,16,3.0,3.0,1,True
+57583,BESS,Battery Energy Storage System,AK,Fairbanks North Star,7353,Golden Valley Elec Assn Inc,NA,No BA,NIB,2003,11,4,40,0.275,2.75,10,False
+57996,AWEB,Auwahi Wind Energy Hybrid,HI,Maui,57372,Auwahi Wind Energy LLC,,,LIB,2012,22/5,11,11,0.4,0.4,1,True
+57997,FH38M,Foothills Solar Plant Hybrid,AZ,Yuma,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,105,35,35,3.0,3.0,1,True
+58223,TESLA,Hoag Hospital Cogen Plant,CA,Orange,58195,Hoag Memorial Presbyterian Hospital,CISO,California Independent System Operator,LIB,2020,21/5,1,1,4.2,4.2,1,True
+58236,BESS1,Marshalltown Generating Station,IA,Marshall,9417,Interstate Power and Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,3/5,3/10,3/10,2.0,2.0,1,True
+58383,H214M,Hyder II Hybrid,AZ,Yuma,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,42,14,14,3.0,3.0,1,True
+58405,1,ESS Battery Microgrid,AK,Kodiak Island,10433,Kodiak Electric Assn Inc,,,LIB,2012,3,3,3,1.0,1.0,1,True
+58462,MCST1,McCoy Solar Energy Project Hybrid,CA,Riverside,58451,"McCoy Solar, LLC",CISO,California Independent System Operator,LIB,2021,920,230,230,4.0,4.0,1,True
+58585,BESS,Sierra Nevada Brewing Co Hybrid,CA,Butte,58544,Sierra Nevada Brewing Co,CISO,California Independent System Operator,LIB,2017,1,1/2,1/2,2.0,2.0,1,True
+58899,GEN-2,Prosperity Energy Storage Facility Hybri,NM,Bernalillo,15473,Public Service Co of NM,PNM,Public Service Company of New Mexico,PBB,2011,13/10,1/2,1/2,2.6,2.6,1,True
+59020,GB36M,Gila Bend Hybrid,AZ,Maricopa,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,96,32,32,3.0,3.0,1,True
+59118,SABAL,Cameron Wind 1 LLC,TX,Cameron,58939,Cameron Wind 1 LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,164/5,82/5,82/5,2.0,2.0,1,True
+59150,BESS1,RE Mustang LLC,CA,Kings,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2021,75,75,75,1.0,1.0,1,True
+59296,NWO-B,Northwest Ohio Wind,OH,Paulding,59098,"Northwest Ohio Wind, LLC",PJM,"PJM Interconnection, LLC",LIB,2021,17/5,1/5,1/5,17.0,17.0,1,True
+59444,DS10M,Desert Star Hybrid,AZ,Maricopa,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,30,10,10,3.0,3.0,1,True
+59871,GEN02,Desert Quartzite,CA,Riverside,59656,Desert Quartzite LLC,CISO,California Independent System Operator,LIB,2024,150,150,150,1.0,1.0,1,True
+59939,BESS1,RE Tranquillity,CA,Fresno,17650,Southern Power Co,CISO,California Independent System Operator,LIB,2021,128,32,32,4.0,4.0,1,True
+59939,BESS2,RE Tranquillity,CA,Fresno,17650,Southern Power Co,CISO,California Independent System Operator,LIB,2022,160,35,35,4.571428571428571,4.571428571428571,1,True
+59957,GIVB,Grand Ridge Battery Projects,IL,LaSalle,49893,Invenergy Services LLC,PJM,"PJM Interconnection, LLC",LIB,2013,1,3/2,3/2,0.6666666666666666,0.6666666666666666,1,True
+59957,GRES,Grand Ridge Battery Projects,IL,LaSalle,49893,Invenergy Services LLC,PJM,"PJM Interconnection, LLC",LIB,2015,25/2,63/2,63/2,0.3968253968253968,0.3968253968253968,1,True
+59993,BA,Babcock Solar Energy Center Hybrid,FL,Charlotte,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2018,40,10,10,4.0,4.0,1,True
+60014,BMS,Manatee Solar Energy Center,FL,Manatee,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2021,900,149/2,409,2.2004889975550124,12.080536912751677,818/149,False
+60061,BA,Citrus Solar Energy Center Hybrid,FL,DeSoto,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2018,16,4,4,4.0,4.0,1,True
+60092,BLST2,"Blythe Solar II, LLC",CA,Riverside,59843,"Blythe Solar II, LLC",CISO,California Independent System Operator,LIB,2021,2693/5,115,115,4.683478260869565,4.683478260869565,1,True
+60093,BES1,"Blythe Solar 110, LLC",CA,Riverside,59842,"Blythe Solar 110, LLC",CISO,California Independent System Operator,LIB,2021,1506/5,63,63,4.780952380952381,4.780952380952381,1,True
+60094,BLST3,"Blythe Solar III, LLC Hybrid",CA,Riverside,59844,"Blythe Solar III, LLC",CISO,California Independent System Operator,LIB,2021,2693/5,115,115,4.683478260869565,4.683478260869565,1,True
+60095,BLST4,"Blythe Solar IV, LLC",CA,Riverside,59845,"Blythe Solar IV, LLC",CISO,California Independent System Operator,LIB,2022,47,21/5,117/10,4.017094017094017,11.19047619047619,39/14,False
+60123,BAT1,Castle Gap Solar Hybrid,TX,Upton,61123,Upton County Solar 2 LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2019,42,99/10,99/10,4.242424242424242,4.242424242424242,1,True
+60231,BA1,Genentech-Oceanside Hybrid,CA,San Diego,57313,Tesla Inc.,CISO,California Independent System Operator,LIB,2016,2,1,1,2.0,2.0,1,True
+60233,BESS1,RE Garland,CA,Kern,17650,Southern Power Co,CISO,California Independent System Operator,LIB,2021,176,44,44,4.0,4.0,1,True
+60233,BESS2,RE Garland,CA,Kern,17650,Southern Power Co,CISO,California Independent System Operator,LIB,2021,176,43,43,4.093023255813954,4.093023255813954,1,True
+60249,BES,Silicon Valley Clean Water,CA,San Mateo,60038,Silicon Valley Clean Water,CISO,California Independent System Operator,LIB,2020,2,1,1,2.0,2.0,1,True
+60297,1,Clinton Battery,OH,Clinton,60094,"Clinton Battery Utility, LLC",PJM,"PJM Interconnection, LLC",LIB,2016,41/10,5,5,0.82,0.82,1,True
+60316,SCBS,Scott Solar Farm,VA,Powhatan,5248,Dominion Energy Inc.,PJM,"PJM Interconnection, LLC",LIB,2022,48,10,2,24.0,4.8,1/5,False
+60390,BRES,Beech Ridge Energy Storage,WV,Greenbrier,49893,Invenergy Services LLC,PJM,"PJM Interconnection, LLC",LIB,2015,25/2,63/2,63/2,0.3968253968253968,0.3968253968253968,1,True
+60444,GLA,Glacier Battery Storage,WA,Whatcom,15500,Puget Sound Energy Inc,PSEI,Puget Sound Energy,LIB,2016,22/5,2,2,2.2,2.2,1,True
+60467,RR40M,Red Rock,AZ,Maricopa,803,Arizona Public Service Co,AZPS,Arizona Public Service Company,LIB,2023,164,41,41,4.0,4.0,1,True
+60491,SB3BS,Springbok 3 Solar Farm Hybrid,CA,Kern,60278,64KT 8me LLC,LDWP,Los Angeles Department of Water and Power,LIB,2019,3/2,3/2,3/2,1.0,1.0,1,True
+60518,BA1,Stafford Hill Solar Hybrid,VT,Rutland,7601,Green Mountain Power Corp,ISNE,ISO New England Inc.,LIB,2015,17/5,2,2,1.7,1.7,1,True
+60546,BA1,KIUC Kapaia PV and BA Storage Project Hy,HI,Kauai,57313,Tesla Inc.,NA,No BA,LIB,2017,52,11,11,4.7272727272727275,4.7272727272727275,1,True
+60562,GMPBP,GMP Solar - Panton Hybrid,VT,Addison,7601,Green Mountain Power Corp,ISNE,ISO New England Inc.,LIB,2018,4,1,1,4.0,4.0,1,True
+60565,SES1,Borrego Springs Energy Storage,CA,San Diego,60336,SDGE Batteries,CISO,California Independent System Operator,LIB,2012,3/2,1/2,1/2,3.0,3.0,1,True
+60565,SES2,Borrego Springs Energy Storage,CA,San Diego,60336,SDGE Batteries,CISO,California Independent System Operator,LIB,2014,3,1,1,3.0,3.0,1,True
+60566,SES2,Pala Energy Storage Yard,CA,San Diego,60336,SDGE Batteries,CISO,California Independent System Operator,LIB,2015,2,1,1,2.0,2.0,1,True
+60567,SES1,Ortega Highway Energy Storage,CA,Orange,60336,SDGE Batteries,CISO,California Independent System Operator,LIB,2015,3,1,1,3.0,3.0,1,True
+60568,SES,Canyon Crest Academy,CA,San Diego,60336,SDGE Batteries,CISO,California Independent System Operator,LIB,2014,3,1,1,3.0,3.0,1,True
+60569,SES,El Cajon Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2017,30,15/2,15/2,4.0,4.0,1,True
+60607,BA1,CMEEC - Polaris Park Solar Hybrid,CT,New London,57313,Tesla Inc.,ISNE,ISO New England Inc.,LIB,2017,33/10,4/5,4/5,4.125,4.125,1,True
+60609,BA1,CMEEC - Norwich Stott St Solar Hybrid,CT,New London,57313,Tesla Inc.,ISNE,ISO New England Inc.,LIB,2016,3,4/5,4/5,3.75,3.75,1,True
+60641,HDES1,Henrietta D Energy Storage LLC,CA,Kings,61978,Convergent Energy and Power LP,CISO,California Independent System Operator,LIB,2021,40,10,10,4.0,4.0,1,True
+60649,1,Rabbit Hill Energy Storage Project,TX,Williamson,60389,Rabbit Hill Energy Storage Project,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+60654,GEN02,Townsite Solar Project Hybrid,NV,Clark,60387,"Townsite Solar, LLC",WALC,Western Area Power Administration - Desert Southwest Region,LIB,2021,360,90,90,4.0,4.0,1,True
+60656,MCH1,McHenry Battery Storage,IL,McHenry,65549,McHenry Battery Storage,PJM,"PJM Interconnection, LLC",LIB,2016,39/5,99/5,99/5,0.3939393939393939,0.3939393939393939,1,True
+60661,013A,Mira Loma Energy Storage Facility,CA,San Bernardino,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2016,40,10,10,4.0,4.0,1,True
+60661,013B,Mira Loma Energy Storage Facility,CA,San Bernardino,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2016,40,10,10,4.0,4.0,1,True
+60690,WBSS,"Blue Summit Storage, LLC",TX,Wilbarger,60409,"Blue Summit Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2017,63/5,30,30,0.42,0.42,1,True
+60698,BESS1,Stanton Energy Reliability Center Hybrid,CA,Orange,20323,"Wellhead Services, Inc",CISO,California Independent System Operator,LIB,2020,9/2,10,10,0.45,0.45,1,True
+60698,BESS2,Stanton Energy Reliability Center Hybrid,CA,Orange,20323,"Wellhead Services, Inc",CISO,California Independent System Operator,LIB,2020,9/2,10,10,0.45,0.45,1,True
+60791,BA1&2,SunAnza,CA,Riverside,796,Arizona Electric Pwr Coop Inc,CISO,California Independent System Operator,LIB,2022,4,2,2,2.0,2.0,1,True
+60791,BA3,SunAnza,CA,Riverside,796,Arizona Electric Pwr Coop Inc,CISO,California Independent System Operator,LIB,2023,26/5,12/5,12/5,2.1666666666666665,2.1666666666666665,1,True
+60815,BA1,Hampshire College Hybrid,MA,Hampshire,57313,Tesla Inc.,ISNE,ISO New England Inc.,LIB,2017,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+60815,BA2,Hampshire College Hybrid,MA,Hampshire,57313,Tesla Inc.,ISNE,ISO New England Inc.,LIB,2017,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+60906,BA1,Mt. Tom Solar Project Hybrid,MA,Hampden,60471,"Mt. Tom Solar, LLC",ISNE,ISO New England Inc.,LIB,2019,61/10,2,31/10,1.967741935483871,3.05,31/20,False
+60964,AEPB1,Apache Solar I,AZ,Cochise,796,Arizona Electric Pwr Coop Inc,WALC,Western Area Power Administration - Desert Southwest Region,LIB,2024,40,10,10,4.0,4.0,1,True
+60964,TRIB1,Apache Solar I,AZ,Cochise,796,Arizona Electric Pwr Coop Inc,WALC,Western Area Power Administration - Desert Southwest Region,LIB,2024,40,10,10,4.0,4.0,1,True
+60974,2BESS,Glendale Battery Energy Storage System,CA,Los Angeles,7294,City of Glendale - (CA),LDWP,Los Angeles Department of Water and Power,LIB,2017,1,1,2,0.5,1.0,2,False
+60996,BA1,Iron Horse Battery Storage Hybrid,AZ,Pima,67192,RWE Clean Energy,TEPC,Tucson Electric Power Company,LIB,2017,5/2,10,10,0.25,0.25,1,True
+61068,LAWA2,AES Lawai Solar Hybrid,HI,Kauai,61012,AES Distributed Energy,,,LIB,2018,100,20,20,5.0,5.0,1,True
+61098,BMBS,Battle Mountain Solar Project,NV,Humboldt,67192,RWE Clean Energy,NEVP,Nevada Power Company,LIB,2021,25,25,25,1.0,1.0,1,True
+61107,VRF,Vanadium Redox Flow Battery Plant,CA,San Diego,60336,SDGE Batteries,CISO,California Independent System Operator,FLB,2017,8,2,2,4.0,4.0,1,True
+61168,61168,"Eland Solar & Storage Center, Phase 1 Hy",CA,Kern,60797,68SF 8me LLC,LDWP,Los Angeles Department of Water and Power,LIB,2024,600,150,150,4.0,4.0,1,True
+61169,61169,"Eland Solar & Storage Center, Phase 2 Hy",CA,Kern,60798,69SV 8me LLC,LDWP,Los Angeles Department of Water and Power,LIB,2025,600,150,150,4.0,4.0,1,True
+61186,BATT,Boston Medical Center CHP Plant,MA,Suffolk,60816,Boston Medical Center,ISNE,ISO New England Inc.,LIB,2023,11/10,3/5,3/5,1.8333333333333333,1.8333333333333333,1,True
+61197,PIMA,Pima Energy Storage System,AZ,Pima,60834,Pima Energy Storage System,TEPC,Tucson Electric Power Company,LIB,2017,10,8,10,1.0,1.25,5/4,False
+61204,ALMTS,"AES ES Alamitos, LLC",CA,Los Angeles,62160,"AES ES Alamitos, LLC",CISO,California Independent System Operator,LIB,2021,400,100,100,4.0,4.0,1,True
+61334,VRSA2,Volkman Road Solar Array Hybrid,IN,Vanderburgh,17633,Southern Indiana Gas & Elec Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2019,23/5,1,1,4.6,4.6,1,True
+61365,FBES,Fallbrook Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2023,40,40,40,1.0,1.0,1,True
+61366,TGES,Top Gun Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2021,120,30,30,4.0,4.0,1,True
+61431,BCNB1,Beacon BESS 1,CA,Kern,11208,Los Angeles Department of Water & Power,LDWP,Los Angeles Department of Water and Power,LIB,2018,10,20,20,0.5,0.5,1,True
+61446,BA2,RE Gaskell West 2 LLC,CA,Kern,61069,RE Gaskell West LLC,CISO,California Independent System Operator,LIB,2023,20,20,20,1.0,1.0,1,True
+61473,BA1,Hopewell Valley High School Hybrid,NJ,Mercer,61091,Hopewell Valley High School,PJM,"PJM Interconnection, LLC",LIB,2015,1,1/2,1/2,2.0,2.0,1,True
+61552,FDSBS,Fort Detrick Solar PV,MD,Frederick,61153,"Montevue Lane Solar, LLC",PJM,"PJM Interconnection, LLC",LIB,2024,6,6,6,1.0,1.0,1,True
+61661,VISTA,Vista Energy Storage System ,CA,San Diego,61277,"Vista Energy Storage, LLC",CISO,California Independent System Operator,LIB,2018,38,40,40,0.95,0.95,1,True
+61667,BESS1,Wimauma Solar and Battery Storage,FL,Hillsborough,18454,Tampa Electric Co,TEC,Tampa Electric Company,LIB,2025,80,40,40,2.0,2.0,1,True
+61678,BA1,Pinal Central Energy Center Hybrid,AZ,Pinal,61295,"Pinal Central Energy Center, LLC",SRP,Salt River Project,LIB,2018,40,10,10,4.0,4.0,1,True
+61721,WLA01,Baldwin (CA),CA,Orange,61344,Electrodes,CISO,California Independent System Operator,LIB,2019,69/10,1,1,6.9,6.9,1,True
+61722,IRV01,HEBT Irvine 1,CA,Orange,61344,Electrodes,CISO,California Independent System Operator,LIB,2018,13/2,1,1,6.5,6.5,1,True
+61722,IRV1W,HEBT Irvine 1,CA,Orange,61344,Electrodes,CISO,California Independent System Operator,LIB,2018,27,9/2,9/2,6.0,6.0,1,True
+61723,IRV06,HEBT Irvine 2,CA,Orange,61344,Electrodes,CISO,California Independent System Operator,LIB,2018,15,5/2,5/2,6.0,6.0,1,True
+61723,IRV2W,HEBT Irvine 2,CA,Orange,61344,Electrodes,CISO,California Independent System Operator,LIB,2018,99/5,33/10,33/10,6.0,6.0,1,True
+61730,61730,MA Solar Storage 1 Hybrid,MA,Worcester,58764,"Origis Energy USA, Inc",ISNE,ISO New England Inc.,LIB,2018,2,1,1,2.0,2.0,1,True
+61741,KBESS,Kingsberry Energy Storage System,TX,Travis,1015,Austin Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2018,3,3/2,3/2,2.0,2.0,1,True
+61763,2,Sunshine Gateway Solar Energy Center,FL,Columbia,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2021,75,30,30,2.5,2.5,1,True
+61795,12649,Pacific Union College BESS,CA,Napa,61420,ENGIE Storage Services NA LLC,CISO,California Independent System Operator,LIB,2020,2,1,1,2.0,2.0,1,True
+61801,10002,"Cascade Energy Storage, LLC",CA,San Joaquin,56201,Engie North America,CISO,California Independent System Operator,LIB,2024,100,25,25,4.0,4.0,1,True
+61803,10003,"Sierra Energy Storage, LLC",CA,Tuolumne,56201,Engie North America,CISO,California Independent System Operator,LIB,2025,40,10,10,4.0,4.0,1,True
+61891,EDGRD,"Stryker 22, L.L.C.",NJ,Warren,61506,"Stryker 22, L.L.C.",PJM,"PJM Interconnection, LLC",LIB,2018,99/5,99/5,99/5,1.0,1.0,1,True
+61892,PLMST,Plumsted 537 LLC,NJ,Ocean,61507,Plumsted 537 LLC,PJM,"PJM Interconnection, LLC",LIB,2019,99/5,99/5,99/5,1.0,1.0,1,True
+61901,BA,Redstone Arsenal Hybrid,AL,Madison,61944,MN8 Energy LLC,TVA,Tennessee Valley Authority,LIB,2017,2,1/2,1/2,4.0,4.0,1,True
+61909,PKVWB,Parkview Battery,MI,Kalamazoo,4254,Consumers Energy Co - (MI),MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2018,1,11/10,11/10,0.9090909090909091,0.9090909090909091,1,True
+61923,VACUA,ACUA,NJ,Atlantic,61522,"Viridity Energy Solutions, Inc.",PJM,"PJM Interconnection, LLC",LIB,2018,1,1,1,1.0,1.0,1,True
+61925,CMNMB,Casa Mesa Wind Energy Center Hybrid,NM,Quay,61531,"Casa Mesa Wind, LLC",PNM,Public Service Company of New Mexico,LIB,2018,1,1,1,1.0,1.0,1,True
+61956,TBESS,MCRD Parris Island PV Hybrid,SC,Beaufort,60146,Ameresco Federal Solutions,SCEG,Dominion Energy South Carolina,LIB,2018,8,4,4,2.0,2.0,1,True
+61990,BA,TAC-Distributed Energy Resource Hybrid,IL,Champaign,61576,Ameren Illinois,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2017,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+61993,GDCBA,Gavilan Community College Solar Project,CA,Santa Clara,61872,Gavilan District College Solar Project,CISO,California Independent System Operator,LIB,2019,1/2,1/5,3/10,1.6666666666666667,2.5,3/2,False
+61995,UCMBA,UC Merced Solar Hybrid,CA,Merced,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2018,9/10,1/2,1/2,1.8,1.8,1,True
+62027,BAT1,Caldwell Wastewater Treatment Plant Hybr,NJ,Essex,61597,Caldwell Wastewater Treatment Plant,PJM,"PJM Interconnection, LLC",OTH,2016,2,1/2,1/2,4.0,4.0,1,True
+62147,KNY1,KCE NY 1,NY,Saratoga,61687,"KCE NY 1, LLC",NYIS,New York Independent System Operator,LIB,2019,42/5,20,20,0.42,0.42,1,True
+62175,DIBLO,Diablo Energy Storage,CA,Contra Costa,61684,"Diablo Energy Storage, LLC",CISO,California Independent System Operator,LIB,2022,800,200,200,4.0,4.0,1,True
+62219,AMLPB,Ashburnham Energy Storage Project,MA,Worcester,11806,Massachusetts Mun Wholes Electric Co,ISNE,ISO New England Inc.,LIB,2019,3,3,3,1.0,1.0,1,True
+62235,50,Lone Star Solar,SC,Calhoun,61752,Lone Star Solar,SCEG,Dominion Energy South Carolina,LIB,2024,198,66,66,3.0,3.0,1,True
+62248,2,Arrow Canyon Solar Hybrid,NV,Clark,61768,Arrow Canyon Solar LLC,NEVP,Nevada Power Company,LIB,2023,375,40,40,9.375,9.375,1,True
+62257,ESS1,Station 9 Energy Storage System,MA,Norfolk,2144,Town of Braintree - (MA),ISNE,ISO New England Inc.,LIB,2018,21/5,2,2,2.1,2.1,1,True
+62373,I25BA,I25 Battery Storage,CO,Weld,19499,"United Power, Inc",WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2018,16,4,4,4.0,4.0,1,True
+62381,GMPBM,GMP Solar/Storage-Milton Hybrid,VT,Chittenden,7601,Green Mountain Power Corp,ISNE,ISO New England Inc.,LIB,2019,8,2,2,4.0,4.0,1,True
+62382,GMPBF,GMP Solar/Storage-Ferrisburgh Hybrid,VT,Addison,7601,Green Mountain Power Corp,ISNE,ISO New England Inc.,LIB,2019,8,2,2,4.0,4.0,1,True
+62383,GMPBE,GMP Solar/Storage-Essex Hybrid,VT,Chittenden,7601,Green Mountain Power Corp,ISNE,ISO New England Inc.,LIB,2019,8,2,2,4.0,4.0,1,True
+62441,U1,Kearny Mesa Storage LLC,CA,San Diego,61957,Kearny Mesa Storage LLC,CISO,California Independent System Operator,LIB,2020,1,1,1,1.0,1.0,1,True
+62444,BMY,Meyersdale Battery,PA,Somerset,61728,GlidePath Power Operations LLC,PJM,"PJM Interconnection, LLC",LIB,2015,121/10,18,18,0.6722222222222223,0.6722222222222223,1,True
+62460,DESI2,DESI-2 Battery Storage Facility,CA,Orange,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2019,37/10,7/5,7/5,2.642857142857143,2.642857142857143,1,True
+62490,2,Echo River Solar,FL,Suwannee,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2021,75,30,30,2.5,2.5,1,True
+62494,SCBAT,Skeleton Creek Energy Center Hybrid,OK,Garfield,62023,Skeleton Creek Energy Center,SWPP,Southwest Power Pool,LIB,2025,1008,252,252,4.0,4.0,1,True
+62529,HKBA,Hale Kuawehi Solar Hybrid,HI,Hawaii,62008,Hale Kuawehi Solar LLC,HECO,Hawaiian Electric Co Inc,LIB,2025,30,30,30,1.0,1.0,1,True
+62541,ES1,Lake Placid Solar Power Plant,FL,Highlands,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2023,36,173/10,173/10,2.0809248554913293,2.0809248554913293,1,True
+62561,BA,"Roadrunner, LLC Hybrid",TX,Upton,62047,"Roadrunner Solar, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,543/5,50,50,2.172,2.172,1,True
+62562,BA,"High Lonesome Wind Power, LLC Hybrid",TX,Upton,62046,"High Lonesome Wind Power, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,81,511/10,511/10,1.5851272015655578,1.5851272015655578,1,True
+62569,ES1,Knoxville Battery Energy Storage,IA,Marion,12341,MidAmerican Energy Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2018,4,11/10,11/10,3.6363636363636362,3.6363636363636362,1,True
+62579,91710,Plainfield Community Solar LLC,MA,Hampshire,62070,Plainfield Solar LLC,ISNE,ISO New England Inc.,LIB,2024,1,1,1,1.0,1.0,1,True
+62585,WAKFD,Beebe Substation Battery Storage,MA,Middlesex,11806,Massachusetts Mun Wholes Electric Co,ISNE,ISO New England Inc.,LIB,2019,3,3,3,1.0,1.0,1,True
+62604,OCESS,Outer Cape Community Battery,MA,Barnstable,59497,Eversource,ISNE,ISO New England Inc.,LIB,2022,38,10,25,1.52,3.8,5/2,False
+62609,BA1,Commerce ESS,TX,Bexar,16604,City of San Antonio - (TX),ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2019,10,10,10,1.0,1.0,1,True
+62617,SEABT,Searcy Solar Hybrid,AR,White,62109,"Searcy Solar, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2022,30,10,10,3.0,3.0,1,True
+62644,MMES,Minuteman Energy Storage,MA,Middlesex,62122,"Minuteman Energy Storage, LLC",ISNE,ISO New England Inc.,LIB,2019,10,5,5,2.0,2.0,1,True
+62652,HHESS,Happy Hollow CSG Hybrid,MA,Worcester,63359,"REA Investments, LLC",ISNE,ISO New England Inc.,LIB,2019,33/5,33/10,33/10,2.0,2.0,1,True
+62682,FAYEB,Noland Wastewater Treatment Plant Hybrid,AR,Washington,61204,"Today's Power, Inc.",SWPP,Southwest Power Pool,LIB,2019,131/10,6,6,2.183333333333333,2.183333333333333,1,True
+62683,FAYWB,Westside Wastewater Treatment Plant Hybr,AR,Washington,61204,"Today's Power, Inc.",SWPP,Southwest Power Pool,LIB,2019,131/10,6,6,2.183333333333333,2.183333333333333,1,True
+62695,NSES,CED Northampton Solar LLC Hybrid,MA,Hampshire,67192,RWE Clean Energy,ISNE,ISO New England Inc.,LIB,2020,49/10,2,2,2.45,2.45,1,True
+62714,BESS1,Eyak Service Center BESS,AK,Valdez Cordova,40215,"Cordova Electric Coop, Inc",NA,No BA,LIB,2019,9/10,1,1,0.9,0.9,1,True
+62733,BEH,East Hampton Energy Storage Center,NY,Suffolk,62652,"East Hampton Energy Storage Center, LLC",NYIS,New York Independent System Operator,LIB,2018,40,5,5,8.0,8.0,1,True
+62734,BME,Montauk Energy Storage Center,NY,Suffolk,62651,"Montauk Energy Storage Center, LLC",NYIS,New York Independent System Operator,LIB,2019,40,5,5,8.0,8.0,1,True
+62745,BTRY,Wheatridge Hybrid,OR,Morrow,62668,"Wheatridge Wind Holdings, LLC",BPAT,Bonneville Power Administration,LIB,2022,120,30,30,4.0,4.0,1,True
+62753,BESS,Prospect Storage,TX,Brazoria,61728,GlidePath Power Operations LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,10,99/10,99/10,1.0101010101010102,1.0101010101010102,1,True
+62754,BA,San Diego International Airport BESS,CA,San Diego,67686,"Critical Loop, Inc.",CISO,California Independent System Operator,LIB,2021,4,2,2,2.0,2.0,1,True
+62801,ORN34,Vallecito,CA,Santa Barbara,61522,"Viridity Energy Solutions, Inc.",CISO,California Independent System Operator,LIB,2021,10,10,10,1.0,1.0,1,True
+62839,ESS98,98th Street Battery Storage Station,NY,Queens,4226,Consolidated Edison Co-NY Inc,NYIS,New York Independent System Operator,LIB,2021,10,1,3/2,6.666666666666667,10.0,3/2,False
+62844,NA,Cranberry Point Energy Storage,MA,Plymouth,62733,Cranberry Point Energy Storage LLC,ISNE,ISO New England Inc.,LIB,2025,300,150,150,2.0,2.0,1,True
+62862,ES1,Nabb Battery Energy Storage System,IN,Clark,15470,"Duke Energy Indiana, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,5,5,5,1.0,1.0,1,True
+62874,ACOR1,Acorn I Energy Storage LLC,CA,Ventura,62747,Acorn I Energy Storage LLC,CISO,California Independent System Operator,LIB,2021,6,2,2,3.0,3.0,1,True
+62875,WILD1,Wildcat I Energy Storage LLC,CA,Riverside,62748,Wildcat I Energy Storage LLC,CISO,California Independent System Operator,LIB,2021,12,3,3,4.0,4.0,1,True
+62889,HEGJF,Hecate Energy Johanna Facility,CA,Orange,62763,Hecate Energy Johanna Facility LLC,CISO,California Independent System Operator,LIB,2021,40,10,10,4.0,4.0,1,True
+62889,HJFII,Hecate Energy Johanna Facility,CA,Orange,62763,Hecate Energy Johanna Facility LLC,CISO,California Independent System Operator,LIB,2021,40,10,10,4.0,4.0,1,True
+62907,VEC,Hinesburg,VT,Chittenden,61522,"Viridity Energy Solutions, Inc.",ISNE,ISO New England Inc.,LIB,2019,19/10,19/10,19/10,1.0,1.0,1,True
+62908,BA,Anoka BESS,MN,Anoka,62731,"Gopher Energy Storage, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2018,12,6,6,2.0,2.0,1,True
+62937,BA,Athens BESS,MN,Isanti,62731,"Gopher Energy Storage, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2018,12,6,6,2.0,2.0,1,True
+62964,EL50M,El Sol BESS,AZ,Maricopa,49893,Invenergy Services LLC,AZPS,Arizona Public Service Company,LIB,2023,50,50,50,1.0,1.0,1,True
+62968,SYTKB,Syncarpha Tewksbury Hybrid CSG,MA,Middlesex,62812,"Syncarpha Tewksbury, LLC",ISNE,ISO New England Inc.,LIB,2022,4,2,2,2.0,2.0,1,True
+62969,SYP1B,Syncarpha Puddon I Hybrid CSG,MA,Worcester,62826,"Syncarpha Puddon I, LLC",ISNE,ISO New England Inc.,LIB,2021,8,4,4,2.0,2.0,1,True
+62970,SYP2B,Syncarpha Puddon II Hybrid CSG,MA,Worcester,62827,"Syncarpha Puddon II, LLC",ISNE,ISO New England Inc.,LIB,2021,8,4,4,2.0,2.0,1,True
+62971,SYWEB,Syncarpha Westminster Hybrid CSG,MA,Worcester,62813,"Syncarpha Westminster, LLC",ISNE,ISO New England Inc.,NIB,2023,6,29/10,29/10,2.0689655172413794,2.0689655172413794,1,True
+62972,SYLEB,Syncarpha Leicester Hybrid CSG,MA,Worcester,62814,"Syncarpha Leicester, LLC",ISNE,ISO New England Inc.,NIB,2021,21/5,2,2,2.1,2.1,1,True
+62973,SYHAB,Syncarpha Halifax Hybrid CSG,MA,Plymouth,62819,"Syncarpha Halifax, LLC",ISNE,ISO New England Inc.,NIB,2020,16/5,8/5,8/5,2.0,2.0,1,True
+62974,SYMIB,Syncarpha Millbury Hybrid (CSG),MA,Worcester,62820,"Syncarpha Millbury, LLC",ISNE,ISO New England Inc.,NIB,2023,79/10,19/5,19/5,2.0789473684210527,2.0789473684210527,1,True
+62975,SYBLB,Syncarpha Blandford Hybrid CSG,MA,Hampden,62822,"Syncarpha Blandford, LLC",ISNE,ISO New England Inc.,NIB,2020,79/10,39/10,39/10,2.0256410256410255,2.0256410256410255,1,True
+62976,SYNOB,Syncarpha Northampton Hybrid CSG,MA,Hampshire,62821,"Syncarpha Northampton, LLC",ISNE,ISO New England Inc.,LIB,2020,4,2,2,2.0,2.0,1,True
+62977,SYN1B,Syncarpha Northbridge I Hybrid(CSG),MA,Worcester,62824,"Syncarpha Northbridge I, LLC",ISNE,ISO New England Inc.,LIB,2022,8,4,4,2.0,2.0,1,True
+62978,SYN2B,Syncarpha Northbridge II Hybrid CSG,MA,Worcester,62825,"Syncarpha Northbridge II, LLC",ISNE,ISO New England Inc.,LIB,2021,6,3,3,2.0,2.0,1,True
+62981,BESS,East Pulaski BESS,NY,Oswego,56404,National Grid,NYIS,New York Independent System Operator,LIB,2018,21/5,2,2,2.1,2.1,1,True
+62999,BESS,"Finchville Solar, LLC Hybrid CSG",NY,Orange,61012,AES Distributed Energy,NYIS,New York Independent System Operator,LIB,2020,22/5,19/10,19/10,2.3157894736842106,2.3157894736842106,1,True
+63000,BESS,"RT 52 Walden Solar 1, LLC Hybrid",NY,Orange,61012,AES Distributed Energy,NYIS,New York Independent System Operator,LIB,2020,44/5,39/10,39/10,2.2564102564102564,2.2564102564102564,1,True
+63011,BESS,"Cronin Road Solar 1, LLC CSG Hybrid",MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,77/10,3/2,3/2,5.133333333333334,5.133333333333334,1,True
+63022,1,Fort Carson Battery Energy Storage Syste,CO,El Paso,62876,"Department of the Army, Fort Carson",WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2018,17/2,21/5,21/5,2.0238095238095237,2.0238095238095237,1,True
+63044,BESS,Ryan Road Solar LLC Hybrid(CSG),MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,14,43/10,43/10,3.255813953488372,3.255813953488372,1,True
+63064,ES1,Asheville-Rock Hill Battery,NC,Buncombe,3046,Duke Energy Progress - (NC),CPLW,Duke Energy Progress West,LIB,2020,44/5,44/5,44/5,1.0,1.0,1,True
+63090,COOPR,Athens - Coopers Corner BESS,MN,Isanti,62731,"Gopher Energy Storage, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2018,6,3,3,2.0,2.0,1,True
+63172,ARESS,Arroyo Solar Energy Storage Hybrid,NM,McKinley,62921,Arroyo Solar LLC,PNM,Public Service Company of New Mexico,LIB,2023,600,150,150,4.0,4.0,1,True
+63186,IMESS,Imeson Solar,FL,Duval,62894,Imeson Solar Farm LLC,JEA,JEA,LIB,2019,19/5,3/2,3/2,2.533333333333333,2.533333333333333,1,True
+63214,MDB02,Middleton Solar Park,MA,Essex,67467,"Novis Renewables, LLC",ISNE,ISO New England Inc.,LIB,2019,33/5,3,27/10,2.4444444444444446,2.2,9/10,False
+63255,2WPBA,2W Permian Solar Project Hybrid,TX,Andrews,63012,"2W Permian Solar, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,40,40,40,1.0,1.0,1,True
+63264,BATT,Partridge Hill Solar Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,3/2,13/10,13/10,1.1538461538461537,1.1538461538461537,1,True
+63280,BESS,"AES Kekaha Solar, LLC Hybrid",HI,Kauai,61012,AES Distributed Energy,,,LIB,2021,70,8,8,8.75,8.75,1,True
+63324,ES1,Camp Atterbury Microgrid Hybrid,IN,Johnson,15470,"Duke Energy Indiana, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2019,5,5,5,1.0,1.0,1,True
+63325,YORK1,Yorktown Battery Energy Storage Facility,CA,Los Angeles,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2024,9,3,3,3.0,3.0,1,True
+63326,CAD1,Cadillac Battery Energy Storage Facility,CA,Los Angeles,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2024,44/5,7/2,7/2,2.5142857142857142,2.5142857142857142,1,True
+63337,14320,"Lansing Renewables, LLC",NY,Tompkins,63107,"Lansing Renewables, LLC",NYIS,New York Independent System Operator,LIB,2022,3,3,3,1.0,1.0,1,True
+63338,4788,"Granby Solar, LLC CSG",MA,Hampshire,63108,"Granby Solar, LLC",ISNE,ISO New England Inc.,LIB,2022,2,2,2,1.0,1.0,1,True
+63339,09751,"Hales Mills Solar, LLC",NY,Fulton,63109,"Hales Mills Solar, LLC",NYIS,New York Independent System Operator,LIB,2024,64/5,3,3,4.266666666666667,4.266666666666667,1,True
+63340,20660,"Owlville Creek Solar 2, LLC",NY,Madison,63110,"Owlville Creek Solar 2, LLC",NYIS,New York Independent System Operator,LIB,2022,64/5,3,3,4.266666666666667,4.266666666666667,1,True
+63341,20660,"Owlville Creek Solar, LLC",NY,Madison,63111,"Owlville Creek Solar, LLC",NYIS,New York Independent System Operator,LIB,2022,64/5,3,3,4.266666666666667,4.266666666666667,1,True
+63352,ARPV1,Gemini Solar Hybrid,NV,Clark,63117,Gemini Solar,NEVP,Nevada Power Company,LIB,2024,380,380,380,1.0,1.0,1,True
+63398,AMBAT,Kearsarge Amesbury Hybrid,MA,Essex,63163,Kearsarge Amesbury LLC,ISNE,ISO New England Inc.,LIB,2019,19/5,3/2,3/2,2.533333333333333,2.533333333333333,1,True
+63415,BATT,"Middletown Solar 1, LLC Hybrid CSG",NY,Orange,61012,AES Distributed Energy,NYIS,New York Independent System Operator,LIB,2020,33/5,8/5,8/5,4.125,4.125,1,True
+63420,BA903,Fresno Bullard High School Hybrid,CA,Fresno,62856,"Forefront Power, LLC",CISO,California Independent System Operator,LIB,2020,2/5,2/5,2/5,1.0,1.0,1,True
+63421,BA291,Fresno Hoover High School Hybrid,CA,Fresno,62856,"Forefront Power, LLC",CISO,California Independent System Operator,LIB,2020,1/5,1/5,1/5,1.0,1.0,1,True
+63422,BA112,Fresno Sunnyside High School Hybrid,CA,Fresno,62856,"Forefront Power, LLC",CISO,California Independent System Operator,LIB,2020,3/10,3/10,3/10,1.0,1.0,1,True
+63458,RUSHE,Rush Springs Energy Storage (BA),OK,Grady,63187,Rush Springs Energy Storage,SWPP,Southwest Power Pool,FLB,2020,20,10,10,2.0,2.0,1,True
+63468,BATT,Hurteau Solar Project Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,3/2,13/10,13/10,1.1538461538461537,1.1538461538461537,1,True
+63469,BATT,Alicea Solar Project Hybrid CSG,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,3,3/2,3/2,2.0,2.0,1,True
+63470,BATT,McDougle-Mitchell Solar Project Hybrid C,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,57/10,29/10,29/10,1.9655172413793103,1.9655172413793103,1,True
+63472,BATT,Cycz Solar Project CSG Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,5/2,13/10,13/10,1.9230769230769231,1.9230769230769231,1,True
+63473,BATT,West A&B Solar Project Hybrid CSG,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,7/2,9/5,9/5,1.9444444444444444,1.9444444444444444,1,True
+63474,BATT,Annese Solar Project Hybrid CSG,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2020,67/10,7/2,7/2,1.9142857142857144,1.9142857142857144,1,True
+63475,BATT,Randall Solar Project Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,6,16/5,16/5,1.875,1.875,1,True
+63486,DA04B,D'Arrigo Brothers - Phase 4,CA,Monterey,63226,CalCom Energy,CISO,California Independent System Operator,LIB,2019,4/5,1/10,1/10,8.0,8.0,1,True
+63510,ST1,Walnut Unified School District Walnut HS,CA,Los Angeles,57313,Tesla Inc.,CISO,California Independent System Operator,LIB,2020,1/2,1/10,1/10,5.0,5.0,1,True
+63522,HPBAT,Hickory Park Solar Hybrid,GA,Mitchell,67192,RWE Clean Energy,SOCO,"Southern Company Services, Inc. - Trans",LIB,2022,80,40,40,2.0,2.0,1,True
+63535,TEST,Solar BESS Hybrid,GA,Cobb,63260,Cobb Electric Membership Corporation,SOCO,"Southern Company Services, Inc. - Trans",LIB,2020,4,1,1,4.0,4.0,1,True
+63554,MSSB1,Mohave Electric Cooperative at Joy Lane,AZ,Mohave,21538,"Mohave Electric Cooperative, Inc.",WALC,Western Area Power Administration - Desert Southwest Region,LIB,2024,60,15,15,4.0,4.0,1,True
+63585,NY3,NY3 Battery,NY,Rockland,14154,Orange & Rockland Utils Inc,NYIS,New York Independent System Operator,LIB,2020,12,3,3,4.0,4.0,1,True
+63609,ALRGN,Allergan,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,9,3/2,3/2,6.0,6.0,1,True
+63610,BAKER,Baker,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,63/10,6/5,6/5,5.25,5.25,1,True
+63611,CSULB,CSU Long Beach,CA,Los Angeles,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2017,15,5/2,5/2,6.0,6.0,1,True
+63612,DATS0,DATS,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2017,6,1,1,6.0,6.0,1,True
+63613,DOWNY,Downey,CA,Los Angeles,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,13,2,2,6.5,6.5,1,True
+63614,LAWRP,LAWRP,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,5,1,1,5.0,5.0,1,True
+63615,LBCON,Long Beach Convention Center,CA,Los Angeles,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,43/5,3/2,3/2,5.733333333333333,5.733333333333333,1,True
+63616,OCSD1,OCSD,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,163/5,49/10,49/10,6.653061224489796,6.653061224489796,1,True
+63617,SOCCD,SOCCD,CA,Orange,63785,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC",CISO,California Independent System Operator,LIB,2019,36/5,13/10,13/10,5.538461538461538,5.538461538461538,1,True
+63685,LUNA,Luna Storage,CA,Los Angeles,61012,AES Distributed Energy,CISO,California Independent System Operator,LIB,2022,400,100,100,4.0,4.0,1,True
+63721,CSBAT,Cool Springs Solar (Hybrid),GA,Decatur,63414,"Cool Springs Solar, LLC",SOCO,"Southern Company Services, Inc. - Trans",LIB,2021,80,40,40,2.0,2.0,1,True
+63722,BA1,Rawhide Prairie Solar Hybrid,CO,Larimer,60025,Greenbacker Renewable Energy Corporation,PSCO,Public Service Company of Colorado,LIB,2021,2,1,1,2.0,2.0,1,True
+63723,HESS1,Ho'Ohana Solar 1,HI,Honolulu,63416,Ho'Ohana Solar 1 LLC,HECO,Hawaiian Electric Co Inc,LIB,2025,208,52,52,4.0,4.0,1,True
+63727,SLB3C,Slate Hybrid,CA,Kings,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2022,135,169/5,169/5,3.9940828402366866,3.9940828402366866,1,True
+63727,SLBES,Slate Hybrid,CA,Kings,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2022,200,50,50,4.0,4.0,1,True
+63727,SLBPW,Slate Hybrid,CA,Kings,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2022,40,10,10,4.0,4.0,1,True
+63727,SLBSV,Slate Hybrid,CA,Kings,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2022,186,93/2,93/2,4.0,4.0,1,True
+63728,BESS,Taos Mesa Energy Facility Hybrid,NM,Taos,63420,"Taos Mesa Energy Facility, LLC",PNM,Public Service Company of New Mexico,LIB,2022,25,25/2,25/2,2.0,2.0,1,True
+63731,NT125,Neptune Energy Center Hybrid,CO,Pueblo,63427,"Neptune Energy Center, LLC",PSCO,Public Service Company of Colorado,LIB,2023,500,125,125,4.0,4.0,1,True
+63757,MAD01,Madero Grid,TX,Hidalgo,63451,"Madero Grid, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,100,100,100,1.0,1.0,1,True
+63763,ATES,CES Agawam Tuckahoe Solar Hybrid,MA,Hampden,64541,CES Agawam Tuckahoe Solar LLC,ISNE,ISO New England Inc.,LIB,2021,26/5,13/5,13/5,2.0,2.0,1,True
+63774,KISCB,Mount Kisco Landfill Solar & Storage CSG,NY,Westchester,59474,BQ Energy LLC,NYIS,New York Independent System Operator,LIB,2020,21/10,1/2,7/10,3.0,4.2,7/5,False
+63775,BESS1,Tech Square Microgrid,GA,Fulton,7140,Georgia Power Co,SOCO,"Southern Company Services, Inc. - Trans",LIB,2020,2/5,1/5,1/5,2.0,2.0,1,True
+63776,TW100,Thunder Wolf Energy Center Hybrid,CO,Pueblo,63454,"Thunder Wolf Energy Center, LLC",PSCO,Public Service Company of Colorado,LIB,2023,400,100,100,4.0,4.0,1,True
+63804,PBESS,Partridgeville Hybrid CSG,MA,Worcester,63491,"Partridgeville Road Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2020,39/10,2,2,1.95,1.95,1,True
+63805,WBESS,Williamsville Hybrid CSG,MA,Worcester,63490,"147 Williamsville Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2021,67/10,33/10,33/10,2.0303030303030303,2.0303030303030303,1,True
+63834,GTWAY,Gateway Energy Storage System,CA,San Diego,63512,"Gateway Energy Storage, LLC",CISO,California Independent System Operator,LIB,2020,1000,250,250,4.0,4.0,1,True
+63843,SAP2,"Johanna Energy Center, LLC",CA,Orange,63522,"Johanna Energy Center, LLC",CISO,California Independent System Operator,LIB,2022,80,20,20,4.0,4.0,1,True
+63843,SASP1,"Johanna Energy Center, LLC",CA,Orange,63522,"Johanna Energy Center, LLC",CISO,California Independent System Operator,LIB,2021,80,20,20,4.0,4.0,1,True
+63843,SASP3,"Johanna Energy Center, LLC",CA,Orange,63522,"Johanna Energy Center, LLC",CISO,California Independent System Operator,LIB,2022,160,40,40,4.0,4.0,1,True
+63848,BESS1,Solar Blue,CA,Kings,67269,Westlands Solar Blue,CISO,California Independent System Operator,LIB,2023,900,225,225,4.0,4.0,1,True
+63849,BESS1,Chestnut,CA,Kings,67267,Chestnut Westside LLC,CISO,California Independent System Operator,LIB,2023,540,135,135,4.0,4.0,1,True
+63859,RCBA,"Golden Field Solar III, LLC",CA,Kern,63545,"Golden Fields Solar III, LLC",CISO,California Independent System Operator,LIB,2024,147,147,147,1.0,1.0,1,True
+63891,SATCY,Saticoy,CA,Ventura,63550,"Ventura Energy Storage, LLC",CISO,California Independent System Operator,LIB,2021,400,100,100,4.0,4.0,1,True
+63892,LILYB,Lily Solar Hybrid,TX,Kaufman,63549,"Lily Solar, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,161/2,50,50,1.61,1.61,1,True
+63900,KLOAB,AES Waikoloa Solar Hybrid,HI,Hawaii,61012,AES Distributed Energy,HECO,Hawaiian Electric Co Inc,LIB,2023,120,30,30,4.0,4.0,1,True
+63905,ASKYB,Azure Sky Solar,TX,Haskell,63571,"Azure Sky Solar Project, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,161/2,517/10,517/10,1.5570599613152805,1.5570599613152805,1,True
+63913,DODGB,Dodge Flat,NV,Washoe,63578,"Dodge Flat Solar, LLC",NEVP,Nevada Power Company,LIB,2022,200,50,50,4.0,4.0,1,True
+63930,CF60,Cal Flats BESS,CA,Monterey,61230,"Arevon Energy, Inc.",CISO,California Independent System Operator,LIB,2021,242,60,60,4.033333333333333,4.033333333333333,1,True
+63933,DLES1,Dry Lake Solar Energy Center,NV,Clark,13407,Nevada Power Co,NEVP,Nevada Power Company,LIB,2024,150,100,100,1.5,1.5,1,True
+63943,61730,Coso Battery Storage,CA,Inyo,64172,Arevon Asset Management,CISO,California Independent System Operator,LIB,2022,240,60,60,4.0,4.0,1,True
+63995,ES1,Trenton,FL,Gilchrist,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2021,101/10,11,11,0.9181818181818182,0.9181818181818182,1,True
+63996,ES1,Cape San Blas,FL,Gulf,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2022,143/10,11/2,11/2,2.6,2.6,1,True
+63998,ES1,Jennings Energy Storage Facility,FL,Hamilton,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2022,11/2,11/2,11/2,1.0,1.0,1,True
+63999,ES1,Micanopy Energy Storage Facility,FL,Alachua,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2022,117/10,83/10,83/10,1.4096385542168675,1.4096385542168675,1,True
+64000,BESS,Amaterasu LLC,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,6,16/5,16/5,1.875,1.875,1,True
+64042,39581,Montague Road Solar,MA,Hampshire,63682,"Montague Road Solar, LLC",ISNE,ISO New England Inc.,LIB,2024,2,2,2,1.0,1.0,1,True
+64050,CMABS,Fort Bragg - Camp Mackall PV BESS System,NC,Richmond,60146,Ameresco Federal Solutions,CPLE,Duke Energy Progress East,LIB,2023,2,2,2,1.0,1.0,1,True
+64084,BR1S,Blanchard Road 1 Community Solar,NY,Jefferson,63707,OYA Blanchard Road LLC,NYIS,New York Independent System Operator,LIB,2019,15,19/5,19/5,3.9473684210526314,3.9473684210526314,1,True
+64087,BR2S,Blanchard Road 2 Community Solar,NY,Jefferson,63708,OYA Blanchard Road 2 LLC,NYIS,New York Independent System Operator,LIB,2019,15,19/5,19/5,3.9473684210526314,3.9473684210526314,1,True
+64089,IGN01,Ignacio Grid Energy Storage System,TX,Hidalgo,63723,"Ignacio Grid, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,100,100,100,1.0,1.0,1,True
+64090,NR12S,NYS Rte 12 Community Solar,NY,Jefferson,63709,OYA NYS Rte 12 LLC,NYIS,New York Independent System Operator,LIB,2019,15,19/5,19/5,3.9473684210526314,3.9473684210526314,1,True
+64092,GLSS,Great Lakes Seaway Community Solar,NY,Jefferson,63711,OYA Great Lakes Seaway LLC,NYIS,New York Independent System Operator,LIB,2019,15,19/5,19/5,3.9473684210526314,3.9473684210526314,1,True
+64103,DH003,Desert Harvest II LLC,CA,Riverside,63731,Desert Harvest II LLC,CISO,California Independent System Operator,LIB,2021,140,35,35,4.0,4.0,1,True
+64105,MAV04,"Maverick Solar 6, LLC",CA,Riverside,63733,"Maverick Solar 6, LLC",CISO,California Independent System Operator,LIB,2022,200,50,50,4.0,4.0,1,True
+64128,WPRB,Ware Palmer Road Solar LLC CSG,MA,Hampshire,64059,Ware Palmer Road Solar LLC,ISNE,ISO New England Inc.,LIB,2021,9/2,2,2,2.25,2.25,1,True
+64129,EBARB,East Brookfield Adams Road Solar LLC CSG,MA,Worcester,64058,East Brookfield Adams Road Solar LLC,ISNE,ISO New England Inc.,LIB,2021,63/10,3,3,2.1,2.1,1,True
+64140,BESS,"BWC Stony Brook, LLC Hybrid",MA,Middlesex,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,7/5,7/10,7/10,2.0,2.0,1,True
+64147,DRAES,ZPD-PT Solar Project 2017-038 Hybrid LLC,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,67/10,7/2,7/2,1.9142857142857144,1.9142857142857144,1,True
+64148,FISHB,Fish Springs,NV,Washoe,63772,"Fish Springs Ranch Solar, LLC",NEVP,Nevada Power Company,LIB,2022,100,25,25,4.0,4.0,1,True
+64164,ASWBE,"Azure Sky Wind Project, LLC Hybrid",TX,Throckmorton,63784,"Azure Sky Wind Project, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,190,609/5,609/5,1.5599343185550083,1.5599343185550083,1,True
+64170,MBES,"BWC Muddy Brook, LLC Hybrid",MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,9/5,9/10,9/10,2.0,2.0,1,True
+64182,DRAES,"BWC Lake Lashaway, LLC Hybrid",MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,9,37/10,37/10,2.4324324324324325,2.4324324324324325,1,True
+64185,DRAES,ZPD-PT Solar Project 2017-023 LLC Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,7/2,19/10,19/10,1.8421052631578947,1.8421052631578947,1,True
+64187,DRAES,ZPD-PT Solar Project 2017-021 LLC Hybrid,MA,Hampden,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,5/2,7/10,7/10,3.5714285714285716,3.5714285714285716,1,True
+64197,FTHSB,"Fifth Standard Solar PV, LLC (Hybrid)",CA,Fresno,67192,RWE Clean Energy,CISO,California Independent System Operator,LIB,2023,137,137,137,1.0,1.0,1,True
+64198,HRBE,"Horn Rapids Solar, Storage and Training",WA,Benton,20160,Energy Northwest,BPAT,Bonneville Power Administration,LIB,2020,4,1,1,4.0,4.0,1,True
+64207,ES1,Crane Battery Energy Storage System,IN,Martin,15470,"Duke Energy Indiana, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,5,5,5,1.0,1.0,1,True
+64210,50LWB,Bellefield Solar and Energy Storage Farm,CA,Kern,63805,50LW 8me LLC,CISO,California Independent System Operator,LIB,2025,2000,500,500,4.0,4.0,1,True
+64213,BEAUB,Auburn Solar Project,MA,Worcester,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2022,47/5,37/10,37/10,2.5405405405405403,2.5405405405405403,1,True
+64222,2,Burt County Solar Hybrid,NE,Burt,63842,"BCSB, LLC",SWPP,Southwest Power Pool,LIB,2021,3,7/10,7/10,4.285714285714286,4.285714285714286,1,True
+64223,2,Dodge County Solar Hybrid,NE,Dodge,63842,"BCSB, LLC",SWPP,Southwest Power Pool,LIB,2021,3,7/10,7/10,4.285714285714286,4.285714285714286,1,True
+64231,09170,Hadley 3 Solar (North),MA,Hampshire,63841,"Hadley 3 Solar, LLC (North)",ISNE,ISO New England Inc.,LIB,2024,22/5,1,1,4.4,4.4,1,True
+64232,30930,Hadley 3 Solar (South),MA,Hampshire,63822,"Hadley 3 Solar, LLC (South)",ISNE,ISO New England Inc.,LIB,2024,1,1,1,1.0,1.0,1,True
+64256,KLNIB,AES Maui Kuihelani Solar Hybrid,HI,Maui,61012,AES Distributed Energy,HECO,Hawaiian Electric Co Inc,LIB,2024,240,60,60,4.0,4.0,1,True
+64293,ALVIN,Alvin,TX,Brazoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64294,ODSA,Odessa,TX,Ector,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64295,ANGLE,Angleton,TX,Brazoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64296,BRAZ,Brazoria,TX,Brazoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64297,H8S,Heights,TX,Galveston,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64298,MANGO,Magnolia TX,TX,Galveston,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,99/10,99/10,99/10,1.0,1.0,1,True
+64312,BC,Bat Cave,TX,Mason,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,110,100,100,1.1,1.1,1,True
+64314,DIKN,Dickinson,TX,Galveston,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/10,99/10,99/10,1.0,1.0,1,True
+64315,LOOP,Loop 463,TX,Victoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/10,99/10,99/10,1.0,1.0,1,True
+64316,LOPE,Lopeno,TX,Zapata,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+64317,NF,North Fork TX,TX,Williamson,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,110,100,100,1.1,1.1,1,True
+64318,PBL1,Pueblo BA,TX,Maverick,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+64318,PBL2,Pueblo BA,TX,Maverick,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+64319,RANCH,Ranchtown,TX,Bexar,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/10,99/10,99/10,1.0,1.0,1,True
+64321,SWNY,Sweeny,TX,Brazoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/10,99/10,99/10,1.0,1.0,1,True
+64322,ZPT1,Zapata,TX,Zapata,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+64322,ZPT2,Zapata,TX,Zapata,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+64374,NRWCB,Norwich Solar and Energy Storage CSG,NY,Chenango,63991,"DG New York CS, LLC",NYIS,New York Independent System Operator,LIB,2021,15,3,3,5.0,5.0,1,True
+64375,BESS1,Decorah Battery,IA,Winneshiek,9417,Interstate Power and Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2021,29/10,5/2,5/2,1.16,1.16,1,True
+64395,DRAES,ZPD-PT Solar Project 2017-006 LLC Hybrid,MA,Worcester,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,5,5/2,5/2,2.0,2.0,1,True
+64400,BYESS,BYU - Hawaii,HI,Honolulu,63432,SkyHigh 2 Solar,HECO,Hawaiian Electric Co Inc,LIB,2021,19/10,19/10,19/10,1.0,1.0,1,True
+64423,TX7,TX7 Flat Top,TX,Reeves,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,33/2,99/10,99/10,1.6666666666666667,1.6666666666666667,1,True
+64424,TX8,TX8 Worsham,TX,Pecos,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,179/10,99/10,99/10,1.8080808080808082,1.8080808080808082,1,True
+64425,TX2,TX2 Port Lavaca,TX,Calhoun,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,119/10,99/10,99/10,1.202020202020202,1.202020202020202,1,True
+64426,WILBA,Wilmot Energy Center LLC,AZ,Pima,64002,Wilmot Energy Center LLC,TEPC,Tucson Electric Power Company,LIB,2021,60,30,30,2.0,2.0,1,True
+64432,BBA,Breckenridge Solar,MA,Hampden,64069,"Breckenridge Street Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2020,47/10,11/5,11/5,2.1363636363636362,2.1363636363636362,1,True
+64436,WILB,Wilmarth Solar,MA,Norfolk,64073,"Wilmarth Lane Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2020,23/5,23/10,23/10,2.0,2.0,1,True
+64442,MPES,Mt Pleasant Community Center,NY,Westchester,67192,RWE Clean Energy,NYIS,New York Independent System Operator,LIB,2022,3,1/2,7/10,4.285714285714286,6.0,7/5,False
+64446,AMGB,Arlington Microgrid,WA,Snohomish,17470,PUD No 1 of Snohomish County - (WA),BPAT,Bonneville Power Administration,LIB,2021,7/5,1,1,1.4,1.4,1,True
+64450,GSF02,"Grissom Solar, LLC",NC,Halifax,67509,SunStrong Management,PJM,"PJM Interconnection, LLC",LIB,2021,10,5,5,2.0,2.0,1,True
+64453,VOLES,Volney II,NY,Oswego,63991,"DG New York CS, LLC",NYIS,New York Independent System Operator,LIB,2021,12,3,3,4.0,4.0,1,True
+64481,AEC2B,Arlington Energy Center II,CA,Riverside,64144,Arlington Energy Center II,CISO,California Independent System Operator,LIB,2022,528,132,132,4.0,4.0,1,True
+64489,GEN2,Resurgence Solar,CA,San Bernardino,64135,Resurgence Solar,CISO,California Independent System Operator,OTH,2023,300,75,75,4.0,4.0,1,True
+64508,BAT1,Hall Solar Energy Storage,NC,Duplin,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2022,5,2,2,2.5,2.5,1,True
+64509,BAT1,South River H4 Solar Energy Storage,NC,Sampson,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2023,11/10,1/2,1/2,2.2,2.2,1,True
+64510,BAT1,Arba Solar Energy Storage,NC,Greene,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2023,10,1/2,1/2,20.0,20.0,1,True
+64511,BAT1,Rose Acre Solar Energy Storage,NC,Hyde,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2023,5,5/2,5/2,2.0,2.0,1,True
+64512,BAT1,Hamlet Solar Energy Storage,NC,Richmond,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2023,11/10,1/2,1/2,2.2,2.2,1,True
+64513,BAT1,Wake RJ3 Solar Energy Storage,NC,Wake,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2023,11/10,1/2,1/2,2.2,2.2,1,True
+64514,BAT1,Ludie Brown Solar Energy Storage,NC,Duplin,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2022,5/2,2,2,1.25,1.25,1,True
+64516,BAT1,Lowe Solar Energy Storage,NC,Randolph,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2022,5,2,2,2.5,2.5,1,True
+64520,BAT1,Spencer Meadow Solar Energy Storage,NC,Randolph,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2022,5,2,2,2.5,2.5,1,True
+64522,BAT1,Old Cedar Solar Energy Storage,NC,Randolph,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2021,2,1,1,2.0,2.0,1,True
+64528,1,Gambit Energy Storage - Angleton Storage,TX,Brazoria,67098,Gambit Energy Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,200,100,100,2.0,2.0,1,True
+64529,MS5_S,Golden Triangle,MS,Lowndes,58764,"Origis Energy USA, Inc",TVA,Tennessee Valley Authority,LIB,2025,200,50,50,4.0,4.0,1,True
+64545,BA,Ranchland Wind Storage,TX,Callahan,64179,"Ranchland Wind Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,543/5,143/2,143/2,1.5188811188811189,1.5188811188811189,1,True
+64546,1,Wynwood Energy Storage,FL,Miami Dade,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2019,40,10,10,4.0,4.0,1,True
+64564,AEC3B,Arlington Energy Center III,CA,Riverside,64199,Arlington Energy Center III,CISO,California Independent System Operator,LIB,2022,440,110,110,4.0,4.0,1,True
+64601,ESS,County of San Diego COC Hybrid,CA,San Diego,62854,"Solar Star California LXXVIII, LLC",CISO,California Independent System Operator,LIB,2020,1,2/5,2/5,2.5,2.5,1,True
+64611,1,SEPV Sierra,CA,Los Angeles,64229,"SEPV Sierra, LLC",CISO,California Independent System Operator,LIB,2020,17/5,6,6,0.5666666666666667,0.5666666666666667,1,True
+64612,KNES,Kearny North Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2022,40,10,10,4.0,4.0,1,True
+64614,KSES,Kearny South Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2022,40,10,10,4.0,4.0,1,True
+64617,BWBAT,Kearsarge William Way,MA,Norfolk,64234,Kearsarge William Way LLC,ISNE,ISO New England Inc.,LIB,2021,19/2,13/5,13/5,3.6538461538461537,3.6538461538461537,1,True
+64618,HABAT,Kearsarge Haverhill,MA,Essex,64235,Kearsarge Haverhill LLC,ISNE,ISO New England Inc.,LIB,2021,9,2,2,4.5,4.5,1,True
+64619,UUBAT,Kearsarge Upper Union,MA,Norfolk,64236,Kearsarge Upper Union LLC,ISNE,ISO New England Inc.,LIB,2023,39/10,4/5,4/5,4.875,4.875,1,True
+64620,MBBAT,Kearsarge Montague BD(CSG),MA,Franklin,64237,Kearsarge Montague BD LLC,ISNE,ISO New England Inc.,LIB,2021,51/10,13/10,13/10,3.923076923076923,3.923076923076923,1,True
+64624,BESS1,Hudson - High Desert Hybrid,CA,San Bernardino,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2021,50,50,50,1.0,1.0,1,True
+64627,BLO,Blodgett Solar CSG,MA,Middlesex,64241,"Blodgett Street Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2021,49/10,11/5,11/5,2.227272727272727,2.227272727272727,1,True
+64630,RBBAT,"Rabbitbrush Solar, LLC",CA,Kern,50123,"Leeward Asset Management, LLC",CISO,California Independent System Operator,LIB,2022,50,20,20,2.5,2.5,1,True
+64633,20SDB,Rexford Solar Farm,CA,Tulare,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2025,960,240,240,4.0,4.0,1,True
+64636,92JTB,Big Rock Solar Farm,CA,Imperial,64244,"Big Rock ESS Assets, LLC",CISO,California Independent System Operator,LIB,2025,200,200,200,1.0,1.0,1,True
+64640,ES1,Hot Springs Energy Storage & Microgrid,NC,Madison,3046,Duke Energy Progress - (NC),CPLW,Duke Energy Progress West,LIB,2022,22/5,22/5,22/5,1.0,1.0,1,True
+64656,UHBES,AES West Oahu Solar Hybrid,HI,Honolulu,61012,AES Distributed Energy,HECO,Hawaiian Electric Co Inc,LIB,2024,50,25/2,25/2,4.0,4.0,1,True
+64664,10605,"Clark Road Solar 1, LLC",MA,Worcester,64258,"Clark Road Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2021,3,3,3,1.0,1.0,1,True
+64672,BLUEJ,"Blue Jay Solar I, LLC",TX,Grimes,64266,"Blue Jay Solar I, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,169/2,50,50,1.69,1.69,1,True
+64686,65002,Orangeville Storage,NY,Wyoming,49893,Invenergy Services LLC,NYIS,New York Independent System Operator,LIB,2022,20,20,20,1.0,1.0,1,True
+64695,BESS,Angel Fire Energy Facility,NM,Colfax,64273,"Angel Fire Energy Facility, LLC",PNM,Public Service Company of New Mexico,LIB,2023,15,37/10,37/10,4.054054054054054,4.054054054054054,1,True
+64696,DUBLN,"Dunstable Solar 1, LLC",MA,Middlesex,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,101/5,9/2,9/2,4.488888888888889,4.488888888888889,1,True
+64701,LCES,LeConte Energy Storage,CA,Imperial,64282,"LeConte Energy Storage, LLC",CISO,California Independent System Operator,LIB,2022,250,125,125,2.0,2.0,1,True
+64712,ESSB1,Sanborn BESS 1,CA,Kern,64287,Terra-Gen Operating Co-BESS,CISO,California Independent System Operator,LIB,2021,200,100,100,2.0,2.0,1,True
+64713,ESSB2,Sanborn BESS 2,CA,Kern,64287,Terra-Gen Operating Co-BESS,CISO,California Independent System Operator,LIB,2021,400,100,100,4.0,4.0,1,True
+64719,BESS,Glenmere Lake,NY,Orange,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2021,15/2,2,2,3.75,3.75,1,True
+64726,BESS,West Haydenville PJ Community Solar,MA,Hampshire,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2022,8,3,3,2.6666666666666665,2.6666666666666665,1,True
+64727,BESS,Brookwood Drive Community Solar,MA,Bristol,61012,AES Distributed Energy,ISNE,ISO New England Inc.,LIB,2022,8,3,3,2.6666666666666665,2.6666666666666665,1,True
+64731,M2,Maple(CSG),MA,Norfolk,64296,"Maple Street Solar 1, LLC",ISNE,ISO New England Inc.,OTH,2021,24/5,11/5,11/5,2.1818181818181817,2.1818181818181817,1,True
+64743,TB1,Tierra Buena Energy Storage,CA,Sutter,64303,VESI 10 LLC,CISO,California Independent System Operator,LIB,2022,5/2,5/2,5/2,1.0,1.0,1,True
+64743,TB2,Tierra Buena Energy Storage,CA,Sutter,64303,VESI 10 LLC,CISO,California Independent System Operator,LIB,2022,5/2,5/2,5/2,1.0,1.0,1,True
+64752,ES1,John Hopkins Middle School Microgrid,FL,Pinellas,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,LIB,2023,18,5/2,5/2,7.2,7.2,1,True
+64759,OLDBA,Old Middleboro Road Solar,MA,Plymouth,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2023,67/5,9/2,9/2,2.977777777777778,2.977777777777778,1,True
+64760,MESS,Ocean State BTM,RI,Providence,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2022,10,3,1/10,100.0,3.3333333333333335,1/30,False
+64761,PAT,Patchogue ESS,NY,Suffolk,61514,"Agilitas Energy, Inc.",NYIS,New York Independent System Operator,LIB,2025,119/10,2,2,5.95,5.95,1,True
+64763,RUM,Rumford ESS,ME,Oxford,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2021,10,49/10,49/10,2.0408163265306123,2.0408163265306123,1,True
+64764,MBTM,Madison BTM,ME,Somerset,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2020,31/10,3/2,3/2,2.066666666666667,2.066666666666667,1,True
+64765,MESS,Madison ESS,ME,Somerset,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2019,10,49/10,49/10,2.0408163265306123,2.0408163265306123,1,True
+64766,RCAM2,Redwood Coast Airport Microgrid,CA,Humboldt,60868,Redwood Coast Energy Authority,CISO,California Independent System Operator,LIB,2021,44/5,3/2,9/5,4.888888888888889,5.866666666666666,6/5,False
+64811,UPT1,Upton County BESS,TX,Upton,64339,"VESI Upton County BESS, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,25,124/5,124/5,1.0080645161290323,1.0080645161290323,1,True
+64844,TRB,Three Rivers Solar LLC,MA,Hampden,64348,ASD Three Rivers Road MA Solar LLC,ISNE,ISO New England Inc.,PBB,2024,14/5,13/10,13/10,2.1538461538461537,2.1538461538461537,1,True
+64851,DAGGB,Daggett 2,CA,San Bernardino,64364,Daggett Solar Power 2 LLC,CISO,California Independent System Operator,LIB,2023,23/5,23/10,23/10,2.0,2.0,1,True
+64852,DAGGB,Daggett 3,CA,San Bernardino,64365,Daggett Solar Power 3 LLC,CISO,California Independent System Operator,LIB,2023,23/5,23/10,23/10,2.0,2.0,1,True
+64864,CHAPB,Chaparral Springs,CA,Kern,50123,"Leeward Asset Management, LLC",CISO,California Independent System Operator,LIB,2025,208,52,52,4.0,4.0,1,True
+64864,WS3BA,Chaparral Springs,CA,Kern,50123,"Leeward Asset Management, LLC",CISO,California Independent System Operator,LIB,2025,144,36,36,4.0,4.0,1,True
+64875,276FB,276 Federal Rd(CSG),MA,Plymouth,64381,"276FED WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,69/10,33/10,33/10,2.090909090909091,2.090909090909091,1,True
+64876,OHAMB,0 Hammond St CSG,MA,Plymouth,64380,"0HAM WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,49/10,11/5,11/5,2.227272727272727,2.227272727272727,1,True
+64877,BESS,Edwards Sanborn E3,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2021,63/2,11,11,2.8636363636363638,2.8636363636363638,1,True
+64878,BESS,Edwards Sanborn E1A,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2022,272,130,130,2.0923076923076924,2.0923076923076924,1,True
+64879,BESS,Edwards Sanborn E2,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2022,250,110,110,2.272727272727273,2.272727272727273,1,True
+64881,NMSUB,NMSU Solar and Storage,NM,Dona Ana,5701,El Paso Electric Co,EPE,El Paso Electric Company,LIB,2022,4,1,1,4.0,4.0,1,True
+64908,GEN02,Scarlet Solar (CA),CA,Fresno,61785,EDP Renewables North America LLC,CISO,California Independent System Operator,LIB,2024,200,40,40,5.0,5.0,1,True
+64915,FLRV1,Flower Valley I,TX,Reeves,64400,Flower Valley,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/5,99/10,99/10,2.0,2.0,1,True
+64916,SWOO1,Swoose I,TX,Ward,64401,Swoose,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/5,99/10,99/10,2.0,2.0,1,True
+64917,TRBT1,Triple Butte I,TX,Pecos,64402,Triple Butte,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,15,15/2,15/2,2.0,2.0,1,True
+64928,BESS,Edwards Sanborn S3,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2022,70,33,33,2.121212121212121,2.121212121212121,1,True
+64929,BESS,Edwards Sanborn S1,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2022,167/2,40,40,2.0875,2.0875,1,True
+64970,59FBA,59 Federal Rd(CSG),MA,Plymouth,64417,"59FED WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,41/2,5,5,4.1,4.1,1,True
+64980,BATT1,UMass Boston,MA,Suffolk,67085,"MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)",ISNE,ISO New England Inc.,LIB,2021,21/10,1/2,1/2,4.2,4.2,1,True
+64993,BB1BA,"BigBeau Solar, LLC",CA,Kern,64424,"Big Beau Solar, LLC  ",CISO,California Independent System Operator,LIB,2022,88,22,22,4.0,4.0,1,True
+64993,BB2BA,"BigBeau Solar, LLC",CA,Kern,64424,"Big Beau Solar, LLC  ",CISO,California Independent System Operator,LIB,2022,72,18,18,4.0,4.0,1,True
+65007,BESS1,Grant County,WI,Grant,20856,Wisconsin Power & Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",ECC,2025,400,100,100,4.0,4.0,1,True
+65011,BESS1,Wood County,WI,Wood,20856,Wisconsin Power & Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",ECC,2025,300,75,75,4.0,4.0,1,True
+65014,COT1B,ASD Cotuit MA Solar LLC,MA,Barnstable,64446,ASD Cotuit MA Solar LLC,ISNE,ISO New England Inc.,LIB,2024,21/5,3/2,3/2,2.8,2.8,1,True
+65015,WAL1B,ASD Wallum MA Solar LLC(CSG),MA,Worcester,65500,ASD Wallum MA Solar LLC,ISNE,ISO New England Inc.,LIB,2022,64/5,19/5,19/5,3.3684210526315788,3.3684210526315788,1,True
+65018,BESS,Mossy Branch Battery Facility,GA,Talbot,7140,Georgia Power Co,SOCO,"Southern Company Services, Inc. - Trans",LIB,2024,260,65,65,4.0,4.0,1,True
+65028,ROSEB,"Roseland Solar Project, LLC",TX,Falls,64438,"Enel Green Power Roseland Solar, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,169/2,50,50,1.69,1.69,1,True
+65029,BISBP,Bissell Solar and Battery Generator,MI,Kent,4254,Consumers Energy Co - (MI),MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2021,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+65035,ESSFH,Fox Hills Battery Station,NY,Richmond,4226,Consolidated Edison Co-NY Inc,NYIS,New York Independent System Operator,LIB,2023,30,15/2,15/2,4.0,4.0,1,True
+65044,DBES,Dry Bridge Storage,VA,Chesterfield,5248,Dominion Energy Inc.,PJM,"PJM Interconnection, LLC",LIB,2023,80,20,20,4.0,4.0,1,True
+65053,BMSES,Blythe Mesa Solar II,CA,Riverside,67582,"Intersect USA, LLC",CISO,California Independent System Operator,LIB,2022,448,112,112,4.0,4.0,1,True
+65054,71CBA,71 Charlotte Furnace Rd Hybrid(CSG),MA,Plymouth,64470,"71CFR WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,27/5,1,1,5.4,5.4,1,True
+65055,77FBA,77 Farm to Market Rd Hybrid(CSG),MA,Plymouth,64471,"77F2M WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,24/5,11/5,11/5,2.1818181818181817,2.1818181818181817,1,True
+65056,160BA,160 Tihonet Rd Hybrid(CSG),MA,Plymouth,64472,"160TIH WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,69/10,33/10,33/10,2.090909090909091,2.090909090909091,1,True
+65057,299BA,299 Farm to Market Rd Hybrid(CSG),MA,Plymouth,64473,"299F2M WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,49/10,11/5,11/5,2.227272727272727,2.227272727272727,1,True
+65058,WAIBA,Waiawa Solar Power Hybrid,HI,Honolulu,64474,Waiawa Solar Power LLC,HECO,Hawaiian Electric Co Inc,LIB,2023,23/5,23/10,23/10,2.0,2.0,1,True
+65098,SSCES,South Sioux City Energy Storage,NE,Dakota,64486,"DG Nebraska Energy Storage, LLC",SWPP,Southwest Power Pool,LIB,2020,3,3/2,3/2,2.0,2.0,1,True
+65114,196BA,196 Tremont St(CSG),MA,Plymouth,64420,"196TRE WHAM8 Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,8,3/2,3/2,5.333333333333333,5.333333333333333,1,True
+65132,BA1,University of the Pacific,CA,San Joaquin,65155,The Greater Light USA LLC,CISO,California Independent System Operator,LIB,2022,11/5,1,1,2.2,2.2,1,True
+65140,SWSH1,Crimson,CA,Riverside,64513,RE Crimson LLC,CISO,California Independent System Operator,LIB,2022,800,200,200,4.0,4.0,1,True
+65140,SWSH2,Crimson,CA,Riverside,64513,RE Crimson LLC,CISO,California Independent System Operator,LIB,2022,600,150,150,4.0,4.0,1,True
+65154,U22ES,UMass PV Lot 22,MA,Hampshire,67192,RWE Clean Energy,ISNE,ISO New England Inc.,LIB,2022,43/10,11/10,9/10,4.777777777777778,3.909090909090909,9/11,False
+65174,BA1,Cranberry Highway Solar LLC,MA,Plymouth,64534,"Cranberry Highway Solar, LLC",ISNE,ISO New England Inc.,LIB,2021,9/2,2,2,2.25,2.25,1,True
+65217,BESS,South Goshen Community Solar,NY,Orange,61012,AES Distributed Energy,NYIS,New York Independent System Operator,LIB,2021,17,9/2,9/2,3.7777777777777777,3.7777777777777777,1,True
+65239,NWS,"AE-ESS NWS 1, LLC",NY,Queens,61514,"Agilitas Energy, Inc.",NYIS,New York Independent System Operator,LIB,2025,123/5,24/5,24/5,5.125,5.125,1,True
+65240,BAT1,Maysville BESS,NC,Jones,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65241,BAT1,McKinney BESS,NC,Richmond,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65242,CMSB,Charlemont A,MA,Franklin,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2021,19/5,3/2,3/2,2.533333333333333,2.533333333333333,1,True
+65243,BAT1,New Rosewood BESS,NC,Wayne,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5/2,5/2,4.0,4.0,1,True
+65244,BAT1,Queens Creek BESS,NC,Onslow,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,5,5/2,5/2,2.0,2.0,1,True
+65245,BAT1,Rocky Point BESS,NC,Pender,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,5,5/2,5/2,2.0,2.0,1,True
+65246,BAT1,Walkers Crossroads BESS,NC,Wake,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65247,BAT1,Zion Hill BESS,NC,Brunswick,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65248,BAT1,Collier BESS,NC,Cumberland,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,5,5/2,5/2,2.0,2.0,1,True
+65249,BAT1,Docs Road BESS,NC,Harnett,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65250,BAT1,Five Points BESS,NC,Randolph,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+65259,P1,Byrd Ranch Storage,TX,Brazoria,64564,Byrd Ranch Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,50,50,50,1.0,1.0,1,True
+65271,NBSTG,Noble Solar,TX,Denton,62759,Geronimo Power,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,125,125,125,1.0,1.0,1,True
+65291,MS6_S,Golden Triangle II,MS,Lowndes,58764,"Origis Energy USA, Inc",TVA,Tennessee Valley Authority,LIB,2024,200,50,50,4.0,4.0,1,True
+65351,GDBA1,General Dynamics,AR,Ouachita,61204,"Today's Power, Inc.",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,24/5,5/2,5/2,1.92,1.92,1,True
+65351,GDBA2,General Dynamics,AR,Ouachita,61204,"Today's Power, Inc.",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,24/5,5/2,5/2,1.92,1.92,1,True
+65382,ESS,Lincoln WWTF Hybrid,CA,Placer,64724,"Lincoln Solar Star, LLC",CISO,California Independent System Operator,LIB,2022,2,1,1,2.0,2.0,1,True
+65396,BW1,Black Walnut Energy Storage LLC,CA,Ventura,64739,Black Walnut Energy Storage LLC,CISO,California Independent System Operator,LIB,2025,15,15,15,1.0,1.0,1,True
+65397,SP1,Santa Paula Energy Storage LLC,CA,Ventura,64740,"Santa Paula Energy Storage, LLC",CISO,California Independent System Operator,LIB,2024,30,30,30,1.0,1.0,1,True
+65408,GOSSB,Gilead Oceanside Solar Project,CA,San Diego,64754,Gilead Sciences Inc.,CISO,California Independent System Operator,LIB,2021,3,7/10,7/10,4.285714285714286,4.285714285714286,1,True
+65409,GFCSB,Gilead Foster City Solar Project,CA,San Mateo,64755,Gilead Sciences Inc. Foster City,CISO,California Independent System Operator,LIB,2021,9/10,1/2,1/2,1.8,1.8,1,True
+65410,SPUT,Cunningham Storage,TX,Hunt,57416,"Acciona Energy USA Global, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,380,190,190,2.0,2.0,1,True
+65422,2,FPL Chipola River Solar Energy Center,FL,Calhoun,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65429,2,FPL Shirer Branch Solar Energy Center,FL,Calhoun,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65433,2,Blackwater River Solar Energy Center,FL,Santa Rosa,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65441,ITCBT,USS Itasca Clean Energy Solar LLC,MN,Itasca,65173,United States Solar Corporation,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2022,3,1,1,3.0,3.0,1,True
+65456,SEPAR,Separator (Etiwanda) BESS,CA,San Bernardino,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2024,450,225/2,225/2,4.0,4.0,1,True
+65457,CATH1,Cathode (Hinson) BESS,CA,Los Angeles,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2024,400,100,100,4.0,4.0,1,True
+65457,CATH2,Cathode (Hinson) BESS,CA,Los Angeles,17609,Southern California Edison Co,CISO,California Independent System Operator,LIB,2024,400,100,100,4.0,4.0,1,True
+65468,HPBA,Highland Park Borough Solar,NJ,Middlesex,15477,Public Service Elec & Gas Co,PJM,"PJM Interconnection, LLC",LIB,2019,21/10,1/2,1/2,4.2,4.2,1,True
+65469,SAMBA,Sealed Air Madera Solar Project,CA,Madera,64785,Sealed Air Corporation,CISO,California Independent System Operator,LIB,2022,31/10,4/5,4/5,3.875,3.875,1,True
+65472,CHUK1,Chukar Battery Energy Storage System,NV,Storey,13407,Nevada Power Co,NEVP,Nevada Power Company,LIB,2021,40,10,10,4.0,4.0,1,True
+65489,DIKNS,Dickens,TX,Dickens,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,200,200,200,1.0,1.0,1,True
+65490,HYDRA,Hydra,TX,Pecos,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,200,200,200,1.0,1.0,1,True
+65491,PALEO,Paleo,TX,Hale,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,200,200,200,1.0,1.0,1,True
+65492,PAVO,Pavo,TX,Pecos,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,175,175,175,1.0,1.0,1,True
+65493,TORTO,Tortolas,TX,Brazoria,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,50,50,50,1.0,1.0,1,True
+65499,90909,Danville BESS 1,VA,Danville City,64809,Doc Brown LLC,PJM,"PJM Interconnection, LLC",LIB,2022,123/5,21/2,21/2,2.342857142857143,2.342857142857143,1,True
+65530,BESS1,Portage Industrial Battery,WI,Columbia,20856,Wisconsin Power & Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2022,10,5,5,2.0,2.0,1,True
+65531,BESS1,Deer Run Battery,IA,Linn,9417,Interstate Power and Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2023,10,1,1,10.0,10.0,1,True
+65562,ABSBA,Amazon Bakersfield 1 Solar Project,CA,Kern,59573,"Solar Star Prime 3, LLC",CISO,California Independent System Operator,MAB,2024,59/10,7/5,7/5,4.214285714285714,4.214285714285714,1,True
+65568,GMSPB,Google Moffett Park Solar Project,CA,Santa Clara,64846,"Google, Inc.",CISO,California Independent System Operator,LIB,2021,11/10,3/5,3/5,1.8333333333333333,1.8333333333333333,1,True
+65569,GSRBA,Gilead Sciences La Verne Rooftop Solar,CA,Los Angeles,64845,"Gilead Sciences, Inc. - La Verne",CISO,California Independent System Operator,LIB,2021,21/10,11/10,11/10,1.9090909090909092,1.9090909090909092,1,True
+65570,WVMBA,West Valley Mission CCD Solar Project,CA,Santa Clara,64878,West Valley-Mission Community College District,CISO,California Independent System Operator,LIB,2022,21/10,9/10,9/10,2.3333333333333335,2.3333333333333335,1,True
+65588,ANTLA,Antlia,TX,Val Verde,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,140,70,70,2.0,2.0,1,True
+65589,CARNA,Carina,TX,Nueces,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,300,150,150,2.0,2.0,1,True
+65591,AVEPB,AVEP BESS,CA,Kern,50123,"Leeward Asset Management, LLC",CISO,California Independent System Operator,LIB,2025,504,126,126,4.0,4.0,1,True
+65614,OCCBA,Orange Coast College PH2 Solar Project,CA,Orange,64905,"Solar Star Coastal Pirate, LLC",CISO,California Independent System Operator,LIB,2022,4,2,2,2.0,2.0,1,True
+65633,BESS1,Boaz Microgrid Battery,WI,Richland,20856,Wisconsin Power & Light Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2023,3,1,1,3.0,3.0,1,True
+65635,HEDS1,Hecate Energy Desert Storage 1 LLC,CA,Riverside,64937,Hecate Energy Desert Storage 1 LLC,CISO,California Independent System Operator,LIB,2025,20,10,10,2.0,2.0,1,True
+65644,LU2BA,Lumina II Solar Project,TX,Scurry,67582,"Intersect USA, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,320,160,160,2.0,2.0,1,True
+65645,LU1BA,Lumina Solar Project,TX,Scurry,67582,"Intersect USA, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,320,160,160,2.0,2.0,1,True
+65650,15447,Brockelman Road Solar 2,MA,Worcester,64889,"Brockelman Road Solar 2, LLC",ISNE,ISO New England Inc.,LIB,2021,17/10,1,1,1.7,1.7,1,True
+65656,HEORG,"Ortega Grid, LLC",CA,Riverside,64935,"Ortega Grid, LLC",CISO,California Independent System Operator,LIB,2025,40,20,20,2.0,2.0,1,True
+65657,HESJG,"San Jacinto Grid, LLC",CA,Riverside,64936,"San Jacinto Grid, LLC",CISO,California Independent System Operator,LIB,2025,40,20,20,2.0,2.0,1,True
+65664,GENBA,Sandrini Solar 100,CA,Kern,64947,EDPR CA Solar Park II LLC,CISO,California Independent System Operator,LIB,2025,368,92,92,4.0,4.0,1,True
+65669,FCBA,Faunce Corner Community Solar,MA,Bristol,64938,"Faunce Corner Road Dartmouth Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2022,39/10,1,1,3.9,3.9,1,True
+65670,VTRBA,Ventura,MA,Bristol,64939,"Ventura Drive Dartmouth Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2022,5,1,1,5.0,5.0,1,True
+65672,BESS,Sanborn BESS 3,CA,Kern,64287,Terra-Gen Operating Co-BESS,CISO,California Independent System Operator,LIB,2023,676,169,169,4.0,4.0,1,True
+65673,BESS,Sanborn BESS 4,CA,Kern,64287,Terra-Gen Operating Co-BESS,CISO,California Independent System Operator,LIB,2023,188,47,47,4.0,4.0,1,True
+65674,BESS,Edwards Sanborn E1B,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2023,136,136,136,1.0,1.0,1,True
+65675,BESS,Edwards Sanborn E4,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2023,100,100,100,1.0,1.0,1,True
+65676,BESS,Edwards Sanborn E5,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2023,188,47,47,4.0,4.0,1,True
+65677,BESS,Edwards Sanborn S4,CA,Kern,64366,Terra-Gen Operating Co-Hybrid,CISO,California Independent System Operator,LIB,2023,94/5,94/5,94/5,1.0,1.0,1,True
+65692,NY6,NY6 Battery,NY,Erie,63289,Key Capture Energy,NYIS,New York Independent System Operator,LIB,2023,42,20,20,2.1,2.1,1,True
+65693,TX10,TX10 Hummingbird Storage,TX,Denton,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,227,100,100,2.27,2.27,1,True
+65694,TX11,TX11 Republic Road Storage,TX,Robertson,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,50,50,50,1.0,1.0,1,True
+65695,TX12,TX12 Silicon Hill Storage,TX,Travis,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,100,100,100,1.0,1.0,1,True
+65696,TX13,TX13 Endurance Park Storage,TX,Scurry,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,50,50,50,1.0,1.0,1,True
+65697,1A,Walnut Grove Demonstration Plant,MS,Leake,12686,Mississippi Power Co,SOCO,"Southern Company Services, Inc. - Trans",LIB,2023,3/2,3/2,3/2,1.0,1.0,1,True
+65698,TX15,TX15 Limousin Oak Storage,TX,Grimes,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,227,100,100,2.27,2.27,1,True
+65699,TX19,TX19 River Valley Storage 1,TX,Williamson,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,111,50,50,2.22,2.22,1,True
+65700,TX21,TX21 River Valley Storage 2,TX,Williamson,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,107,50,50,2.14,2.14,1,True
+65701,TX23,TX23 Roughneck Storage,TX,Brazoria,63289,Key Capture Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,50,50,50,1.0,1.0,1,True
+65711,GEN2,Vikings Energy Farm,CA,Imperial,64966,"Vikings Energy Farm, LLC",IID,Imperial Irrigation District,LIB,2024,600,150,150,4.0,4.0,1,True
+65733,HECAR,Carris Storage I,CA,Riverside,64978,Hecate Grid Carris Storage 1 LLC,CISO,California Independent System Operator,LIB,2025,20,10,10,2.0,2.0,1,True
+65734,OBIBS,Oberon Solar Project,CA,Riverside,67582,"Intersect USA, LLC",CISO,California Independent System Operator,LIB,2023,500,125,125,4.0,4.0,1,True
+65735,OBIIB,Oberon II Solar Project,CA,Riverside,67582,"Intersect USA, LLC",CISO,California Independent System Operator,LIB,2023,500,125,125,4.0,4.0,1,True
+65743,VCTBA,Victory Pass,CA,Riverside,64995,"Victory Pass I, LLC",CISO,California Independent System Operator,LIB,2024,200,50,50,4.0,4.0,1,True
+65744,ARCBA,Arica Solar,CA,Riverside,64996,"Arica Solar, LLC",CISO,California Independent System Operator,LIB,2024,544,136,136,4.0,4.0,1,True
+65809,CATER,Caterina,TX,Dimmit,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65810,CDRVL,Cedarville (TX),TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65811,CYTSP,Coyote Springs (TX),TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65812,FRMVL,Farmersville (TX),TX,Collin,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+65813,FAULK,Faulkner,TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65814,GOMEZ,Gomez,TX,Pecos,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/10,99/10,99/10,1.0,1.0,1,True
+65815,MPBS,NY - Mines Press,NY,Westchester,65056,NY - Mines Press,NYIS,New York Independent System Operator,LIB,2022,21/10,3/5,3/5,3.5,3.5,1,True
+65820,OWB,Ocotillo Wells,CA,San Diego,63466,Conductive Power,CISO,California Independent System Operator,LIB,2023,200,50,50,4.0,4.0,1,True
+65829,HOLCO,Holcomb (TX),TX,La Salle,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/10,99/10,99/10,1.0,1.0,1,True
+65830,JUNCT,Junction (TX),TX,Kimble,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/10,99/10,99/10,1.0,1.0,1,True
+65831,LNSTR,Lonestar,TX,Ward,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65832,OLNEY,Olney,TX,Young,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/10,99/10,99/10,1.0,1.0,1,True
+65833,RTLSK,Rattlesnake (TX),TX,Ward,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65834,SDLBK,Saddleback BESS2,TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,99/10,99/10,99/10,1.0,1.0,1,True
+65835,SCRWB,Screwbean,TX,Culberson,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/10,99/10,99/10,1.0,1.0,1,True
+65836,TOYAH,Toyah Power Station,TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,99/10,99/10,99/10,1.0,1.0,1,True
+65837,VALVR,Val Verde,TX,Hidalgo,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+65857,SUNS1,Sunlight Storage,CA,Riverside,65059,"Sunlight Storage, LLC",CISO,California Independent System Operator,LIB,2022,920,230,230,4.0,4.0,1,True
+65860,AVILA,Avila,TX,Pecos,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,320,160,160,2.0,2.0,1,True
+65861,CACHI,Cachi,TX,Guadalupe,56201,Engie North America,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,400,200,200,2.0,2.0,1,True
+65866,BCO1,Canoe,FL,Okaloosa,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65886,2,Tenmile Creek,FL,Calhoun,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65888,2,Kayak,FL,Okaloosa,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65927,2,Fourmile Creek,FL,Calhoun,6452,Florida Power & Light Co,FPL,Florida Power & Light Company,LIB,2025,447/2,149/2,149/2,3.0,3.0,1,True
+65933,1,Sagebrush ESS,CA,Kern,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2023,320,80,80,4.0,4.0,1,True
+65945,BESS,Brookville Smart Bus Depot Microgrid,MD,Montgomery,65118,AlphaStruxure Service Co LP,PJM,"PJM Interconnection, LLC",LIB,2022,43/10,3/2,3/2,2.8666666666666667,2.8666666666666667,1,True
+65950,SOBAT,Kearsarge 100 Sohier Rd,MA,Essex,65122,Kearsarge Beverly LLC,ISNE,ISO New England Inc.,LIB,2023,32/5,17/10,17/10,3.764705882352941,3.764705882352941,1,True
+65951,BG1,Bowling Green Energy Storage Project,OH,Wood,65129,VESI 21 LLC,PJM,"PJM Interconnection, LLC",LIB,2023,12,12,12,1.0,1.0,1,True
+65952,AD1,Andover Energy Storage Project,NJ,Sussex,65128,VESI 25 LLC,PJM,"PJM Interconnection, LLC",LIB,2023,20,20,20,1.0,1.0,1,True
+65953,HW1,Howell Energy Storage Project,NJ,Monmouth,65127,VESI 24 LLC,PJM,"PJM Interconnection, LLC",LIB,2023,7,7,7,1.0,1.0,1,True
+65956,STOBA,Storey Solar and Storage,AZ,Pinal,64801,"Storey Energy Center, LLC",SRP,Salt River Project,LIB,2023,264,88,88,3.0,3.0,1,True
+65962,MS4B,"Mesquite Solar 4, LLC",AZ,Maricopa,67192,RWE Clean Energy,CISO,California Independent System Operator,LIB,2024,477/10,10,10,4.77,4.77,1,True
+65963,MS5B,"Mesquite Solar 5, LLC",AZ,Maricopa,67192,RWE Clean Energy,AZPS,Arizona Public Service Company,LIB,2023,240,60,60,4.0,4.0,1,True
+65967,PSLR2,Paris Solar,WI,Racine,20847,Wisconsin Electric Power Co,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2025,440,110,110,4.0,4.0,1,True
+65980,WCBS,CED West Side Canal Battery Storage,CA,Imperial,67192,RWE Clean Energy,CISO,California Independent System Operator,LIB,2023,524,131,131,4.0,4.0,1,True
+65987,DP1,Desert Peak Energy Storage I,CA,Riverside,65168,"Desert Peak Energy Storage I, LLC",CISO,California Independent System Operator,LIB,2023,1300,325,325,4.0,4.0,1,True
+65988,DP2,Desert Peak Energy Storage II,CA,Riverside,65169,"Desert Peak Energy Storage II, LLC",CISO,California Independent System Operator,LIB,2023,300,75,75,4.0,4.0,1,True
+66006,BA,House Mountain,TX,Brewster,65181,House Mountain,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,120,60,60,2.0,2.0,1,True
+66007,BA,Flower Valley II,TX,Reeves,65182,Flower Valley II,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,200,100,100,2.0,2.0,1,True
+66008,BA,Swoose II,TX,Ward,65183,Swoose II,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,200,100,100,2.0,2.0,1,True
+66009,BA,Crossett Power Management LLC,TX,Crane,65184,Crossett Power Management LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2022,400,200,200,2.0,2.0,1,True
+66023,19043,Grossmont-Cuyamaca-Cuyamaca Col. Solar &,CA,San Diego,62856,"Forefront Power, LLC",CISO,California Independent System Operator,LIB,2024,1,1,1,1.0,1.0,1,True
+66048,MBS-B,"Middleton Biogas Solar, LLC",WI,Dane,65220,"Middleton Biogas Solar, LLC",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2022,2/5,3/10,3/10,1.3333333333333333,1.3333333333333333,1,True
+66050,LAB,Lancaster Area Battery,CA,Los Angeles,61012,AES Distributed Energy,CISO,California Independent System Operator,LIB,2022,508,127,127,4.0,4.0,1,True
+66067,KES1,Kapolei Energy Storage,HI,Honolulu,65234,"Kapolei Energy Storage I, LLC",HECO,Hawaiian Electric Co Inc,LIB,2023,565,185,185,3.054054054054054,3.054054054054054,1,True
+66075,18121,Blacksmith Road Solar 1,MA,Barnstable,65252,"Blacksmith Road Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2021,33/10,1,1,3.3,3.3,1,True
+66076,20410,Electric Avenue Lunenburg Solar 1,MA,Worcester,65253,"Electric Avenue Lunenburg Solar 1, LLC",ISNE,ISO New England Inc.,LIB,2022,1,1,1,1.0,1.0,1,True
+66128,BESS1,Lake Mabel Solar and Battery Storage,FL,Polk,18454,Tampa Electric Co,TEC,Tampa Electric Company,LIB,2025,103,40,40,2.575,2.575,1,True
+66129,BESS1,Dover Solar and Battery Storage,FL,Hillsborough,18454,Tampa Electric Co,TEC,Tampa Electric Company,LIB,2024,30,15,15,2.0,2.0,1,True
+66137,11023,Zier Solar,TX,Kinney,61060,Cypress Creek Renewables,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,80,202/5,202/5,1.9801980198019802,1.9801980198019802,1,True
+66163,JICB1,Jicarilla Solar 1 LLC,NM,Rio Arriba,65265,Repsol Renewables NA,PNM,Public Service Company of New Mexico,LIB,2023,80,20,20,4.0,4.0,1,True
+66170,1,Revolution,TX,Crane,65313,"Crane 2 BESS, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,1844/5,150,150,2.458666666666667,2.458666666666667,1,True
+66178,9123,"South 49th 013445 SCS Norfolk, LLC",NE,Madison,61230,"Arevon Energy, Inc.",WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2022,21/10,1,1,2.1,2.1,1,True
+66180,HUXBA,Huxley Solar,MA,Hampden,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2022,7/2,7/2,7/2,1.0,1.0,1,True
+66181,BEABA,"Beacon Solar, LLC",MA,Hampshire,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2022,39/5,2,2,3.9,3.9,1,True
+66182,AMHBA,Town of Amherst Solar,MA,Hampshire,61514,"Agilitas Energy, Inc.",ISNE,ISO New England Inc.,LIB,2022,2,2,2,1.0,1.0,1,True
+66208,NCV,North Central Valley,CA,San Joaquin,65339,"North Central Valley Energy Storage, LLC",CISO,California Independent System Operator,LIB,2023,528,132,132,4.0,4.0,1,True
+66218,BAT,Dubois Solar (Hybrid),NY,Ulster,61194,Generate Capital,NYIS,New York Independent System Operator,LIB,2020,4,2,2,2.0,2.0,1,True
+66222,BAT,Landau II Solar (Hybrid),NY,Ulster,61194,Generate Capital,NYIS,New York Independent System Operator,LIB,2021,8,4,4,2.0,2.0,1,True
+66228,BAT,Salt Point Solar (Hybrid),NY,Dutchess,61194,Generate Capital,NYIS,New York Independent System Operator,LIB,2021,2,2,2,1.0,1.0,1,True
+66232,BAT,Svenski Solar (Hybrid),NY,Orange,61194,Generate Capital,NYIS,New York Independent System Operator,LIB,2022,4,2,2,2.0,2.0,1,True
+66263,2222,Eleven Mile Solar Center,AZ,Pinal,65368,"Eleven Mile Solar Center, LLC",SRP,Salt River Project,LIB,2024,1200,300,300,4.0,4.0,1,True
+66265,1,Paradise Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66266,1,Clairemont Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66270,PRXBS,Proxima,CA,Stanislaus,65394,"Proxima Solar, LLC",CISO,California Independent System Operator,LIB,2024,648,162,162,4.0,4.0,1,True
+66278,1,Elliott Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66279,1,Boulevard Energy Storage,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66280,1,Pala Gomez Creek BESS,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66281,1,Melrose BESS,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66281,2,Melrose BESS,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2024,10,10,10,1.0,1.0,1,True
+66285,COND1,Condor Energy Storage LLC,CA,San Bernardino,65397,Condor Energy Storage LLC,CISO,California Independent System Operator,LIB,2024,800,200,200,4.0,4.0,1,True
+66286,PERE1,Peregrine Energy Storage LLC,CA,San Diego,65398,"Peregrine Energy Storage, LLC",CISO,California Independent System Operator,LIB,2025,400,200,200,2.0,2.0,1,True
+66325,1,Hemmingway BESS,ID,Owyhee,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,320,20,80,4.0,16.0,4,False
+66325,HGWP2,Hemmingway BESS,ID,Owyhee,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,144,9,36,4.0,16.0,4,False
+66326,1,Black Mesa BESS,ID,Elmore,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2024,160,10,40,4.0,16.0,4,False
+66327,1,Elmore BESS,ID,Elmore,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,16,1,4,4.0,16.0,4,False
+66328,1,Filer BESS,ID,Twin Falls,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,4,1,2,2.0,4.0,2,False
+66329,1,Melba BESS,ID,Canyon,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,8,1/2,2,4.0,16.0,4,False
+66330,1,Weiser BESS,ID,Washington,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,12,4/5,3,4.0,15.0,15/4,False
+66333,BESS4,Superstition Energy Storage,AZ,Maricopa,65419,"Superstition Energy Storage, LLC",SRP,Salt River Project,LIB,2024,360,90,90,4.0,4.0,1,True
+66334,BESS3,Sierra Estrella Energy Storage,AZ,Maricopa,65418,"Sierra Estrella Energy Storage, LLC",SRP,Salt River Project,LIB,2024,1000,250,250,4.0,4.0,1,True
+66336,SGES1,St. Gall Energy Storage I,TX,Pecos,65426,St. Gall Energy Storage I,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,200,100,100,2.0,2.0,1,True
+66337,SGES1,Tidwell Prairie Storage 1,TX,Robertson,65427,Tidwell Prairie,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,400,200,200,2.0,2.0,1,True
+66338,CALL1,Callisto I Energy Center,TX,Harris,65428,Callisto I Energy Center,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,200,100,100,2.0,2.0,1,True
+66357,YPES,Yellow Pine Solar,NV,Clark,65453,"Yellow Pine Solar, LLC",NEVP,Nevada Power Company,LIB,2023,260,65,65,4.0,4.0,1,True
+66394,GOLET,"Goleta Energy Storage, LLC",CA,Santa Barbara,65479,"Goleta Energy Storage, LLC",CISO,California Independent System Operator,LIB,2024,160,60,60,2.6666666666666665,2.6666666666666665,1,True
+66408,BESS1,Buena Vista Energy Center,NM,Otero,65486,"Buena Vista Energy Center, LLC",EPE,El Paso Electric Company,LIB,2023,200,50,50,4.0,4.0,1,True
+66420,FWBAT,Five Wells Solar Center - Hybrid,TX,Bell,65502,"Five Wells Solar Center, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,250,125,125,2.0,2.0,1,True
+66423,BESS1,Stanton Battery Energy Storage,CA,Orange,20323,"Wellhead Services, Inc",CISO,California Independent System Operator,LIB,2023,1376/5,344/5,344/5,4.0,4.0,1,True
+66461,GEN1,Beaumont BESS,CA,Riverside,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2024,400,100,100,4.0,4.0,1,True
+66462,GEN1,Placerita ESS,CA,Los Angeles,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2024,320,80,80,4.0,4.0,1,True
+66474,B8170,MA Blackstone,MA,Worcester,65504,"Catalyze Blackstone 83 Federal Street Microgrid, LLC",ISNE,ISO New England Inc.,LIB,2022,32/5,2,2,3.2,3.2,1,True
+66488,BAT,Davis Solar,NY,Orange,61194,Generate Capital,NYIS,New York Independent System Operator,LIB,2023,4,2,2,2.0,2.0,1,True
+66494,NOVA1,Menifee Power Bank,CA,Riverside,65550,"Nova Power, LLC",CISO,California Independent System Operator,LIB,2024,920,230,230,4.0,4.0,1,True
+66494,NOVA2,Menifee Power Bank,CA,Riverside,65550,"Nova Power, LLC",CISO,California Independent System Operator,LIB,2024,920,230,230,4.0,4.0,1,True
+66494,NOVA3,Menifee Power Bank,CA,Riverside,65550,"Nova Power, LLC",CISO,California Independent System Operator,LIB,2024,200,50,50,4.0,4.0,1,True
+66494,NOVA4,Menifee Power Bank,CA,Riverside,65550,"Nova Power, LLC",CISO,California Independent System Operator,LIB,2024,440,110,110,4.0,4.0,1,True
+66494,NOVA5,Menifee Power Bank,CA,Riverside,65550,"Nova Power, LLC",CISO,California Independent System Operator,LIB,2025,240,60,60,4.0,4.0,1,True
+66499,FDBA1,Federalsburg Energy Storage 1 LLC,MD,Caroline,61978,Convergent Energy and Power LP,PJM,"PJM Interconnection, LLC",LIB,2021,12/5,6/5,6/5,2.0,2.0,1,True
+66500,VC85,Valley Center 85,CA,San Diego,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2021,212,85,85,2.4941176470588236,2.4941176470588236,1,True
+66501,CCBA1,Cicero Energy Storage 1 LLC,NY,Onondaga,61978,Convergent Energy and Power LP,NYIS,New York Independent System Operator,LIB,2022,20,5,5,4.0,4.0,1,True
+66502,VC54,Valley Center 54,CA,San Diego,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2021,216,54,54,4.0,4.0,1,True
+66503,CCBA2,Cicero Energy Storage 2 LLC,NY,Onondaga,61978,Convergent Energy and Power LP,NYIS,New York Independent System Operator,LIB,2022,20,5,5,4.0,4.0,1,True
+66505,CV150,EnerSmart Chula Vista Sub Station,CA,San Diego,65556,EnerSmart Chula Vista Sub Station,CISO,California Independent System Operator,LIB,2024,6,3,3,2.0,2.0,1,True
+66505,CV151,EnerSmart Chula Vista Sub Station,CA,San Diego,65556,EnerSmart Chula Vista Sub Station,CISO,California Independent System Operator,LIB,2024,6,3,3,2.0,2.0,1,True
+66509,B8259,CA Manteca 730 Spreckels Ave,CA,San Joaquin,65514,Catalyze Manteca 730 Spreckels Avenue Microgrid LLC,CISO,California Independent System Operator,LIB,2024,3,3/2,3/2,2.0,2.0,1,True
+66532,BCE22,BCE Los Alamitos 2,CA,Orange,65534,Bright Canyon Energy,CISO,California Independent System Operator,LIB,2023,20,10,10,2.0,2.0,1,True
+66533,BCE12,BCE Los Alamitos 1,CA,Orange,65534,Bright Canyon Energy,CISO,California Independent System Operator,LIB,2023,20,10,10,2.0,2.0,1,True
+66540,SES,Shamrock Wind,TX,Crockett,65578,Shamrock Wind LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,100,100,100,1.0,1.0,1,True
+66574,SJSS,San Juan Solar I,NM,San Juan,65626,"San Juan Solar I, LLC",PNM,Public Service Company of New Mexico,LIB,2024,2807/5,50,50,11.228,11.228,1,True
+66575,SUNS2,Sunlight Storage II,CA,Riverside,65625,Sunlight Storage II,CISO,California Independent System Operator,LIB,2024,920,230,230,4.0,4.0,1,True
+66598,BDMSS,Baldy Mesa Solar & Storage,CA,San Bernardino,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2024,300,75,75,4.0,4.0,1,True
+66599,1,Dark Sky Energy Center,CA,San Diego,16609,San Diego Gas & Electric Co,CISO,California Independent System Operator,LIB,2025,71/10,71/10,71/10,1.0,1.0,1,True
+66606,CROS1,Cross Town Energy Storage,ME,Cumberland,65639,Cross Town Energy Storage LLC,ISNE,ISO New England Inc.,LIB,2025,350,175,175,2.0,2.0,1,True
+66608,CEBA,Craighead Electric Solar One,AR,Craighead,61204,"Today's Power, Inc.",MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2020,36/5,6/5,6/5,6.0,6.0,1,True
+66616,1,Wolf Tank Storage,TX,Webb,65642,Wolf Tank Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,150,150,150,1.0,1.0,1,True
+66617,1,Cald BESS,CA,Los Angeles,65643,Cald BESS LLC,CISO,California Independent System Operator,LIB,2024,400,100,100,4.0,4.0,1,True
+66619,AFTW,Lakeview Battery Storage Facility,CA,Kern,65646,"AFTW Storage, LLC",CISO,California Independent System Operator,LIB,2024,23/5,6/5,6/5,3.8333333333333335,3.8333333333333335,1,True
+66620,GEN2,Resurgence Solar II,CA,San Bernardino,65647,Resurgence Solar II,CISO,California Independent System Operator,LIB,2023,300,10,10,30.0,30.0,1,True
+66627,SON13,Sonoran Solar Energy,AZ,Maricopa,65652,"Sonoran Solar Energy, LLC",SRP,Salt River Project,LIB,2023,1040,260,260,4.0,4.0,1,True
+66636,BESS,McFarland A Solar and Storage,AZ,Yuma,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2023,400,100,100,4.0,4.0,1,True
+66637,BESS,McFarland B Solar and Storage,AZ,Yuma,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2024,600,150,150,4.0,4.0,1,True
+66648,BLKWL,Blackwell?s Corner Storage Facility,CA,Kern,65673,"Blackwell Test Facility, LLC",CISO,California Independent System Operator,LIB,2025,9,2,2,4.5,4.5,1,True
+66650,BC1,Bear Canyon,CA,Lake,65674,Bear Canyon Energy Storage,CISO,California Independent System Operator,LIB,2024,52,13,13,4.0,4.0,1,True
+66659,MAL,Acid BESS,CA,Fresno,65678,Malaga BESS LLC,CISO,California Independent System Operator,LIB,2025,97,97,97,1.0,1.0,1,True
+66660,HAN,Lead BESS 1,CA,Kings,65680,Hanford BESS LLC,CISO,California Independent System Operator,LIB,2025,497/5,497/5,497/5,1.0,1.0,1,True
+66661,HEN,Electrolyte BESS,CA,Kings,65681,Henrietta BESS LLC,CISO,California Independent System Operator,LIB,2025,497/5,497/5,497/5,1.0,1.0,1,True
+66662,BIA,Lead BESS 2,CA,Kings,65680,Hanford BESS LLC,CISO,California Independent System Operator,LIB,2025,32,32,32,1.0,1.0,1,True
+66666,TWES1,Tumbleweed Energy Storage,CA,Kern,65685,"Tumbleweed Energy Storage, LLC",CISO,California Independent System Operator,LIB,2024,200,50,50,4.0,4.0,1,True
+66666,TWES2,Tumbleweed Energy Storage,CA,Kern,65685,"Tumbleweed Energy Storage, LLC",CISO,California Independent System Operator,LIB,2024,300,75,75,4.0,4.0,1,True
+66669,WFF1,West Ford Flat,CA,Lake,65675,West Ford Flat Energy Storage,CISO,California Independent System Operator,LIB,2024,100,25,25,4.0,4.0,1,True
+66688,BASS1,"Bright Arrow Solar, LLC",TX,Hopkins,67192,RWE Clean Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,100,100,100,1.0,1.0,1,True
+66690,BEND,"Brazos Bend BESS, LLC",TX,Fort Bend,61060,Cypress Creek Renewables,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,100,100,100,1.0,1.0,1,True
+66694,ATRES,Atrisco Energy Storage,NM,Bernalillo,65700,Atrisco Energy Storage LLC,PNM,Public Service Company of New Mexico,LIB,2024,1200,300,300,4.0,4.0,1,True
+66699,LHC2,Lockhart Solar PV II,CA,San Bernardino,61950,Terra-Gen Operating Co-Solar,CISO,California Independent System Operator,LIB,2025,597/10,597/10,597/10,1.0,1.0,1,True
+66716,SB123,Saint Energy Storage II LLC,AZ,Pinal,65727,Saint Energy Storage II LLC,SRP,Salt River Project,LIB,2023,400,100,100,4.0,4.0,1,True
+66717,STOR,Eastover Solar,SC,Richland,65730,"Eastover Solar, LLC",CPLE,Duke Energy Progress East,OTH,2023,72,18,18,4.0,4.0,1,True
+66726,IEESS,Inland Empire Energy Storage,CA,San Bernardino,64778,"Strata Manager, LLC",CISO,California Independent System Operator,LIB,2024,200,60,60,3.3333333333333335,3.3333333333333335,1,True
+66727,GBBES,Georgia Ballard BESS,VT,Franklin,64778,"Strata Manager, LLC",ISNE,ISO New England Inc.,LIB,2023,10,3,3,3.3333333333333335,3.3333333333333335,1,True
+66728,SFBES,Springfield BESS,VT,Windsor,64778,"Strata Manager, LLC",ISNE,ISO New England Inc.,LIB,2023,10,3,3,3.3333333333333335,3.3333333333333335,1,True
+66757,BN1,Bottleneck Energy Storage,CA,Tulare,65754,VESI 12 LLC,CISO,California Independent System Operator,LIB,2024,320,80,80,4.0,4.0,1,True
+66758,JC1,Justin Court Energy Storage,NJ,Hunterdon,65755,VESI 23 LLC,PJM,"PJM Interconnection, LLC",LIB,2024,183/10,20,20,0.915,0.915,1,True
+66764,3954B,SCH - (2A) 156 Barhydt Rd Glenville,NY,Schenectady,64872,"Distributed Solar Development, LLC",NYIS,New York Independent System Operator,LIB,2021,10,5/2,5/2,4.0,4.0,1,True
+66765,3595B,SCH County - (2B) 4982 Rynex Corners Rd,NY,Schenectady,64872,"Distributed Solar Development, LLC",NYIS,New York Independent System Operator,LIB,2020,10,5/2,5/2,4.0,4.0,1,True
+66767,4725B,Source Power Company - Richland,NY,Oswego,64872,"Distributed Solar Development, LLC",NYIS,New York Independent System Operator,LIB,2021,19/2,5/2,5/2,3.8,3.8,1,True
+66772,ESTRB,Estrella Solar & Storage,CA,Los Angeles,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2023,112,28,28,4.0,4.0,1,True
+66773,RCWYB,Raceway Solar & Storage,CA,Los Angeles,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2024,320,80,80,4.0,4.0,1,True
+66779,PPABA,Papago Energy Storage,AZ,Maricopa,65751,RE Papago LLC,AZPS,Arizona Public Service Company,LIB,2025,1200,300,300,4.0,4.0,1,True
+66782,HAMIL,Hamilton BESS,TX,Val Verde,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66783,WEILT,Weil Tract BESS,TX,Nueces,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66784,PAULN,Pauline BESS,TX,Henderson,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66788,MNWLE,Mineral Wells East BESS,TX,Palo Pinto,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66789,LUFKS,Lufkin South BESS,TX,Angelina,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66790,JUDKS,Judkins BESS,TX,Ector,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66791,GRDNE,Garden City East BESS,TX,Glasscock,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66792,FALFU,Falfurrias BESS,TX,Brooks,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66794,DIBOL,Diboll BESS,TX,Angelina,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66795,CISCO,CISCO BESS,TX,Eastland,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+66799,4087B,Bishop Ranch - BR 1-Y,CA,Contra Costa,64872,"Distributed Solar Development, LLC",CISO,California Independent System Operator,LIB,2022,13/10,7/10,7/10,1.8571428571428572,1.8571428571428572,1,True
+66800,4976B,Bishop Ranch - BR 8-P,CA,Contra Costa,64872,"Distributed Solar Development, LLC",CISO,California Independent System Operator,LIB,2024,11/10,1/2,1/2,2.2,2.2,1,True
+66801,FNCBE,"Fence Post Solar Hybrid Project, LLC",TX,Navarro,65774,"Fence Post Solar Project, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,115,70,70,1.6428571428571428,1.6428571428571428,1,True
+66804,1,Borden County BESS,TX,Borden,65765,Borden County Battery Energy Storage System LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,300,150,150,2.0,2.0,1,True
+66807,CUYA1,SEPV Cuyama Hybrid,CA,Santa Barbara,65779,"SEPV Cuyama, LLC",CISO,California Independent System Operator,LIB,2023,12,3,3,4.0,4.0,1,True
+66814,SKYBA,Sky Ranch Solar,NM,Valencia,65781,Sky Ranch Solar and Storage,PNM,Public Service Company of New Mexico,LIB,2024,200,50,50,4.0,4.0,1,True
+66871,BESS,"GulfStar Power, LLC",TX,Wharton,65805,"GulfStar Power, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,467,300,300,1.5566666666666666,1.5566666666666666,1,True
+66872,BESS,"Estonian Solar Project, LLC",TX,Delta,65799,"Enel Green Power Estonian Solar Project, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,1583/10,100,100,1.583,1.583,1,True
+66881,BAT2,Pike County Energy Storage,IN,Pike,67575,AES Pike County Energy Storage,MISO,"Midcontinent Independent Transmission System Operator, Inc..",OTH,2025,877,200,200,4.385,4.385,1,True
+66885,SPKBS,Baldy Mesa 2_Silver Peak Hybrid,CA,San Bernardino,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2024,100,25,25,4.0,4.0,1,True
+66890,AZALB,"SF Azalea, LLC",CA,Kern,63137,Idemitsu Renewables,CISO,California Independent System Operator,LIB,2025,152,38,38,4.0,4.0,1,True
+66905,BESS,Ables Springs Solar & Storage,TX,Kaufman,65819,"Ables Springs Solar, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,1577/10,100,100,1.577,1.577,1,True
+66925,MCBA,SR McNeal,AZ,Cochise,65303,"SR McNeal, LLC",TEPC,Tucson Electric Power Company,LIB,2023,20,20,20,1.0,1.0,1,True
+66926,SMTNM,SMT Mercedes LLC,TX,Hidalgo,65838,SMT Mercedes LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66927,SMTMB,SMT Mission LLC,TX,Hidalgo,65839,SMT Mission LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66928,SMTSR,SMT Santa Rosa LLC,TX,Cameron,65844,SMT Santa Rosa LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66929,SMTAL,SMT Alamo LLC,TX,Hidalgo,65843,SMT Alamo LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66930,SMTBC,SMT Bay City LLC,TX,Matagorda,65842,SMT Bay City LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,8,10,1.0,1.25,5/4,False
+66931,SMTEL,SMT Elsa LLC,TX,Hidalgo,65841,SMT Elsa LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,6,10,1.0,1.6666666666666667,5/3,False
+66932,SMTLF,SMT Los Fresnos LLC,TX,Cameron,65840,SMT Los Fresnos LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66933,SMTH2,SMT Harlingen II LLC,TX,Cameron,65847,SMT Harlingen II LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66934,SMTR1,SMT Rio Grande I LLC,TX,Starr,65845,SMT Rio Grande I LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,17/2,10,1.0,1.1764705882352942,20/17,False
+66935,SMTR2,SMT Rio Grande II LLC,TX,Starr,65846,SMT Rio Grande II LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,10,10,10,1.0,1.0,1,True
+66946,LHESS,"Lockhart ESS, LLC",CA,San Bernardino,61950,Terra-Gen Operating Co-Solar,CISO,California Independent System Operator,LIB,2024,180,45,45,4.0,4.0,1,True
+66949,1,Sagebrush Solar 2 ESS 40,CA,Kern,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2024,160,40,40,4.0,4.0,1,True
+66950,1,Sagebrush Solar 2 ESS 59,CA,Kern,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2024,236,59,59,4.0,4.0,1,True
+66951,GEN04,Scarlet II Hybrid,CA,Fresno,65859,EDPR Scarlet II LLC,CISO,California Independent System Operator,LIB,2024,600,150,150,4.0,4.0,1,True
+66966,ABRSD,Acton-Boxborough Schools BESS,MA,Middlesex,67085,"MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)",ISNE,ISO New England Inc.,LIB,2021,43/10,21/10,21/10,2.0476190476190474,2.0476190476190474,1,True
+67019,CHSTG,"Copperhead Solar, LLC",TX,McLennan,62759,Geronimo Power,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,100,100,100,1.0,1.0,1,True
+67036,BAT1,Davistown-Mercer,NC,Edgecombe,13683,North Carolina El Member Corp,PJM,"PJM Interconnection, LLC",LIB,2024,5,5/2,5/2,2.0,2.0,1,True
+67037,BAT1,Medoc,NC,Halifax,13683,North Carolina El Member Corp,PJM,"PJM Interconnection, LLC",LIB,2024,5,5/2,5/2,2.0,2.0,1,True
+67039,NOBAT,"Northern Orchard Solar PV, LLC",CA,Kern,67192,RWE Clean Energy,CISO,California Independent System Operator,LIB,2025,368,92,92,4.0,4.0,1,True
+67040,BAT1,Archie Horne,NC,Onslow,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,20,10,10,2.0,2.0,1,True
+67041,BAT1,McLauchin,NC,Hoke,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,30,15,15,2.0,2.0,1,True
+67042,BAT1,Butler,NC,Cumberland,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,20,10,10,2.0,2.0,1,True
+67043,BAT1,Double Creek,NC,Stokes,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+67044,BAT1,Fairfield Harbor,NC,Craven,13683,North Carolina El Member Corp,CPLE,Duke Energy Progress East,LIB,2024,10,5,5,2.0,2.0,1,True
+67083,LBBES,"Longbow BESS, LLC",TX,Brazoria,65984,"Longbow BESS, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,2037/5,174,174,2.3413793103448275,2.3413793103448275,1,True
+67091,YP2AB,Yellow Pine II,NV,Clark,65968,"Yellow Pine Solar II, LLC",NEVP,Nevada Power Company,LIB,2024,212,53,53,4.0,4.0,1,True
+67091,YP2BB,Yellow Pine II,NV,Clark,65968,"Yellow Pine Solar II, LLC",NEVP,Nevada Power Company,LIB,2024,128,64/5,64/5,10.0,10.0,1,True
+67092,PSLBA,Paulsell,CA,Stanislaus,65965,"Crow Creek Solar, LLC",CISO,California Independent System Operator,LIB,2024,60,15,15,4.0,4.0,1,True
+67093,GEN 1,Mojave 16/17/18 BESS,CA,Kern,65552,Terra-Gen Operating Co-BESS 2,CISO,California Independent System Operator,LIB,2020,77,77,77,1.0,1.0,1,True
+67119,686B,Ring Road,MA,Plymouth,60025,Greenbacker Renewable Energy Corporation,ISNE,ISO New England Inc.,LIB,2025,27/2,2,2,6.75,6.75,1,True
+67122,1,BRIGHT Battery,NE,Cass,14127,Omaha Public Power District,SWPP,Southwest Power Pool,LIB,2023,12/5,1,1,2.4,2.4,1,True
+67162,90910,Groton BESS 2,MA,Middlesex,66033,Groton BESS 2 LLC,ISNE,ISO New England Inc.,LIB,2024,89/10,2,2,4.45,4.45,1,True
+67170,ASBA,Amazon SAN3 Solar Project,CA,San Diego,66050,Solar Star Prime 4 LLC,CISO,California Independent System Operator,LIB,2024,89/10,12/5,12/5,3.7083333333333335,3.7083333333333335,1,True
+67175,RODE1,Rodeo Ranch Energy Storage,TX,Reeves,66057,"Rodeo Ranch Energy Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,600,300,300,2.0,2.0,1,True
+67178,MEBA,Mohave Energy - Hybrid,AZ,Mohave,66056,Mohave Energy,WALC,Western Area Power Administration - Desert Southwest Region,LIB,2023,60,15,15,4.0,4.0,1,True
+67183,FRBS,Franklin Battery Storage,ID,Twin Falls,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,240,15,60,4.0,16.0,4,False
+67185,90911,Groton BESS 1,MA,Middlesex,66067,Groton BESS 1 LLC,ISNE,ISO New England Inc.,LIB,2024,89/10,2,2,4.45,4.45,1,True
+67186,90913,Holden BESS 1,MA,Worcester,66068,Holden BESS 1 LLC,ISNE,ISO New England Inc.,LIB,2024,112/5,5,5,4.48,4.48,1,True
+67187,90912,Paxton BESS 1,MA,Worcester,66069,Paxton BESS 1 LLC,ISNE,ISO New England Inc.,LIB,2024,89/10,3,3,2.966666666666667,2.966666666666667,1,True
+67236,ANEM1,Anemoi Energy Storage,TX,Hidalgo,66110,"Anemoi Energy Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,400,200,200,2.0,2.0,1,True
+67237,EBON1,Ebony Energy Storage,TX,Comal,66111,"Ebony Energy Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,400,200,200,2.0,2.0,1,True
+67241,401SB,401 South,MA,Berkshire,65043,Madison Energy Investments LLC,SOCO,"Southern Company Services, Inc. - Trans",LIB,2023,2,1/2,1/2,4.0,4.0,1,True
+67242,5BES1,5 Berry,MA,Norfolk,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2023,15/2,1,1,7.5,7.5,1,True
+67275,4072B,White Plains_RFP-Gedney Way Landfill,NY,Westchester,64872,"Distributed Solar Development, LLC",NYIS,New York Independent System Operator,LIB,2022,51/10,13/10,13/10,3.923076923076923,3.923076923076923,1,True
+67276,703B,Upland,MA,Plymouth,60025,Greenbacker Renewable Energy Corporation,ISNE,ISO New England Inc.,LIB,2025,27/5,23/10,23/10,2.347826086956522,2.347826086956522,1,True
+67277,4657B,Bishop Ranch - BR 15-DD,CA,Contra Costa,66143,"Alcosta Boulevard BR 15-DD Solar Project 2020, LLC",CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+67278,4146B,Bishop Ranch - BR 2600,CA,Contra Costa,66144,"Camino Ramon BR 2600 Solar Project 2020, LLC",CISO,California Independent System Operator,LIB,2025,21/10,11/10,11/10,1.9090909090909092,1.9090909090909092,1,True
+67281,5653B,FFP - NY Urbanski,NY,Orange,66147,"FFP NY Goshen Project1, LLC",NYIS,New York Independent System Operator,LIB,2024,21/2,4,4,2.625,2.625,1,True
+67282,5654B,FFP - NY Varano,NY,Orange,66148,"FFP NY Goshen Project2, LLC",NYIS,New York Independent System Operator,LIB,2024,21/2,5,5,2.1,2.1,1,True
+67284,GBA,Ganado Solar,TX,Jackson,59380,"Enel Green Power NA, Inc.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,115,70,70,1.6428571428571428,1.6428571428571428,1,True
+67285,GEN02,Sun Streams 3,AZ,Maricopa,66151,"Sun Streams PVS, LLC",AZPS,Arizona Public Service Company,LIB,2024,860,215,215,4.0,4.0,1,True
+67288,BESSA,Foster Clean Power A,CA,Humboldt,66125,"Foster Clean Power A, LLC",CISO,California Independent System Operator,LIB,2025,26/5,13/10,13/10,4.0,4.0,1,True
+67291,GEN02,Sun Streams 4,AZ,Maricopa,66152,"Sun Streams Expansion, LLC",AZPS,Arizona Public Service Company,LIB,2025,1200,300,300,4.0,4.0,1,True
+67296,3658B,CVEC Round 4 Brewster Captn Golf Course,MA,Barnstable,66160,"Freemans Way Solar Project 2019, LLC",ISNE,ISO New England Inc.,LIB,2022,9/10,2/5,2/5,2.25,2.25,1,True
+67299,10101,Pome BESS,CA,San Diego,61944,MN8 Energy LLC,CISO,California Independent System Operator,LIB,2025,400,100,100,4.0,4.0,1,True
+67300,RATBA,Rattlesnake Ridge Battery Storage,CO,Weld,67284,Rattlesnake Ridge Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,47,59/5,59/5,3.983050847457627,3.983050847457627,1,True
+67301,PKWBA,Parkway Battery Storage,CO,Broomfield,67282,Parkway Energy Storage LLC,PSCO,Public Service Company of Colorado,LIB,2024,313/10,39/5,39/5,4.012820512820513,4.012820512820513,1,True
+67302,FREBA,Frederick Battery Storage,CO,Weld,67279,Frederick Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,313/10,39/5,39/5,4.012820512820513,4.012820512820513,1,True
+67303,MEABA,Mead Battery Storage,CO,Weld,67281,Mead Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,313/10,39/5,39/5,4.012820512820513,4.012820512820513,1,True
+67304,DAVBA,Davis Battery Storage,CO,Weld,67278,Davis UP Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,47,59/5,59/5,3.983050847457627,3.983050847457627,1,True
+67305,BROBA,Bromley Battery Storage,CO,Adams,67277,Bromley Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,47,59/5,59/5,3.983050847457627,3.983050847457627,1,True
+67306,KEEBA,Keenesburg Battery Storage,CO,Weld,67280,Keenesburg Energy Storage LLC,WACM,Western Area Power Administration - Rocky Mountain Region,LIB,2024,47,59/5,59/5,3.983050847457627,3.983050847457627,1,True
+67307,PLVBA,Platte Valley Battery Storage,CO,Weld,67283,Platte Valley Energy Storage LLC,PSCO,Public Service Company of Colorado,LIB,2024,313/10,39/5,39/5,4.012820512820513,4.012820512820513,1,True
+67321,BESS1,Yuma Solar + Storage,AZ,Yuma,49893,Invenergy Services LLC,AZPS,Arizona Public Service Company,LIB,2025,268,67,67,4.0,4.0,1,True
+67322,MCESS,Mamm Creek,CO,Garfield,64904,AES Clean Energy,PSCO,Public Service Company of Colorado,LIB,2025,20,10,10,2.0,2.0,1,True
+67323,HMESS,High Mesa CO,CO,Garfield,64904,AES Clean Energy,PSCO,Public Service Company of Colorado,LIB,2025,20,10,10,2.0,2.0,1,True
+67328,PLUTO,Pluto Energy Storage,AZ,Maricopa,66169,"Pluto Energy Storage, LLC",AZPS,Arizona Public Service Company,LIB,2025,300,75,75,4.0,4.0,1,True
+67454,SW1,Scatter Wash 1,AZ,Maricopa,67092,"Scatter Wash Energy Storage, LLC",AZPS,Arizona Public Service Company,LIB,2025,680,170,170,4.0,4.0,1,True
+67455,SW2,Scatter Wash 2,AZ,Maricopa,67092,"Scatter Wash Energy Storage, LLC",AZPS,Arizona Public Service Company,LIB,2025,340,85,85,4.0,4.0,1,True
+67457,SHBE1,665 Scenic Highway,MA,Barnstable,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2022,31,1,1,31.0,31.0,1,True
+67464,CM1BS,1 Commercial,MA,Norfolk,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2023,2,1,1,2.0,2.0,1,True
+67474,BESS1,Harquahala 2,AZ,Maricopa,66217,Copia Power,AZPS,Arizona Public Service Company,LIB,2025,1200,371/10,75/2,32.0,32.34501347708895,375/371,False
+67489,CAVBS,Cavalry Solar Hybrid,IN,White,66219,Cavalry Energy Center LLC,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2024,180,45,113/10,15.929203539823009,4.0,113/450,False
+67493,PAVLV,Pavlov,TX,Matagorda,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+67494,MLNDB,Mainland,TX,Galveston,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+67495,RUSSK,Russek,TX,Reagan,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,99/10,99/10,99/10,1.0,1.0,1,True
+67496,SDLKB,Sandlake,TX,Reeves,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+67498,MCFRC,McFarland C,AZ,Yuma,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2025,740,185,185,4.0,4.0,1,True
+67503,GEN02,Serrano,AZ,Pima,66226,"Serrano Solar, LLC",AZPS,Arizona Public Service Company,LIB,2025,855,100,1069/5,3.999064546304958,8.55,1069/500,False
+67528,MLRBS,Milagro Solar I,NM,Dona Ana,66250,"Milagro Solar I, LLC",EPE,El Paso Electric Company,LIB,2025,300,15,15,20.0,20.0,1,True
+67545,MARST,Marshall Solar Plus LLC,MN,Lyon,20421,Western Minnesota Mun Pwr Agny,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2024,153/5,5,5,6.12,6.12,1,True
+67549,1,Kuna BESS,ID,Ada,66265,"Kuna BESS, LLC",IPCO,Idaho Power Company,LIB,2025,600,150,150,4.0,4.0,1,True
+67573,HPVY,Happy Valley Battery Storage,ID,Canyon,9191,Idaho Power Co,IPCO,Idaho Power Company,FLB,2025,328,15,82,4.0,21.866666666666667,82/15,False
+67577,MONBA,Monument Valley,MA,Berkshire,66256,LSE Lepus LLC,ISNE,ISO New England Inc.,LIB,2022,11/5,1,1,2.2,2.2,1,True
+67578,SWABA,Sandwich,MA,Barnstable,66257,LSE Ophiuchus LLC,ISNE,ISO New England Inc.,LIB,2023,23/5,2,2,2.3,2.3,1,True
+67579,ALMT2,AES ES Alamitos 2 LLC,CA,Los Angeles,64904,AES Clean Energy,CISO,California Independent System Operator,LIB,2024,328,82,82,4.0,4.0,1,True
+67598,DWES,Desert Willow Energy Storage,TX,Ellis,66292,Desert Willow Energy Storage,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,300,150,150,2.0,2.0,1,True
+67680,KOLA,Kola Energy Center,CA,San Joaquin,66317,"Kola Energy Storage, LLC",CISO,California Independent System Operator,LIB,2025,1100,275,275,4.0,4.0,1,True
+67680,KOLA2,Kola Energy Center,CA,San Joaquin,66317,"Kola Energy Storage, LLC",CISO,California Independent System Operator,LIB,2025,700,150,150,4.666666666666667,4.666666666666667,1,True
+67695,823,Holtville,CA,Imperial,60025,Greenbacker Renewable Energy Corporation,CISO,California Independent System Operator,LIB,2024,127,30,30,4.233333333333333,4.233333333333333,1,True
+67698,CCRK1,Coffee Creek BESS,OR,Washington,15248,Portland General Electric Co,PGE,Portland General Electric Company,LIB,2024,34,17,17,2.0,2.0,1,True
+67710,TAGB1,TAG,NM,Sandoval,66337,Exus New Mexico,PNM,Public Service Company of New Mexico,OTH,2025,1157/5,289/5,289/5,4.003460207612457,4.003460207612457,1,True
+67711,SESD1,Seaside BESS,OR,Multnomah,15248,Portland General Electric Co,PGE,Portland General Electric Company,LIB,2025,800,200,200,4.0,4.0,1,True
+67712,CSTB1,Constable BESS,OR,Washington,15248,Portland General Electric Co,PGE,Portland General Electric Company,LIB,2024,300,75,75,4.0,4.0,1,True
+67721,ALPTR,Al Pastor Battery Storage Plant,TX,Dawson,66338,Al Pastor BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,145,1003/10,1003/10,1.4456630109670987,1.4456630109670987,1,True
+67734,SSSB,Silver State South Storage,NV,Clark,66348,"Silver State South Storage, LLC",CISO,California Independent System Operator,LIB,2025,800,200,200,4.0,4.0,1,True
+67736,SP1,Silver Peak,NV,Clark,66346,"Silver Peak Solar, LLC",CISO,California Independent System Operator,LIB,2025,240,60,60,4.0,4.0,1,True
+67736,SP2,Silver Peak,NV,Clark,66346,"Silver Peak Solar, LLC",CISO,California Independent System Operator,LIB,2025,436,109,109,4.0,4.0,1,True
+67736,SP3,Silver Peak,NV,Clark,66346,"Silver Peak Solar, LLC",CISO,California Independent System Operator,LIB,2025,440,110,110,4.0,4.0,1,True
+67737,SMTIR,SMT Ironman Battery Storage Plant,TX,Brazoria,66352,SMT Ironman BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,2204/5,304,304,1.45,1.45,1,True
+67738,CITDL,Citadel Battery Storage Plant,TX,Harris,66351,Citadel BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,298,204,204,1.4607843137254901,1.4607843137254901,1,True
+67739,WIDWH,Wigeon Whistle Battery Storage Plant,TX,Collin,66350,Wigeon Whistle BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,174,120,120,1.45,1.45,1,True
+67740,AES,Anole Energy Storage,TX,Dallas,66354,"Anole Energy Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,480,240,240,2.0,2.0,1,True
+67743,4057B,Bishop Ranch BR 1-X,CA,Contra Costa,66355,Bollinger Canyon Road BR 1-X Solar Project 2020,CISO,California Independent System Operator,LIB,2022,11/10,1/2,1/2,2.2,2.2,1,True
+67745,4075B,White Plains RFP Shapham Place,NY,Westchester,66357,Shapham Place Solar Project 2020 LLC,NYIS,New York Independent System Operator,LIB,2022,2,1/2,1/2,4.0,4.0,1,True
+67752,FTDUN,Fort Duncan BESS,TX,Maverick,66359,"Fort Duncan BESS,  LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,2051/10,100,100,2.051,2.051,1,True
+67758,SLOES,Slocum Energy Storage,MI,Wayne,5109,DTE Electric Company,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2025,56,14,14,4.0,4.0,1,True
+67762,STMPB,Stampede Solar Hybrid,TX,Hopkins,66361,Stampede Solar Project LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,115,70,70,1.6428571428571428,1.6428571428571428,1,True
+67764,RBESS,Rosamond South 1,CA,Kern,66365,"Golden Fields Solar IV, LLC",CISO,California Independent System Operator,LIB,2025,472,117,117,4.034188034188034,4.034188034188034,1,True
+67828,MES1,Mordor ES1,CA,Inyo,66405,Mordor ES1 LLC,CISO,California Independent System Operator,LIB,2025,100,25,25,4.0,4.0,1,True
+67829,MES2,Mordor ES2,CA,Inyo,66406,Mordor ES2 LLC,CISO,California Independent System Operator,LIB,2025,80,20,20,4.0,4.0,1,True
+67843,FARM,Farmersville West,TX,Collin,66416,SBESS TX7 LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,247/10,99/10,99/10,2.494949494949495,2.494949494949495,1,True
+67845,JUTX5,Junction BESS,TX,Kimble,66418,SBESS TX5 LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,247/10,99/10,99/10,2.494949494949495,2.494949494949495,1,True
+67850,ALBS1,Arrowleaf Solar and Storage,CA,Imperial,66422,ORNI 30 LLC,IID,Imperial Irrigation District,LIB,2025,140,35,35,4.0,4.0,1,True
+67851,MONT1,Montague Energy Storage,NJ,Sussex,66423,VESI 34 LLC,PJM,"PJM Interconnection, LLC",LIB,2024,20,20,20,1.0,1.0,1,True
+67855,WEST2,Westwing,AZ,Maricopa,64904,AES Clean Energy,AZPS,Arizona Public Service Company,LIB,2025,2394/5,118,118,4.057627118644068,4.057627118644068,1,True
+67855,WESTW,Westwing,AZ,Maricopa,64904,AES Clean Energy,AZPS,Arizona Public Service Company,LIB,2024,1648/5,82,82,4.019512195121951,4.019512195121951,1,True
+67859,BESSB,Foster Clean Power B,CA,Humboldt,67319,Foster Clean Power B LLC,CISO,California Independent System Operator,LIB,2025,27/5,6/5,6/5,4.5,4.5,1,True
+67860,GFTX,GFTX BESS,TX,Travis,66433,Giga Texas Energy LLC,ERCO,"Electric Reliability Council of Texas, Inc.",OTH,2024,250,125,125,2.0,2.0,1,True
+67861,CNLY,Connolly BESS,TX,Wise,66432,"BT Connolly Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",OTH,2024,250,125,125,2.0,2.0,1,True
+67869,BTD,Sundial (Troutdale) BESS,OR,Multnomah,66444,"Troutdale Grid, LLC",PGE,Portland General Electric Company,LIB,2024,800,200,200,4.0,4.0,1,True
+67880,ND009,"Arthur Kill Energy, LLC",NY,Richmond,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,LIB,2025,217/10,23/10,5,4.34,9.434782608695652,50/23,False
+67882,ND007,"Empire Clean Energy, LLC",NY,Richmond,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,LIB,2025,217/10,27/10,5,4.34,8.037037037037036,50/27,False
+67882,ND008,"Empire Clean Energy, LLC",NY,Richmond,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,LIB,2025,217/10,27/10,5,4.34,8.037037037037036,50/27,False
+67883,ND003,"Gabby Giffords Clean Energy, LLC",NY,Richmond,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,LIB,2024,217/10,27/10,5,4.34,8.037037037037036,50/27,False
+67883,ND004,"Gabby Giffords Clean Energy, LLC",NY,Richmond,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,LIB,2024,62/5,8/5,3,4.133333333333334,7.75,15/8,False
+67886,ND001,Gunther,NY,Bronx,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,NIB,2023,31/5,3/2,3/2,4.133333333333334,4.133333333333334,1,True
+67886,ND002,Gunther,NY,Bronx,66445,"NineDot Holdings, LLC",NYIS,New York Independent System Operator,NIB,2023,31/5,3/2,3/2,4.133333333333334,4.133333333333334,1,True
+67893,DB2BS,Dunns Bridge II Solar,IN,Starke,66462,Dunns Bridge II Solar and Storage Generation LLC,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2025,225,563/10,563/10,3.996447602131439,3.996447602131439,1,True
+67898,ESPHB,Escape Solar Plant,NV,Lincoln,66467,Escape Solar LLC,NEVP,Nevada Power Company,LIB,2025,400,100,100,4.0,4.0,1,True
+67899,GEN5,PNY BESS LLC,PA,Philadelphia,58871,Citizens Enterprises Corporation,PJM,"PJM Interconnection, LLC",LIB,2021,31/5,31/5,31/5,1.0,1.0,1,True
+67905,RDR1,Roadrunner Reserve Phase 1,AZ,Pima,24211,Tucson Electric Power Co,TEPC,Tucson Electric Power Company,LIB,2025,800,200,200,4.0,4.0,1,True
+67931,DAG1,Daggett 1,CA,San Bernardino,66480,Daggett Solar Power 1 LLC,CISO,California Independent System Operator,LIB,2025,454,227/2,227/2,4.0,4.0,1,True
+67948,MP1,Hampton Substation Energy Storage,IA,Franklin,4363,Corn Belt Power Coop,SWPP,Southwest Power Pool,LIB,2022,91/10,7/5,7/5,6.5,6.5,1,True
+67963,TYNNB,Tynan,TX,Bee,65076,"HEN Infrastructure, L.L.C.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,99/10,99/10,99/10,1.0,1.0,1,True
+67968,BES,Burksol Energy Storage,TX,Dickens,66526,"Burksol, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,200,100,100,2.0,2.0,1,True
+67973,SP01,Sierra Pinta BESS,AZ,Yuma,50123,"Leeward Asset Management, LLC",AZPS,Arizona Public Service Company,LIB,2025,113,113,113,1.0,1.0,1,True
+68012,CAB11,Caballero,CA,San Luis Obispo,66549,Caballero CA Storage LLC,CISO,California Independent System Operator,LIB,2025,1994/5,997/10,997/10,4.0,4.0,1,True
+68023,SBBS1,BCE Seal Beach,CA,Orange,66555,BCE Seal Beach,CISO,California Independent System Operator,LIB,2025,64,167/10,167/10,3.8323353293413174,3.8323353293413174,1,True
+68058,PCEBS,Prairie Center Energy LLC,CO,Adams,66569,Whetstone Power Operations LLC,WACM,Western Area Power Administration - Rocky Mountain Region,OTH,2024,235,177/5,177/5,6.638418079096045,6.638418079096045,1,True
+68064,LBA,CA- US Foods- Livermore,CA,Alameda,66574,EDPRNA DG CA Livermore LLC,CISO,California Independent System Operator,LIB,2024,21/10,3/5,3/5,3.5,3.5,1,True
+68069,16502,Old Frontier Solar III,MA,Franklin,66580,"Old Frontier Solar III PV, LLC",ISNE,ISO New England Inc.,LIB,2022,11/5,2,2,1.1,1.1,1,True
+68146,ANGBA,Angelo Storage,TX,Tom Green,65801,"Angelo Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,1247/5,100,100,2.494,2.494,1,True
+68147,2,Coffeen Solar BESS,IL,Montgomery,5504,Vistra Corp,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2024,8,2,2,4.0,4.0,1,True
+68148,2,Baldwin Solar BESS,IL,Randolph,5504,Vistra Corp,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2024,8,2,2,4.0,4.0,1,True
+68189,GKDBS,Great Kiskadee Storage,TX,Hidalgo,66623,"Great Kiskadee Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,1247/5,100,100,2.494,2.494,1,True
+68266,BA1,North Juvenile Detention Center Solar,CA,Tulare,60520,SoCore Energy LLC,CISO,California Independent System Operator,LIB,2019,1/2,3/10,3/10,1.6666666666666667,1.6666666666666667,1,True
+68322,ALT7A,Atlas VII,AZ,La Paz,66717,Atlas VII LLC,CISO,California Independent System Operator,LIB,2025,720,180,180,4.0,4.0,1,True
+68322,ALT7B,Atlas VII,AZ,La Paz,66717,Atlas VII LLC,CISO,California Independent System Operator,LIB,2025,480,120,120,4.0,4.0,1,True
+68324,ALT9,Atlas IX,AZ,La Paz,66719,Atlas IX LLC,CISO,California Independent System Operator,LIB,2025,600,150,150,4.0,4.0,1,True
+68335,FAIRH,Fairhaven,MD,Anne Arundel,1167,Baltimore Gas & Electric Co,PJM,"PJM Interconnection, LLC",LIB,2024,71/10,23/10,2/5,17.75,3.0869565217391304,4/23,False
+68346,ESSBR,Brownsville Energy Storage System,NY,Kings,4226,Consolidated Edison Co-NY Inc,NYIS,New York Independent System Operator,LIB,2025,116/5,28/5,28/5,4.142857142857143,4.142857142857143,1,True
+68423,SGES2,St Gall Energy Storage II,TX,Pecos,66813,St Gall Energy Storage II LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,200,100,100,2.0,2.0,1,True
+68424,TIBB1,Tibbits Energy Storage,MI,Branch,66814,Tibbits Energy Storage LLC,MISO,"Midcontinent Independent Transmission System Operator, Inc..",LIB,2025,400,100,100,4.0,4.0,1,True
+68460,7137,Roadrunner Crossing Energy Storage,TX,Eastland,66821,Roadrunner Crossing Energy Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,150,150,796/5,0.9422110552763819,1.0,398/375,False
+68475,RIV1,Kearsarge Riverpark I LLC,MA,Middlesex,66843,Kearsarge Riverpark I LLC,ISNE,ISO New England Inc.,LIB,2025,56/5,5,5,2.24,2.24,1,True
+68476,RIV2,Kearsarge Riverpark II LLC,MA,Middlesex,66843,Kearsarge Riverpark I LLC,ISNE,ISO New England Inc.,LIB,2025,56/5,5,5,2.24,2.24,1,True
+68493,BAT1,Central Heating Plant,MA,Hampshire,66866,University of Massachusetts Amherst,ISNE,ISO New England Inc.,LIB,2019,13/10,13/10,13/10,1.0,1.0,1,True
+68493,BAT2,Central Heating Plant,MA,Hampshire,66866,University of Massachusetts Amherst,ISNE,ISO New England Inc.,LIB,2022,2,2,2,1.0,1.0,1,True
+68496,LOWR1,Lower Rio Energy Storage,TX,Hidalgo,66850,VESI 38 LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,120,60,60,2.0,2.0,1,True
+68513,CWHBA,"Cartwheel 1 - Storage, LLC",TX,Hopkins,67192,RWE Clean Energy,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,300,150,150,2.0,2.0,1,True
+68522,4975B,Bishop Ranch - BR 8-O,CA,Contra Costa,66893,Executive Parkway BR8-O Solar Project 2020 LLC,CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+68523,4977B,Bishop Ranch - BR 8-Q,CA,Contra Costa,66894,Executive Parkway BR8-Q Solar Project 2020 LLC,CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+68524,4654B,Bishop Ranch - BR 15-AA,CA,Contra Costa,66895,Alcosta Boulevard BR 15-AA Solar Project 2020 LLC,CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+68525,4656B,Bishop Ranch - BR 15-CC,CA,Contra Costa,66896,"Alcosta Boulevard BR 15-CC Solar Project 2020, LLC",CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+68529,FS01,Flatland Storage,AZ,Pinal,66908,Flatland Storage LLC,SRP,Salt River Project,LIB,2025,800,200,200,4.0,4.0,1,True
+68547,TIP1B,Tipton 1 - (CA),CA,Tulare,65164,CleanCapital Holdings,CISO,California Independent System Operator,LIB,2024,39/10,1,1,3.9,3.9,1,True
+68548,TIP2B,Tipton 2 - (CA),CA,Tulare,65164,CleanCapital Holdings,CISO,California Independent System Operator,LIB,2024,29/10,7/10,7/10,4.142857142857143,4.142857142857143,1,True
+68575,UPSB1,Visalia Solar,CA,Tulare,66953,United Parcel Service,CISO,California Independent System Operator,LIB,2024,43/10,11/10,11/10,3.909090909090909,3.909090909090909,1,True
+68576,BRKES,Breckinridge Energy Storage,OK,Garfield,66949,Breckinridge Energy Storage LLC,SWPP,Southwest Power Pool,LIB,2025,260,65,65,4.0,4.0,1,True
+68577,BESS1,Woodward Energy Storage,OK,Woodward,66951,"Woodward Energy Storage, LLC",SWPP,Southwest Power Pool,LIB,2025,160,40,40,4.0,4.0,1,True
+68596,DES1,Dominguez Energy Storage,UT,Salt Lake,66963,"Dominguez Grid, LLC",PACE,PacifiCorp - East,LIB,2025,800,200,200,4.0,4.0,1,True
+68605,3146B,Mauna Loa Macadamia Nut,HI,Hawaii,66970,Macadamia Nut Road Solar Project 2019,HECO,Hawaiian Electric Co Inc,LIB,2021,13/10,1/2,1/2,2.6,2.6,1,True
+68611,IBSS,International Battery Substation (IBSS),AK,Anchorage,3522,Chugach Electric Assn Inc,CEA,Chugach Electric Assn Inc,LIB,2024,80,40,40,2.0,2.0,1,True
+68613,GUAJ1,Guajillo Energy Storage,TX,Webb,66994,"Guajillo Energy Storage, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,2287/10,65,65,3.5184615384615383,3.5184615384615383,1,True
+68616,R66,Route 66 Energy Storage,NM,Cibola,66989,Route 66 Energy Storage,PNM,Public Service Company of New Mexico,LIB,2025,198,99/2,99/2,4.0,4.0,1,True
+68617,SRII,Sky Ranch BESS II,NM,Valencia,66988,Sky Ranch Bess II,PNM,Public Service Company of New Mexico,LIB,2025,400,100,100,4.0,4.0,1,True
+68679,BA1,Partridge Solar,MA,Berkshire,60520,SoCore Energy LLC,ISNE,ISO New England Inc.,LIB,2022,3,3,3,1.0,1.0,1,True
+68680,BA1,Saddleback Solar,MA,Berkshire,60520,SoCore Energy LLC,ISNE,ISO New England Inc.,LIB,2022,5/2,5/2,5/2,1.0,1.0,1,True
+68683,HO241,Crockett BESS,TX,Harris,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,124/5,10,10,2.48,2.48,1,True
+68684,DL805,Century BESS,TX,Tarrant,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,124/5,10,10,2.48,2.48,1,True
+68685,DL745,Liggett Switch,TX,Tarrant,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,62/5,10,10,1.24,1.24,1,True
+68686,MCC01,Citrus City BESS,TX,Hidalgo,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,247/10,4,99/10,2.494949494949495,6.175,99/40,False
+68687,RGC01,Rio Grande City BESS 2,TX,Starr,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,247/10,2,99/10,2.494949494949495,12.35,99/20,False
+68742,BA1,Skyline Solar,MA,Berkshire,60520,SoCore Energy LLC,ISNE,ISO New England Inc.,LIB,2022,3,3,3,1.0,1.0,1,True
+68743,BA1,Adams Grove Solar,MA,Berkshire,60520,SoCore Energy LLC,ISNE,ISO New England Inc.,LIB,2022,33/10,33/10,33/10,1.0,1.0,1,True
+68773,52B,Apollo,MA,Bristol,67061,Sunrise on Wing Ln. LLC,ISNE,ISO New England Inc.,LIB,2021,14/5,13/10,13/10,2.1538461538461537,2.1538461538461537,1,True
+68801,NUCOR,Kingman Energy Storage,AZ,Mohave,67071,Kingman Energy Storage LLC,WALC,Western Area Power Administration - Desert Southwest Region,LIB,2025,200,50,50,4.0,4.0,1,True
+68802,MINS2,Minco II Energy Storage,OK,Grady,67074,Minco II Energy Storage LLC,SWPP,Southwest Power Pool,LIB,2025,65,65,65,1.0,1.0,1,True
+68809,HL001,Hidden Lakes Reliability Project,TX,Galveston,67079,Evelyn Energy Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,440,220,220,2.0,2.0,1,True
+68816,GBHBM,Google Bayhill Solar PV and Microgrid,CA,San Mateo,64846,"Google, Inc.",CISO,California Independent System Operator,LIB,2024,53/10,5/2,11/5,2.409090909090909,2.12,22/25,False
+68842,CHILB,Chillingham Storage,TX,Bell,67086,Chillingham Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,150,150,150,1.0,1.0,1,True
+68868,SBBS1,Shallow Basket,NM,Rio Arriba,67115,"Shallow Basket Energy, LLC",PNM,Public Service Company of New Mexico,LIB,2025,200,50,50,4.0,4.0,1,True
+68874,IES,Inertia Energy Storage,TX,Haskell,67128,Inertia Energy Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,45,13,13,3.4615384615384617,3.4615384615384617,1,True
+68875,90914,Wakefield MA BESS 1,MA,Middlesex,67129,Wakefield MA BESS 1 LLC,ISNE,ISO New England Inc.,LIB,2025,112/5,5,5,4.48,4.48,1,True
+68878,LONGH,Longhorn Storage,TX,Eastland,67132,Longhorn Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,165,150,150,1.1,1.1,1,True
+68879,BCNV1,Bocanova Energy Storage,TX,Brazoria,67130,Bocanova Power LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,300,150,150,2.0,2.0,1,True
+68891,VISB,Visalia - (CA),CA,Tulare,65164,CleanCapital Holdings,CISO,California Independent System Operator,LIB,2025,39/10,1,1,3.9,3.9,1,True
+68895,LIBR,Libra Storage,TX,Guadalupe,67139,Libra Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,2363/10,200,200,1.1815,1.1815,1,True
+68896,SUNVB,Sun Valley Storage,TX,Hill,67142,Sun Valley Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,123,100,100,1.23,1.23,1,True
+68906,PFBA,Pine Forest Solar I,TX,Hopkins,67151,"Pine Forest Solar I, LLC",DOPD,PUD No. 1 of Douglas County,LIB,2025,200,200,200,1.0,1.0,1,True
+68912,12341,Padua 1,TX,Bexar,67158,Padua 1,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,200,50,50,4.0,4.0,1,True
+68950,BA,Marston Mills Solar,MA,Barnstable,60520,SoCore Energy LLC,ISNE,ISO New England Inc.,LIB,2021,3,3,3,1.0,1.0,1,True
+68997,TFPBA,Thermo Fisher Pleasanton,CA,Alameda,67207,TotalEnergies Renewables USA LLC,CISO,California Independent System Operator,LIB,2025,13/5,3/5,3/5,4.333333333333333,4.333333333333333,1,True
+69023,KNBA1,Knightdale Battery,NC,Wake,3046,Duke Energy Progress - (NC),CPLE,Duke Energy Progress East,LIB,2025,200,100,100,2.0,2.0,1,True
+69026,TANZ,Tanzanite Storage,TX,Henderson,67227,Tanzanite Energy Storage LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,1416/5,1322/5,2577/10,1.0989522700814902,1.0711043872919819,2577/2644,False
+69042,AMBES,Kit Carson Co-Op,NM,Taos,67232,"Solar DG NM Amalia, LLC",PNM,Public Service Company of New Mexico,LIB,2025,259/10,129/10,129/10,2.007751937984496,2.007751937984496,1,True
+69045,WAL,Sealy BESS,TX,Austin,67210,"Sealy Power, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,400,200,200,2.0,2.0,1,True
+69072,20,Fresno-Clovis RWRF,CA,Fresno,62856,"Forefront Power, LLC",CISO,California Independent System Operator,LIB,2025,23/10,23/10,23/10,1.0,1.0,1,True
+69073,BA237,20 Bedford,MA,Plymouth,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2024,1,3/10,1/5,5.0,3.3333333333333335,2/3,False
+69075,BA149,376 Nash,MA,Bristol,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2024,2,3/10,3/10,6.666666666666667,6.666666666666667,1,True
+69076,BA148,342 Circuit,MA,Plymouth,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2024,11/10,2/5,2/5,2.75,2.75,1,True
+69122,5937,Jackson Fuller Energy Storage,CO,El Paso,67252,"Jackson Fuller Energy Storage, LLC",PSCO,Public Service Company of Colorado,LIB,2025,100,33/10,33/10,30.303030303030305,30.303030303030305,1,True
+69128,22620,Chesapeake Beach BESS,MD,Calvert,67258,Chesapeake Beach BESS LLC,PJM,"PJM Interconnection, LLC",LIB,2023,23/10,11/10,11/10,2.090909090909091,2.090909090909091,1,True
+69129,53976,Dudley Landfill Solar LLC,MA,Worcester,67259,Dudley Landfill Solar LLC,ISNE,ISO New England Inc.,LIB,2025,14/5,13/10,13/10,2.1538461538461537,2.1538461538461537,1,True
+69131,27726,Hampden Landfill Solar LLC,MA,Hampden,67261,Hampden Landfill Solar LLC,ISNE,ISO New England Inc.,LIB,2024,67/10,3,3,2.2333333333333334,2.2333333333333334,1,True
+69171,ALBA1,Allen 1 Battery Energy Storage System,NC,Gaston,5416,"Duke Energy Carolinas, LLC",DUK,Duke Energy Carolinas,LIB,2025,200,50,50,4.0,4.0,1,True
+69187,BESS1,Big Bend 1 Solar and Battery Storage,FL,Hillsborough,18454,Tampa Electric Co,TEC,Tampa Electric Company,LIB,2019,126/5,63/5,63/5,2.0,2.0,1,True
+69190,BATT,"GreenStruxure BBU004, LLC",CA,Los Angeles,65849,ClearGen LLC,CISO,California Independent System Operator,LIB,2023,2/5,1/5,1/5,2.0,2.0,1,True
+69191,BATT,"GreenStruxure REP009, LLC",CA,Los Angeles,65849,ClearGen LLC,CISO,California Independent System Operator,LIB,2023,2/5,1/5,1/5,2.0,2.0,1,True
+69210,383B,Salem Henningsen,OR,Marion,67312,Lineage Logistics Solar PV - Salem OR,PGE,Portland General Electric Company,LIB,2024,2,1,1,2.0,2.0,1,True
+69244,ESR1,Cross Trails Energy Storage Project,TX,Scurry,67350,"Energy Vault, Inc.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,114,57,57,2.0,2.0,1,True
+69250,SWBES,Suwannee,FL,Suwannee,6455,"Duke Energy Florida, LLC",FPC,Duke Energy Florida Inc,NAB,2025,5,5,5,1.0,1.0,1,True
+69288,PSBA1,Palm Springs DAC PV,CA,Riverside,67367,Palm Springs USD,CISO,California Independent System Operator,LIB,2023,3/5,3/10,3/10,2.0,2.0,1,True
+69298,ESR1,PP Jaguar BESS LLC,TX,McLennan,67387,PP Jaguar BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,340,150,150,2.2666666666666666,2.2666666666666666,1,True
+69298,ESR2,PP Jaguar BESS LLC,TX,McLennan,67387,PP Jaguar BESS LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,340,150,150,2.2666666666666666,2.2666666666666666,1,True
+69300,CONT,Regis Continental,TX,Starr,67384,Regis Continental LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69301,GREG,Regis Gregory,TX,San Patricio,67385,Regis Gregory LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69302,PALAC,Regis Palacios,TX,Matagorda,67386,Regis Palacios LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69331,CARRI,Regis Carrizo Springs,TX,Dimmit,67400,Regis Carrizo Springs LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,99/10,99/10,99/10,1.0,1.0,1,True
+69333,GOODW,Regis Goodwin LLC,TX,Starr,67402,Regis Goodwin LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,99/10,99/10,99/10,1.0,1.0,1,True
+69334,JCBAT,Johnson City BESS,TX,Blanco,14626,"Pedernales Electric Coop, Inc",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2020,9/2,23/10,23/10,1.9565217391304348,1.9565217391304348,1,True
+69344,HEARN,Regis Hearn,TX,Nueces,67438,Regis Hearn LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69345,MASON,Regis Mason,TX,Mason,67439,Regis Mason LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69346,MONTE,Regis Monte Cristo LLC,TX,Hidalgo,67440,Regis Monte Cristo LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69347,MUENS,Regis Muenster,TX,Cooke,67441,Regis Muenster LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69348,PIRAT,Regis Pirate,TX,San Patricio,67442,Regis Sinton-Pirate LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69349,FALFU,Regis Falfurrias,TX,Brooks,67443,Regis Falfurrias LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2024,99/10,99/10,99/10,1.0,1.0,1,True
+69350,MPS23,Matta Power Station,TX,Reeves,67447,Matta Power Station LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,116/5,10,10,2.32,2.32,1,True
+69353,SUNRI,"Sunset Ridge Energy Center, LLC",TX,Frio,67449,"East Point Energy, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2023,99/5,99/10,99/10,2.0,2.0,1,True
+69358,CRCBA,Calistoga Resilency Center,CA,Napa,67450,"Calistoga Resiliency Center, LLC",CISO,California Independent System Operator,LIB,2025,119/10,3,113/10,1.0530973451327434,3.966666666666667,113/30,False
+69365,SMTD1,SMT Dallas BESS,TX,Dallas,67454,SMT Dallas LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,10,10,10,1.0,1.0,1,True
+69366,SMTM2,SME Mission II BESS,TX,Hidalgo,67455,SMT Mission II LLC,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,10,10,10,1.0,1.0,1,True
+69407,3008,Dogfish BESS,TX,Pecos,67471,"Dogfish ESS Assets, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,75,75,75,1.0,1.0,1,True
+69411,3005,Snyder BESS,TX,Scurry,67472,"Snyder ESS Assets, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,20,10,10,2.0,2.0,1,True
+69413,3006,Sweetwater BESS,TX,Nolan,67473,"Sweetwater ESS Assets, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,20,10,10,2.0,2.0,1,True
+69414,BSBES,Blevins Solar & Storage,TX,Falls,62759,Geronimo Power,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,360,180,180,2.0,2.0,1,True
+69415,3007,Westover BESS,TX,Ector,67474,"Westover ESS Assets, LLC",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2021,20,10,10,2.0,2.0,1,True
+69444,ECB1,Elm City BESS,NC,Wilson,3046,Duke Energy Progress - (NC),CPLE,Duke Energy Progress East,LIB,2025,80,20,20,4.0,4.0,1,True
+69454,CRBA1,Crosby Clean Energy Center (BESS),TX,Harris,67494,On Energy Storage,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,209/10,10,10,2.09,2.09,1,True
+69456,MABA1,Maverick Clean Energy Center (BESS),TX,Brazoria,67494,On Energy Storage,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,209/10,10,10,2.09,2.09,1,True
+69459,SPBA1,Spencer Clean Energy Center (BESS),TX,Harris,67494,On Energy Storage,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,209/10,10,10,2.09,2.09,1,True
+69460,WIBA1,Winmil Clean Energy Center (BESS),TX,Brazoria,67494,On Energy Storage,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,209/10,10,10,2.09,2.09,1,True
+69544,BA108,0 Middle,MA,Barnstable,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,LIB,2022,3/2,1/5,1/5,7.5,7.5,1,True
+69545,BA073,15 Lincoln,MA,Norfolk,65043,Madison Energy Investments LLC,ISNE,ISO New England Inc.,NIB,2022,1/2,1/5,1/5,2.5,2.5,1,True
+69568,DIVIB,NL MA - Division,MA,Bristol,60531,Standard Solar,ISNE,ISO New England Inc.,LIB,2025,12/5,1,1,2.4,2.4,1,True
+69574,BSOU2,BESS TX Top Gear - BSHOU002,TX,Harris,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,251/10,10,10,2.51,2.51,1,True
+69575,BSOU4,BESS TX Panda - BSHOU004,TX,Harris,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,10,10,10,1.0,1.0,1,True
+69576,BS004,Non-PLD US-El Paso - BSSAT004,TX,Ector,67035,Prologis Logistics Services Incorporated BESS,ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,137/10,3,99/10,1.3838383838383839,4.566666666666666,33/10,False
+69680,RSBT1,BHER Ravenswood Solar 1,WV,Jackson,67596,"BHER Ravenswood Solar 1, LLC",PJM,"PJM Interconnection, LLC",LIB,2025,1503/5,54,54,5.566666666666666,5.566666666666666,1,True
+69712,162B,San Diego Sockers,CA,San Diego,67620,"Hero Drive Solar Project 2023, LLC",CISO,California Independent System Operator,LIB,2025,11/10,1/2,1/2,2.2,2.2,1,True
+69727,MBSS,Martinsville BESS,VA,Henry,60571,"Onsite Partners, LLC",PJM,"PJM Interconnection, LLC",LIB,2022,101/10,101/10,101/10,1.0,1.0,1,True
+69728,SHBSS,Shelby BESS,OH,Richland,60571,"Onsite Partners, LLC",PJM,"PJM Interconnection, LLC",LIB,2025,101/10,101/10,101/10,1.0,1.0,1,True
+69803,55DRI,55 Drive BESS,NY,Queens,67733,"55 Drive BESS, LLC",NYIS,New York Independent System Operator,LIB,2025,23/5,23/5,23/5,1.0,1.0,1,True
+69942,DUBA,Dudley,MA,Worcester,62836,Navisun LLC,ISNE,ISO New England Inc.,LIB,2024,12/5,6/5,6/5,2.0,2.0,1,True
+69975,TELV1,Telview ESS,TX,Harris,61514,"Agilitas Energy, Inc.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,199/10,10,10,1.99,1.99,1,True
+69976,IEYE1,I-Eye ESS,TX,Wharton,61514,"Agilitas Energy, Inc.",ERCO,"Electric Reliability Council of Texas, Inc.",LIB,2025,199/10,10,10,1.99,1.99,1,True
+70096,RCCBA,Riverside Community College,CA,Riverside,67207,TotalEnergies Renewables USA LLC,CISO,California Independent System Operator,LIB,2025,2,1/2,1/2,4.0,4.0,1,True
+70111,KSBA,Kern Co Sheriff,CA,Kern,67207,TotalEnergies Renewables USA LLC,CISO,California Independent System Operator,LIB,2025,3/2,2/5,2/5,3.75,3.75,1,True
+70214,KSBAT,KSU Solar Array,OH,Portage,67300,"Onsite Partners Projectco, LLC",PJM,"PJM Interconnection, LLC",LIB,2025,19/10,19/10,19/10,1.0,1.0,1,True
+70239,SOUR1,South River BESS Phase 1,NJ,Middlesex,67938,"South River OnSite Generation, LLC",PJM,"PJM Interconnection, LLC",LIB,2025,78/5,10,10,1.56,1.56,1,True
+70307,BATT,"Milk Street Solar, LLC",MA,Worcester,65849,ClearGen LLC,ISNE,ISO New England Inc.,LIB,2025,3,6/5,6/5,2.5,2.5,1,True
+70384,YN01,"Yorktown NY 1, LLC",NY,Westchester,61980,Valta Energy,NYIS,New York Independent System Operator,LIB,2025,59/10,3/2,3/2,3.933333333333333,3.933333333333333,1,True
+70396,LPSBA,Lincoln Public Schools,MA,Middlesex,67207,TotalEnergies Renewables USA LLC,ISNE,ISO New England Inc.,LIB,2024,11/5,1/2,1/2,4.4,4.4,1,True

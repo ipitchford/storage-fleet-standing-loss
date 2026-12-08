@@ -1,0 +1,10 @@
+PASS  independent exact checks (lower-bound witness, three-store construction, planning maps)  (0.7 s) -> results/indep_checks.txt
+PASS  fixed-horizon store-count bounds (Section 5 table)  (83.6 s) -> results/fixed_horizon_counts.txt
+PASS  witness horizons (Section 4 table)  (42.8 s) -> results/witness_horizons.txt
+PASS  quoted numbers  (0.2 s) -> results/quoted_numbers.txt
+PASS  inventory totals  (0.1 s) -> results/inventory_summary.txt
+PASS  exact certificate, efficiency 9001/10000, tolerance 1001/1000  (0.5 s) -> results/certificate_eta9001.json
+PASS  exact certificate, lossless compiled case  (0.4 s) -> results/certificate_lossless.json
+PASS  store counts from the EIA inventory (Section 8 table)  (4.1 s) -> results/count_slice.txt
+PASS  figure  (0.8 s) -> results/figure.txt
+ALL CHECKS PASSED

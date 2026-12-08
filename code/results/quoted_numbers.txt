@@ -1,0 +1,11 @@
+gamma=9999/10000 gamma^47: 0.9953107938
+gamma=999/1000 gamma^47: 0.9540649618
+gamma=999/1000 gamma^(T-1) T=24: 0.97725
+gamma=999/1000 gamma^(T-1) T=168: 0.84613
+gamma=999/1000 gamma^(T-1) T=720: 0.48706
+full-store alpha gamma=9999/10000 T=48: 0.020784 (1/T = 0.020833)
+full-store alpha gamma=999/1000 T=48: 0.020347 (1/T = 0.020833)
+eta=9/10 ratio 10:9 K: 27; canonical bound K(K+3)/2 = 405
+eta=9001/10000 ratio 10000:9001 K: 27000; canonical bound K(K+3)/2 = 364,540,500
+centre 10:9 at eta=0.9001 lambda, mu: 9000/9001, 9001/9000
+least-denominator centre: 10/9

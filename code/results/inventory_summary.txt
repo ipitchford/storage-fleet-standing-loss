@@ -1,0 +1,8 @@
+records 981
+energy_mwh 119654.9
+charge_mw 40374.2
+discharge_mw 41127.8
+largest authorities [('CISO', 277), ('ERCO', 202), ('ISNE', 153), ('NYIS', 52)]
+CISO total discharge MW 15081.7
+demand observations 288 cases ['CISO_20260115', 'CISO_20260415', 'ERCO_20260115', 'ERCO_20260415', 'ISNE_20260115', 'ISNE_20260415']
+all positive True

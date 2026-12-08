@@ -1,0 +1,55 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Digests
+        run: sha256sum -c SHA256SUMS
+      - name: Dependencies (pinned)
+        run: python -m pip install numpy==2.3.5
+      - name: Exact checks (the T = 7 enumeration and the figure run in the local release replay; see REPLAY_RECEIPT.md)
+        working-directory: code
+        run: |
+          mkdir -p /tmp/out
+          python -B -O indep_checks.py > /tmp/out/indep_checks.txt
+          python -B -O fixed_horizon_counts.py > /tmp/out/fixed_horizon_counts.txt
+          python -B -O witness_horizons.py > /tmp/out/witness_horizons.txt
+          python -B -O quoted_numbers.py > /tmp/out/quoted_numbers.txt
+          python -B -O inventory_summary.py > /tmp/out/inventory_summary.txt
+          python -B -O certificates/verify_exact_bracket.py certificates/CISO_20260115_eta9001_10000_g1001_1000_exact_bracket.json --source-root data > /tmp/out/certificate_eta9001.json
+          python -B -O certificates/verify_exact_bracket.py certificates/CISO_20260115_eta1_1_g1_1_exact_bracket.json --source-root data > /tmp/out/certificate_lossless.json
+          python -B -O pipeline/count_slice.py /tmp/out/count_slice.json > /tmp/out/count_slice.txt
+      - name: Exact outputs equal the recorded outputs
+        run: |
+          for f in indep_checks.txt witness_horizons.txt quoted_numbers.txt inventory_summary.txt certificate_eta9001.json certificate_lossless.json count_slice.txt count_slice.json; do diff code/results/$f /tmp/out/$f; done
+          grep -v '^T=7 ' code/results/fixed_horizon_counts.txt > /tmp/rec_fh.txt
+          diff /tmp/rec_fh.txt /tmp/out/fixed_horizon_counts.txt
+      - name: Negative control (a certificate whose decimal upper bound is tightened must fail)
+        working-directory: code
+        run: |
+          python - <<'EOF'
+          import json
+          p = 'certificates/CISO_20260115_eta1_1_g1_1_exact_bracket.json'
+          c = json.load(open(p))
+          c['outward_decimal_bracket']['upper'] = '67.003700000000'
+          json.dump(c, open('/tmp/neg_cert.json', 'w'))
+          EOF
+          if python -B -O certificates/verify_exact_bracket.py /tmp/neg_cert.json --source-root data > /tmp/neg.txt 2>&1; then echo "control did not fire"; exit 1; fi
+          echo "negative control fired"
